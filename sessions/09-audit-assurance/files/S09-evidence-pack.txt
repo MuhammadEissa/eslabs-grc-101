@@ -1,0 +1,275 @@
+GRC 101 - Lab 09 - Evidence pack
+ESLabs Academy - for use with the fictional organisation Gulf Meridian Bank only
+
+Engagement:   IA-2026-11 Access and resilience controls (follow-up)
+Auditor:      You (internal audit function, third line)
+Reviewer:     Senior auditor, Internal Audit
+Test period:  1 January 2026 to 30 September 2026
+Fieldwork:    5 to 16 October 2026
+Background:   IA-2026-04 (issued April 2026) found that C-031 privileged
+              access reviews were not performed in two of the previous
+              four quarters. Action ACT-131 (automated review reminders
+              and escalation to the CISO) was reported closed by
+              management on 30 June 2026.
+
+All people, accounts, documents and figures below are fictional.
+Read Sections 1 and 2 first and plan your tests (Part A).
+Read Section 3 only when you start Part B.
+
+======================================================================
+SECTION 1 - CRITERIA AND RISK REGISTER EXTRACT
+======================================================================
+
+1.1 Control library v4.2 (approved by the Head of GRC, 15 January 2026)
+
+C-031  Each quarter, system owners review all privileged accounts on
+       in-scope systems; access no longer needed is removed within
+       five working days.
+       Owner: Head of IT Operations. In-scope systems: core banking,
+       card platform, Active Directory privileged groups, cloud
+       administration console.
+
+C-052  MFA is required for all remote access to the bank's network and
+       for all administrative access to servers, network devices and
+       cloud consoles.
+       Owner: Head of IT Security Operations.
+
+C-063  Core banking and card platform databases are backed up daily to
+       an isolated, immutable store; a sample of backups is restored
+       and checked each quarter.
+       Owner: Head of IT Infrastructure.
+
+C-070  The SOC monitors SIEM alerts 24/7 and triages every
+       high-severity alert within 15 minutes.
+       Owner: Head of IT Security Operations.
+
+C-090  Entry to the primary data centre is by personal badge and PIN;
+       the access list is reviewed every quarter by Facilities
+       Security.
+       Owner: Head of Facilities.
+
+1.2 Access Control Standard v3.1 (approved by the CISO, 1 February 2026)
+
+  4.2  All remote access and all administrative access require MFA.
+       Any exemption requires an approved exception under the Policy
+       Exception Procedure, recorded in the exception register, with
+       compensating controls and an expiry date.
+  4.5  Membership of any group that changes authentication
+       requirements (for example an MFA exemption group) is reviewed
+       each quarter as part of the privileged access review.
+  5.4  Privileged access identified for removal in a review is removed
+       within five working days of the review sign-off. The system
+       owner tracks each removal to completion. If the system owner is
+       absent, the system owner's delegate performs this duty.
+
+1.3 Policy Exception Procedure v2.0 (from Session 03)
+       Medium residual risk: approved by the policy owner (CISO), risk
+       accepted by a risk owner at senior management level, maximum
+       term six months.
+
+1.4 Backup Standard v1.4 (approved by the CIO, 10 January 2026)
+  3.1  In-scope databases are backed up daily. A failed job is rerun
+       the same day and recorded in an incident ticket.
+  3.3  Each quarter, at least one in-scope database is restored to an
+       isolated test environment and checked for completeness and
+       integrity. Databases are rotated so that each is restored at
+       least twice a year. The Head of IT Infrastructure signs each
+       restore test record.
+
+1.5 SOC Operating Procedure v2.0 (approved by the CISO, 1 March 2026)
+  3.1  Every high-severity alert is triaged within 15 minutes of the
+       SIEM alert time, 24/7. "Triaged" means the first analyst action
+       is recorded in the incident ticket.
+  3.4  Minimum staffing: two analysts on every shift, including nights
+       and weekends.
+  6.2  The SOC manager reports the monthly percentage of high-severity
+       alerts triaged within 15 minutes to the CISO.
+
+1.6 Physical Security Standard v2.0 (approved by the Head of
+    Facilities, 1 January 2026)
+  2.3  Entry to the primary data centre is by personal badge and PIN.
+       Each person must badge individually; tailgating is prohibited.
+  2.6  Facilities Security reviews the data centre access list every
+       quarter and removes access no longer needed.
+
+1.7 Risk register and obligations extract
+  R-014  Privileged access misuse on core banking (risk)
+  R-022  Insider fraud (risk)
+  R-031  Ransomware encrypts core banking data (risk)
+  R-045  Unauthorised physical access to the data centre (risk)
+  R-061  A cyber attack is not detected in time to contain it (risk)
+  OB-007 Card data standard: review user access regularly (obligation)
+  OB-012 Internal access control policy (obligation)
+
+======================================================================
+SECTION 2 - POPULATIONS AVAILABLE FOR TESTING
+======================================================================
+
+C-031  Review records in the GRC tool: one review per in-scope system
+       per quarter (4 systems x 3 quarters in the test period).
+       Removal tickets in the IT service management (ITSM) tool.
+       Account lists can be exported from each system.
+
+C-052  Conditional access policies in the identity provider (system-
+       enforced). Policy change log for the whole period. Sign-in logs
+       for all administrative and remote sign-ins, 1 January to
+       30 September 2026: 18,402 sign-ins. Exception register.
+
+C-063  Backup system job history: 273 days in the test period, one job
+       per database per day. Restore test records: one per quarter.
+
+C-070  SIEM alert history: 1,146 high-severity alerts in the test
+       period. Incident tickets in the ITSM tool. SOC shift rosters.
+       Monthly SOC KPI pack prepared by the SOC manager.
+
+C-090  Quarterly access list review records (Facilities Security).
+       Badge system access list and entry logs. HR list of active
+       staff and contractors. CCTV at the data centre entrance
+       (recordings kept for 30 days).
+
+Course sample-size convention: see Lesson S09-L04, section 5.
+
+======================================================================
+SECTION 3 - EVIDENCE COLLECTED DURING FIELDWORK
+======================================================================
+(Do not read until you have finished Part A.)
+
+----------------------------------------------------------------------
+E1  C-031 Privileged access review
+----------------------------------------------------------------------
+Because of the previous finding, all 12 reviews in the period were
+tested.
+
+- Review records (GRC tool): 12 of 12 reviews performed and signed by
+  the system owner within the quarter. Reminder and escalation e-mails
+  from ACT-131 are visible from April onwards.
+- The 12 reviews marked 9 privileged accounts for removal
+  (Q1: 3, Q2: 4, Q3: 2).
+- Removal tickets (ITSM), working days from review sign-off to removal:
+    Q1 core banking      2, 3, 4
+    Q2 cloud console     9
+    Q2 AD groups         14
+    Q2 card platform     23
+    Q2 card platform     NOT REMOVED at test date (9 October 2026)
+    Q3 AD groups         1
+    Q3 core banking      2
+- The account not removed is k.nair.adm, the card platform
+  administrator account of a contractor whose contract ended on
+  30 June 2026. The review signed on 24 June 2026 marked it "remove".
+  The removal ticket is open with status "awaiting system owner
+  approval". Sign-in log: last successful sign-in 26 June 2026; no
+  sign-ins after the contract ended. The auditor exported the card
+  platform account list on 9 October 2026 and confirmed the account
+  is enabled.
+- Interview, Head of IT Operations (6 October): "ACT-131 fixed the
+  reviews. The reminders stop once the review is signed; nobody
+  chases the removal tickets." The card platform system owner was on
+  leave from 1 July to 31 August 2026; no delegate was named in the
+  GRC tool or the ITSM tool.
+
+----------------------------------------------------------------------
+E2  C-052 MFA for remote and administrative access
+----------------------------------------------------------------------
+- Configuration: the auditor exported conditional access policy CA-01
+  "Require MFA - remote and admin" from the identity provider during
+  a screen-share on 9 October 2026. CA-01 applies to all users and
+  excludes one group, MFA-Exempt.
+- Policy change log, 1 January to 30 September 2026: no changes to
+  CA-01 settings; three membership changes to MFA-Exempt.
+- MFA-Exempt members at 9 October 2026:
+    svc_netmon01   service account, network monitoring (non-interactive)
+    svc_netmon02   service account, network monitoring (non-interactive)
+    t.rahman.adm   administrator account of a network engineer
+- Exception register: EX-2026-017 covers svc_netmon01 and
+  svc_netmon02. Approved by the CISO on 1 July 2026; risk accepted by
+  the Chief Operating Officer; residual risk Medium; expiry
+  31 December 2026. Compensating controls: sign-in allowed only from
+  the two monitoring servers' IP addresses; passwords held in the
+  privileged password vault and rotated monthly.
+    Auditor's checks: all sign-ins by the two service accounts in the
+    period came from the two approved IP addresses. Vault records show
+    password rotation in July, August and September.
+- No exception exists for t.rahman.adm. It was added to MFA-Exempt on
+  3 March 2026 under change CHG-4471: "Temporary - engineer's hardware
+  token lost. Remove from group after replacement token issued (one
+  week)." Service desk ticket shows the replacement token was issued
+  on 10 March 2026. CHG-4471 was closed on 3 March with no follow-up
+  task.
+- Sign-in logs (whole population, filtered by the auditor): 41
+  interactive sign-ins by t.rahman.adm to administrative portals for
+  network devices and the cloud console without MFA between
+  3 March and 30 September 2026, 9 of them remote over VPN.
+- The quarterly privileged access reviews (E1) covered the four
+  in-scope systems' privileged groups. MFA-Exempt was not included in
+  any review.
+
+----------------------------------------------------------------------
+E3  C-063 Backups and restore tests
+----------------------------------------------------------------------
+- Walkthrough (6 October) with the backup administrator: both
+  databases are in the daily job; backups are written to an isolated
+  store with immutability enabled (setting viewed on screen); failed
+  jobs raise an alert to the infrastructure on-call engineer.
+- The auditor exported the job history (273 days) and selected 20
+  days at random. 20 of 20: both databases backed up successfully to
+  the immutable store.
+- Restore test records:
+    Q1 (18 March)     core banking database   passed   signed
+    Q2 (24 June)      card platform database  passed   signed
+    Q3 (16 September) core banking database   passed   signed
+  The Q2 record notes: "Restore completed in 6 hours against the
+  team's internal target of 4 hours. Tuning ticket INF-2291 raised."
+  INF-2291 is open.
+- A junior colleague's draft note says: "Card platform restored only
+  once in nine months - finding?"
+
+----------------------------------------------------------------------
+E4  C-070 SOC triage of high-severity alerts
+----------------------------------------------------------------------
+- SOC KPI pack (monthly, prepared by the SOC manager): "High-severity
+  alerts triaged within 15 minutes" reported as between 98% and 100%
+  in every month from January to September.
+- The auditor extracted all 1,146 high-severity alerts from the SIEM
+  and selected 25 at random, tracing each to its incident ticket:
+    22 triaged within 15 minutes (median 6 minutes)
+     3 exceeded 15 minutes:
+       Sun 9 August 2026, alert 02:14, first action 02:52 (38 min)
+       Sat 22 August 2026, alert 23:40, first action 00:32 (52 min)
+       Sun 13 September 2026, alert 03:05, first action 04:40 (95 min)
+- Because the SOC manager challenged the sample, the auditor compared
+  SIEM alert times with first ticket actions for all 1,146 alerts:
+  71 (6.2%) exceeded 15 minutes; 58 of the 71 were on weekend night
+  shifts between 1 July and 30 September 2026.
+- SOC shift rosters: from July to September, 11 of 26 weekend night
+  shifts had one analyst instead of two. Two analysts resigned in
+  June; their replacements start in November.
+- Interview, SOC manager (8 October): the KPI is calculated from the
+  ticket creation time, not the SIEM alert time. Analysts create the
+  ticket when they pick up the alert, so time waiting in the queue is
+  not counted. "The KPI method was set up by the SIEM vendor in 2024;
+  nobody has checked it since."
+- None of the 71 late alerts led to a confirmed incident.
+
+----------------------------------------------------------------------
+E5  C-090 Data centre entry
+----------------------------------------------------------------------
+- Quarterly access list reviews: Q1, Q2 and Q3 reviews performed and
+  signed by Facilities Security. The Q2 review removed four leavers'
+  badges; the auditor confirmed in the badge system that all four
+  were disabled on the review date.
+- The auditor exported the badge access list on 9 October 2026 and
+  compared it with the HR list of active staff and contractors: all
+  63 badge holders are active and authorised for the data centre.
+- Interview note (informal, 7 October): a network engineer said,
+  "People tailgate into the data centre all the time, especially
+  contractors."
+- Observation: the auditor watched the data centre entrance for 45
+  minutes on Wednesday 14 October 2026 from 09:00. 11 entries; each
+  person badged and entered individually. No tailgating seen.
+- CCTV recordings (30 days) have not yet been reviewed. Badge entry
+  logs show no unusual patterns, but they cannot show a second person
+  following without badging.
+
+======================================================================
+END OF EVIDENCE PACK
+======================================================================

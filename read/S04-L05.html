@@ -1,0 +1,355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S04-L05 — Writing well-formed risk statements | GRC 101</title><meta name="description" content="Session 04: Risk Management Foundations"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/04-risk-management-foundations/S04-L05-writing-well-formed-risk-statements.md">View on GitHub</a></div></div><main><p class="ses">Session 04: Risk Management Foundations</p><h1>S04-L05 — Writing well-formed risk statements</h1><h2 id="overview">Overview</h2>
+<p>The risk statement is the most-read line in any risk register, and it
+is often the weakest. "Cyber risk", "the firewall" or "lack of budget"
+cannot be rated, owned or treated, because nobody knows what they mean.
+This lesson teaches a simple three-part structure, cause → event →
+consequence, gives you tests to check any statement, and shows how to
+repair the most common weak statements you will find in real
+registers.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S04-O5</strong> Write well-formed risk statements
+(cause → event → consequence)</li>
+<li><strong>GRC101-S04-O2</strong> Define risk, likelihood, impact,
+inherent/residual risk and risk owner</li>
+</ul>
+<h2 id="1-why-the-wording-matters">1. Why the wording matters</h2>
+<p>A <strong>risk statement</strong> is a one- or two-sentence
+description of a risk that names its cause, the uncertain event and the
+consequence for an objective. Everything else in the register depends on
+it:</p>
+<ul>
+<li><strong>Rating.</strong> You cannot judge likelihood or consequence
+until you know what event and what consequence you are rating.</li>
+<li><strong>Ownership.</strong> The consequence tells you whose
+objectives are hurt, so it tells you who should own the risk.</li>
+<li><strong>Treatment.</strong> The cause tells you where controls can
+act. Remove or weaken the cause, and the likelihood falls; limit the
+damage, and the consequence falls.</li>
+<li><strong>Reporting.</strong> A board member should understand the
+statement without a glossary.</li>
+</ul>
+<p>NIST makes the same point in IR 8286r1: risks expressed "outside of
+their context", such as "I'm worried about floods", "cannot be analyzed
+or considered without additional information".</p>
+<h2 id="2-the-cause--event--consequence-structure">2. The cause → event
+→ consequence structure</h2>
+<p>The structure follows directly from the vocabulary in Lesson S04-L01.
+ISO 31000:2018 says that risk is usually expressed in terms of risk
+sources, potential events, their consequences and their likelihood.
+ISO/IEC 27005:2022 defines a <strong>risk scenario</strong> as a
+sequence or combination of events leading from an initial cause to an
+unwanted consequence. A risk statement is a short, written risk
+scenario.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>What it says</th>
+<th>Question to ask</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cause</td>
+<td>The risk source or condition that exists now: a threat, a
+vulnerability, a change, a dependency</td>
+<td>Why could this happen?</td>
+</tr>
+<tr class="even">
+<td>Event</td>
+<td>The uncertain thing that might happen</td>
+<td>What exactly might happen?</td>
+</tr>
+<tr class="odd">
+<td>Consequence</td>
+<td>The effect on one or more named objectives</td>
+<td>So what, for whom?</td>
+</tr>
+</tbody>
+</table></div>
+<p>The course template, also used in Session 01's register example,
+is:</p>
+<pre class="text"><code>Because &lt;cause&gt;, &lt;event&gt; could happen, leading to &lt;consequence for an objective&gt;.</code></pre>
+<p>NIST IR 8286r1 uses an "if … then" form for the same idea. Its
+example, "(as expressed in cause-and-effect terminology)", is: "If a
+hurricane causes a storm surge, it could flood the data center and
+damage multiple critical file servers causing lost revenue due to a
+business disruption." Either form is fine, provided all three parts are
+present and the organisation uses one form consistently.</p>
+<p>A worked example from Gulf Meridian Bank:</p>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>Weak</td>
+<td>"Third-party risk."</td>
+</tr>
+<tr class="even">
+<td>Cause</td>
+<td>The bank's card-processing supplier has remote access to the card
+system through a shared account</td>
+</tr>
+<tr class="odd">
+<td>Event</td>
+<td>An attacker who compromises the supplier uses that access to reach
+card data</td>
+</tr>
+<tr class="even">
+<td>Consequence</td>
+<td>Disclosure of customers' card data, card reissue costs, fines under
+the card industry's rules and loss of customer trust</td>
+</tr>
+<tr class="odd">
+<td>Well formed</td>
+<td>"Because the card-processing supplier connects to the card system
+through a shared remote-access account, an attacker who compromises the
+supplier could use that access to steal card data, leading to customer
+harm, reissue costs, penalties and loss of trust."</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-five-tests-for-a-good-risk-statement">3. Five tests for a good
+risk statement</h2>
+<p>Run every statement through these tests before it goes into the
+register.</p>
+<ol type="1">
+<li><strong>Is it uncertain?</strong> If it has already happened or is
+certain, it is an issue, not a risk. An <strong>issue</strong> is
+something that has already happened or is certain, which is managed as
+an incident or problem, not as a risk; it may reveal risks that belong
+in the register.</li>
+<li><strong>Are all three parts present?</strong> Cause, event and
+consequence, each specific enough to act on.</li>
+<li><strong>Is it one risk?</strong> A statement joined with several
+"and"s often hides several risks with different owners and different
+ratings. Split them.</li>
+<li><strong>Is the consequence linked to an objective?</strong> "Data
+breach" is an event. The consequence is what the breach does to
+patients, customers, money, operations, compliance or reputation.</li>
+<li><strong>Could someone rate and own it?</strong> If two experienced
+people would picture very different events when they read it, it is too
+vague to rate. If nobody would recognise it as theirs, it is missing a
+business consequence.</li>
+</ol>
+<p>Two optional additions make good statements better: the asset or
+process affected, and a time frame where it matters ("during month-end
+processing").</p>
+<h2 id="4-common-weak-statements-and-how-to-fix-them">4. Common weak
+statements and how to fix them</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Weak pattern</th>
+<th>Example</th>
+<th>What is wrong</th>
+<th>How to fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A thing</td>
+<td>"The core banking server"</td>
+<td>An asset, not a risk</td>
+<td>Ask what could happen to it, why, and with what effect</td>
+</tr>
+<tr class="even">
+<td>A cause only</td>
+<td>"No multi-factor authentication on email"</td>
+<td>A missing control or weakness; the event and consequence are
+missing</td>
+<td>Use it as the cause; add the event and consequence</td>
+</tr>
+<tr class="odd">
+<td>An event only</td>
+<td>"Ransomware attack"</td>
+<td>No cause to treat, no consequence to rate</td>
+<td>Add the specific route in and the effect on objectives</td>
+</tr>
+<tr class="even">
+<td>A consequence only</td>
+<td>"Reputational damage"</td>
+<td>An outcome of many possible risks</td>
+<td>Work backwards: which events could cause this, and why?</td>
+</tr>
+<tr class="odd">
+<td>A rating or a label</td>
+<td>"Cyber risk is high"</td>
+<td>A judgement, not a description</td>
+<td>Describe the scenario behind the rating, then rate it</td>
+</tr>
+<tr class="even">
+<td>An issue</td>
+<td>"Backups failed last weekend"</td>
+<td>Already happened, so it is an issue</td>
+<td>Handle it as an incident; record the forward-looking risk it
+reveals</td>
+</tr>
+<tr class="odd">
+<td>A bundle</td>
+<td>"Staff could click phishing links and backups could fail and the
+vendor may go bust"</td>
+<td>Three risks with different causes and owners</td>
+<td>Split into separate statements</td>
+</tr>
+<tr class="even">
+<td>A wish</td>
+<td>"Need more security budget"</td>
+<td>A proposed solution, not a risk</td>
+<td>Ask what the budget would prevent; write that risk</td>
+</tr>
+</tbody>
+</table></div>
+<p>A note on "the lack of a control" statements. Weak registers are full
+of entries such as "Lack of data loss prevention tool". These presuppose
+the answer. The real risk might be better treated another way, or might
+already be low. Write the risk; let the treatment decision come later in
+the process.</p>
+<h2 id="5-from-statement-to-register-entry">5. From statement to
+register entry</h2>
+<p>A well-formed statement is the start of the register entry, not the
+whole of it. Once it is written:</p>
+<ol type="1">
+<li><strong>Name the risk owner</strong>: the person whose objective is
+in the consequence and who has the authority to act (Lesson
+S04-L01).</li>
+<li><strong>Record existing controls</strong> that act on the cause or
+limit the consequence.</li>
+<li><strong>Rate inherent and residual risk</strong> against the
+organisation's criteria (Session 05 teaches the rating method).</li>
+<li><strong>Evaluate</strong> the residual rating against appetite and
+tolerances (Lesson S04-L03), and decide on treatment.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Gulf Meridian Bank example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Risk statement</td>
+<td>Because the card-processing supplier connects to the card system
+through a shared remote-access account, an attacker who compromises the
+supplier could use that access to steal card data, leading to customer
+harm, reissue costs, penalties and loss of trust</td>
+</tr>
+<tr class="even">
+<td>Objective affected</td>
+<td>Protect customer data; maintain compliance with card industry
+rules</td>
+</tr>
+<tr class="odd">
+<td>Risk owner</td>
+<td>Head of Cards</td>
+</tr>
+<tr class="even">
+<td>Existing controls</td>
+<td>Supplier contract security clauses; quarterly supplier access
+review</td>
+</tr>
+<tr class="odd">
+<td>Control gaps noted</td>
+<td>Shared account; no multi-factor authentication on supplier
+access</td>
+</tr>
+</tbody>
+</table></div>
+<p>The CISO's team, a second-line role at Gulf Meridian Bank, helps
+write and challenge the statement. The Head of Cards owns the risk,
+because the consequences fall on the card business.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health's quality committee receives a risk report from the
+new Al Ain clinic. The top five risks are:</p>
+<ol type="1">
+<li>"IT risk."</li>
+<li>"The clinic's Wi-Fi."</li>
+<li>"Doctors share passwords and the generator is old and the lab system
+is slow."</li>
+<li>"Patient complaints increased by 20% last quarter."</li>
+<li>"Need a second internet line."</li>
+</ol>
+<p>The committee chair says: "I cannot tell which of these is the most
+serious, or who is responsible for any of them."</p>
+<ol type="1">
+<li>For each of the five entries, name the weak pattern from section
+4.</li>
+<li>Rewrite entry 3 as separate, well-formed risk statements using the
+course template.</li>
+<li>Entry 4 is an issue. Write one forward-looking risk statement that
+it might reveal, and suggest who should own it.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Identify the cause, event and consequence: "Because the pharmacy
+dispensing system has only one database server, a hardware failure could
+stop dispensing for several hours, delaying medication for
+inpatients."</li>
+</ol>
+<p>Answer: Cause: the dispensing system depends on a single database
+server. Event: a hardware failure stops dispensing for several hours.
+Consequence: delayed medication for inpatients, which affects patient
+safety.</p>
+<ol start="2" type="1">
+<li>Why is "Lack of encryption on laptops" a weak risk statement?</li>
+</ol>
+<p>Answer: It names only a cause (a missing control) and presupposes the
+solution. It has no event (for example, a laptop is lost or stolen and
+its data read) and no consequence for an objective (for example,
+disclosure of customer data leading to regulatory action and loss of
+trust).</p>
+<ol start="3" type="1">
+<li>A statement reads "Because of weak passwords, there could be a data
+breach." Which test does it fail most clearly, and how would you improve
+it?</li>
+</ol>
+<p>Answer: The consequence test: "data breach" is an event, and no
+objective is named. A better version names whose data, which systems and
+the effect, for example "Because staff accounts on the patient portal
+use weak passwords without multi-factor authentication, an attacker
+could take over accounts and view patient records, leading to harm to
+patients, regulatory action and loss of trust."</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Issue</strong> — Something that has already happened or is
+certain, which is managed as an incident or problem, not as a risk; it
+may reveal risks that belong in the register.</li>
+<li><strong>Risk owner</strong> — The person with the accountability and
+authority to manage a particular risk.</li>
+<li><strong>Risk scenario</strong> — A sequence or combination of events
+leading from an initial cause to an unwanted consequence.</li>
+<li><strong>Risk statement</strong> — A one- or two-sentence description
+of a risk that names its cause, the uncertain event and the consequence
+for an objective.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A risk statement names a cause, an uncertain event and a consequence
+for an objective; the course template is
+<code>Because &lt;cause&gt;, &lt;event&gt; could happen, leading to &lt;consequence&gt;</code>.</li>
+<li>It is the written form of a risk scenario (ISO/IEC 27005:2022) and
+follows ISO 31000's description of risk in terms of sources, events and
+consequences.</li>
+<li>Test every statement: uncertain, three parts, one risk, linked to an
+objective, rateable and ownable.</li>
+<li>Assets, causes, events, consequences, ratings, issues, bundles and
+wishes on their own are not risk statements.</li>
+<li><strong>Practical takeaway:</strong> when you inherit a register,
+rewrite the ten most important statements first. Ratings, owners and
+treatments only become meaningful once the statements are clear.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO 31000:2018 <em>Risk management — Guidelines</em>, International
+Organization for Standardization (ISO): <a
+href="https://www.iso.org/standard/65694.html">https://www.iso.org/standard/65694.html</a></li>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>NIST IR 8286r1 <em>Integrating Cybersecurity and Enterprise Risk
+Management (ERM)</em>, December 2025, National Institute of Standards
+and Technology: <a
+href="https://doi.org/10.6028/NIST.IR.8286r1">https://doi.org/10.6028/NIST.IR.8286r1</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S04-L04.html">← S04-L04 — The risk management process, from context to monitoring</a><a href="S04-exercise.html">Exercise 04 — Risk statements and appetite statements →</a></nav></main></body></html>

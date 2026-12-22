@@ -1,0 +1,352 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S02-L01 — Governance versus management (COBIT) | GRC 101</title><meta name="description" content="Session 02: Governance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/02-governance/S02-L01-governance-versus-management-cobit.md">View on GitHub</a></div></div><main><p class="ses">Session 02: Governance</p><h1>S02-L01 — Governance versus management (COBIT)</h1><h2 id="overview">Overview</h2>
+<p>Session 01 introduced the idea that governance is not the same as
+management. This lesson makes the distinction precise using COBIT,
+ISACA's framework for the governance and management of enterprise
+information and technology. Once you can tell a governance decision from
+a management decision, you can tell who should take it, who should be
+told about it and who should check it, and that is the basis of
+everything else in this session.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S02-O1</strong> Distinguish governance from
+management using COBIT governance/management objectives</li>
+</ul>
+<h2 id="1-why-the-distinction-matters">1. Why the distinction
+matters</h2>
+<p>In Session 01 you met <strong>governance</strong>: the structures and
+processes the board uses to direct, oversee and hold the organisation to
+account in pursuing its objectives. The <strong>board</strong> is the
+highest-level body charged with governance, such as a board of directors
+or trustees; in the 2026 Three Lines Model the term includes its
+committees.</p>
+<p><strong>Management</strong> is the chief executive and the management
+team, who plan, deliver, operate and check the organisation's activities
+within the direction and authority set by the board.</p>
+<p>Mixing the two causes predictable problems:</p>
+<ul>
+<li><strong>A board that manages.</strong> Directors who approve
+individual firewall rules or choose antivirus products are doing
+management's job. They lose the distance they need to oversee, and
+management stops owning its decisions.</li>
+<li><strong>Management that governs itself.</strong> If the chief
+information officer sets the security risk appetite, designs the
+controls and reports on whether they work, nobody independent of the
+work has set the direction or checked the result.</li>
+<li><strong>Gaps between the two.</strong> A board that says "security
+is management's problem" and a management team that waits for the board
+to "decide on security" can leave a serious risk with no owner at
+all.</li>
+</ul>
+<p>The test that runs through this lesson: <strong>governance decides
+what the organisation should achieve, within what risk, and checks that
+it is happening; management decides how to achieve it and does the
+work.</strong></p>
+<h2 id="2-cobit-in-brief">2. COBIT in brief</h2>
+<p><strong>COBIT</strong> is ISACA's framework for the governance and
+management of enterprise information and technology; this course teaches
+COBIT 2019, with a note on COBIT 7. ISACA is the professional
+association behind the CISA and CRISC certifications you met in Session
+01. COBIT uses the phrase <em>information and technology</em> (I&amp;T)
+rather than "IT" to stress that it covers information and its use, not
+only technology.</p>
+<p>COBIT is not a security standard and is not something an organisation
+is certified against. It is a framework for designing a
+<strong>governance system</strong>: the combination of components, such
+as processes, organisational structures, policies and culture, that
+together direct and control I&amp;T. Security is one part of that
+system.</p>
+<p>COBIT 2019 organises its core content into <strong>40 governance and
+management objectives</strong>, grouped into five domains. It treats
+governance and management as distinct, and it puts them in different
+domains.</p>
+<h2 id="3-governance-objectives-evaluate-direct-and-monitor">3.
+Governance objectives: Evaluate, Direct and Monitor</h2>
+<p><strong>Evaluate, Direct and Monitor (EDM)</strong> is the COBIT 2019
+governance domain: the board evaluates strategic options, directs
+management on the chosen options and monitors achievement. COBIT
+articles say "governing body"; in this course that means the board, as
+in the 2026 Three Lines Model.</p>
+<p>The three verbs describe a cycle:</p>
+<pre class="text"><code>          EVALUATE
+   current and future needs, options
+        /                \
+       v                  \
+    DIRECT                 MONITOR
+  set direction,  -------&gt; performance and
+  approve plans,           compliance against
+  assign authority         the direction set</code></pre>
+<p><em>Course diagram based on ISACA's description of the EDM
+domain.</em></p>
+<p>A <strong>governance objective</strong> is, in COBIT 2019, an
+objective in the EDM domain, named "Ensured …", that describes what the
+board must evaluate, direct and monitor. The naming is a useful clue:
+governance <em>ensures</em> that something is the case; it does not do
+it.</p>
+<p>The governance objective most relevant to this course is
+<strong>EDM03 Ensured risk optimization</strong>. In this course's plain
+words (not ISACA's), the board makes sure that the organisation's risk
+appetite is understood, that I&amp;T-related risk is identified and
+managed within it, and that the risk picture is reported to the board.
+Note what EDM03 does not ask the board to do: assess individual risks,
+choose controls or run the risk register.</p>
+<h2 id="4-management-objectives-apo-bai-dss-mea">4. Management
+objectives: APO, BAI, DSS, MEA</h2>
+<p>A <strong>management objective</strong> is, in COBIT 2019, an
+objective in the APO, BAI, DSS or MEA domains, named "Managed …", that
+describes what management must achieve. The four management domains
+follow the life of I&amp;T in an organisation:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Domain</th>
+<th>Full name</th>
+<th>What management does here</th>
+<th>Security-related example (COBIT 2019 objective)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>APO</td>
+<td>Align, Plan and Organize</td>
+<td>Sets up the strategy, structures, policies and plans that put the
+board's direction into practice</td>
+<td>APO12 Managed risk; APO13 Managed security</td>
+</tr>
+<tr class="even">
+<td>BAI</td>
+<td>Build, Acquire and Implement</td>
+<td>Delivers solutions and changes</td>
+<td>BAI10 Managed configuration</td>
+</tr>
+<tr class="odd">
+<td>DSS</td>
+<td>Deliver, Service and Support</td>
+<td>Runs operations and services day to day</td>
+<td>DSS04 Managed continuity; DSS05 Managed security services</td>
+</tr>
+<tr class="even">
+<td>MEA</td>
+<td>Monitor, Evaluate and Assess</td>
+<td>Checks performance and conformance and reports</td>
+<td>MEA01 Managed performance and conformance monitoring</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two pairs are worth comparing because they look similar:</p>
+<ul>
+<li><strong>EDM03 Ensured risk optimization</strong> (governance) and
+<strong>APO12 Managed risk</strong> (management). The board ensures risk
+stays within appetite; management identifies, assesses, treats and
+reports the risks.</li>
+<li><strong>EDM</strong> monitoring and <strong>MEA</strong> monitoring.
+Both use the word "monitor". In EDM the board monitors whether its
+direction is being achieved; in MEA management monitors its own
+performance and conformance and produces the information the board
+uses.</li>
+</ul>
+<p>The design of COBIT makes the point of this lesson: the governance
+objectives and the management objectives sit in different domains. A
+security activity belongs to management unless it is about setting
+direction, approving the risk appetite and the strategy, assigning
+authority or overseeing the result.</p>
+<h2 id="5-telling-them-apart-in-practice">5. Telling them apart in
+practice</h2>
+<p>Use four questions on any security activity:</p>
+<ol type="1">
+<li><strong>Is it choosing <em>what</em> and <em>how much risk</em>, or
+<em>how</em>?</strong> What and how much: governance. How:
+management.</li>
+<li><strong>Is it approving direction or carrying it out?</strong>
+Approving the information security policy and the risk appetite:
+governance. Writing the standards and procedures that implement the
+policy: management.</li>
+<li><strong>Is it overseeing results or producing them?</strong>
+Reviewing a quarterly security risk report and challenging it:
+governance. Producing the report and the metrics in it: management.</li>
+<li><strong>Who has the authority?</strong> If the decision needs the
+board's or a board committee's approval under the organisation's rules,
+it is governance.</li>
+</ol>
+<p>Worked examples at Gulf Meridian Bank, the fictional UAE bank from
+Session 01:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th>Governance or management</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The board risk committee approves the information security risk
+appetite statement</td>
+<td>Governance (EDM)</td>
+<td>Sets how much risk the bank will take</td>
+</tr>
+<tr class="even">
+<td>The CISO writes the cloud security standard</td>
+<td>Management (APO)</td>
+<td>Turns policy into specific requirements</td>
+</tr>
+<tr class="odd">
+<td>IT deploys multi-factor authentication for remote access</td>
+<td>Management (BAI/DSS)</td>
+<td>Builds and runs a control</td>
+</tr>
+<tr class="even">
+<td>The SOC investigates an alert</td>
+<td>Management (DSS)</td>
+<td>Day-to-day operation</td>
+</tr>
+<tr class="odd">
+<td>The CISO's team reports control test results to the executive
+committee</td>
+<td>Management (MEA)</td>
+<td>Management monitors its own performance</td>
+</tr>
+<tr class="even">
+<td>The board asks why three critical risks have been outside appetite
+for two quarters and sets a deadline for a plan</td>
+<td>Governance (EDM)</td>
+<td>Monitors achievement and directs management</td>
+</tr>
+</tbody>
+</table></div>
+<p>The same person can do both. A non-executive director governs; a
+chief executive who also sits on the board governs in board meetings and
+manages the rest of the week. As in Session 01, classify the activity,
+not the job title.</p>
+<h2 id="6-cobit-7-what-changes">6. COBIT 7: what changes</h2>
+<p>ISACA has announced <strong>COBIT 7</strong>, the next version of the
+framework. On 29 October 2026, ISACA's COBIT 7 page said "Coming
+November 2026". What ISACA's own page confirms so far:</p>
+<ul>
+<li>ISACA describes a <strong>digital platform</strong> for the
+framework;</li>
+<li>it adds <strong>three-tiered assessments</strong> and an
+<strong>improved design guide</strong> for tailoring the governance
+system;</li>
+<li>it addresses <strong>emerging risks, including artificial
+intelligence</strong>.</li>
+</ul>
+<p>What this means for you:</p>
+<ul>
+<li><strong>The principle in this lesson does not change.</strong>
+Separating governance (direct and oversee) from management (plan,
+deliver, operate, check) is older than COBIT 2019 and is also reflected
+in the IIA Three Lines Model and NIST CSF 2.0. Expect COBIT 7 to keep
+it; check the COBIT 7 text when it is published.</li>
+<li><strong>Specific labels may change.</strong> Objective names,
+numbers and domain details may differ in COBIT 7. When you cite COBIT at
+work, always state the version.</li>
+<li><strong>Certification is moving.</strong> Training providers report
+that COBIT 2019 certification is being retired as COBIT 7 arrives; check
+dates on isaca.org before booking any COBIT exam.</li>
+</ul>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health, the fictional Abu Dhabi hospital group from Session
+01, is preparing for its board meeting. The draft agenda has five
+security items:</p>
+<ol type="1">
+<li><p>Approve the purchase of a new endpoint detection product
+recommended by IT.</p></li>
+<li><p>Approve an updated information security risk appetite statement
+that sets zero tolerance for unauthorised disclosure of patient
+records.</p></li>
+<li><p>Review the quarterly report showing that two critical risks have
+been above appetite for six months, and decide what to ask management
+for.</p></li>
+<li><p>Approve the patching procedure for medical devices.</p></li>
+<li><p>Note that the IT team has configured new firewall rules for the
+radiology network.</p></li>
+<li><p>Which items are governance and which are management? Name the
+COBIT 2019 domain that best fits each.</p></li>
+<li><p>Which items should come off the board agenda, and where should
+they be decided instead?</p></li>
+<li><p>Item 3 is the most important governance item. What should the
+board direct management to do?</p></li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>In COBIT 2019, in which domain are the governance objectives, and
+what do its three verbs mean?</li>
+</ol>
+<p>Answer: Evaluate, Direct and Monitor (EDM). The board evaluates
+strategic options and needs, directs management on the chosen options,
+and monitors whether the direction is being achieved.</p>
+<ol start="2" type="1">
+<li>Gulf Meridian Bank's CISO says: "APO13 Managed security and EDM03
+Ensured risk optimization are both about security risk, so the board
+should own both." What is wrong with this?</li>
+</ol>
+<p>Answer: APO13 is a management objective: management runs the security
+programme. EDM03 is a governance objective: the board ensures risk is
+within appetite and oversees it. The board oversees APO13's results but
+does not own or run it.</p>
+<ol start="3" type="1">
+<li>Why should a learner always state the COBIT version when citing an
+objective ID such as APO12?</li>
+</ol>
+<p>Answer: Objective names and numbers can change between versions.
+COBIT 7 is due to succeed COBIT 2019, so an ID without a version may
+point to a different objective.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Board</strong> — The highest-level body charged with
+governance, such as a board of directors or trustees; in the 2026 Three
+Lines Model the term includes its committees.</li>
+<li><strong>COBIT</strong> — ISACA's framework for the governance and
+management of enterprise information and technology; this course teaches
+COBIT 2019, with a note on COBIT 7.</li>
+<li><strong>Evaluate, Direct and Monitor (EDM)</strong> — The COBIT 2019
+governance domain: the board evaluates strategic options, directs
+management on the chosen options and monitors achievement.</li>
+<li><strong>Governance</strong> — The structures and processes the board
+uses to direct, oversee and hold the organisation to account in pursuing
+its objectives.</li>
+<li><strong>Governance objective</strong> — In COBIT 2019, an objective
+in the EDM domain, named "Ensured …", that describes what the board must
+evaluate, direct and monitor.</li>
+<li><strong>Management</strong> — The chief executive and the management
+team, who plan, deliver, operate and check the organisation's activities
+within the direction and authority set by the board.</li>
+<li><strong>Management objective</strong> — In COBIT 2019, an objective
+in the APO, BAI, DSS or MEA domains, named "Managed …", that describes
+what management must achieve.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Governance decides what the organisation should achieve and within
+what risk, and oversees it; management decides how and does the
+work.</li>
+<li>COBIT 2019 has 40 governance and management objectives in five
+domains: governance in EDM (Evaluate, Direct and Monitor), management in
+APO, BAI, DSS and MEA.</li>
+<li>Governance objectives are named "Ensured …" (for example EDM03
+Ensured risk optimization); management objectives are named "Managed …"
+(for example APO13 Managed security).</li>
+<li>COBIT 7 has been announced (ISACA's page said "Coming November 2026"
+on 29 October 2026); the governance-versus-management principle is
+expected to carry over, but always cite the version.</li>
+<li><strong>Practical takeaway:</strong> before an item goes to the
+board, ask "Is this about what, how much risk, or oversight, or is it
+about how?" Only the first belongs on the board agenda.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>COBIT (framework hub), ISACA: <a
+href="https://www.isaca.org/resources/cobit">https://www.isaca.org/resources/cobit</a></li>
+<li>"A New COBIT Is in Town" (COBIT 2019 overview), ISACA Industry News,
+2018: <a
+href="https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks">https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks</a></li>
+<li>"Using COBIT 2019 to Plan and Execute an Organization Transformation
+Strategy", ISACA Industry News, 2020: <a
+href="https://www.isaca.org/resources/news-and-trends/industry-news/2020/using-cobit-2019-to-plan-and-execute-an-organization-transformation-strategy">https://www.isaca.org/resources/news-and-trends/industry-news/2020/using-cobit-2019-to-plan-and-execute-an-organization-transformation-strategy</a></li>
+<li>"Evaluating Business Service Continuity and Availability Using COBIT
+2019", ISACA Industry News, 2020: <a
+href="https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019">https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019</a></li>
+<li>COBIT 7 (announcement page), ISACA, checked 29 October 2026: <a
+href="https://www.isaca.org/campaigns/cobit-7-teaser">https://www.isaca.org/campaigns/cobit-7-teaser</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S01-exercise.html">← Exercise 01 — Who owns it?</a><a href="S02-L02.html">S02-L02 — Boards and committees for security oversight →</a></nav></main></body></html>

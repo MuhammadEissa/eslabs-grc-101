@@ -1,0 +1,136 @@
+Exercise 08 worksheet — Tier the suppliers, assess Qamar Ledger Cloud and complete the BIA (Gulf Meridian Bank)
+
+Complete Exercise 08 (see the exercise lesson in this session) using S08-supplier-tiering.csv, S08-due-diligence-questionnaire.csv and S08-bia-worksheet.csv, then copy this template into your answer and fill in every section. Use only the fictional organisations and suppliers in the scenario; do not include real employer names, suppliers or documents.
+
+Ratings for factors: High / Medium / Low. Tiers: Tier 1 / Tier 2 / Tier 3. Questionnaire ratings: Satisfactory / Partially satisfactory / Unsatisfactory / Not evidenced. Recommendation: Approve / Approve with conditions / Do not approve.
+
+1. Part A Step 1: supplier tiering
+V01
+- Criticality / Data / Access / Substitutability:
+- Tier:
+- Reason:
+
+V02
+- Criticality / Data / Access / Substitutability:
+- Tier:
+- Reason:
+
+V03
+- Criticality / Data / Access / Substitutability:
+- Tier:
+- Reason:
+
+V04
+- Criticality / Data / Access / Substitutability:
+- Tier:
+- Reason:
+
+V05
+- Criticality / Data / Access / Substitutability:
+- Tier:
+- Reason:
+
+2. Part A Step 2: Qamar Ledger Cloud questionnaire
+Q01
+- Rating:
+- Comment:
+
+Q02
+- Rating:
+- Comment:
+
+Q03
+- Rating:
+- Comment:
+
+Q04
+- Rating:
+- Comment:
+
+Q05
+- Rating:
+- Comment:
+
+Q06
+- Rating:
+- Comment:
+
+Q07
+- Rating:
+- Comment:
+
+Q08
+- Rating:
+- Comment:
+
+Q09
+- Rating:
+- Comment:
+
+Q10
+- Rating:
+- Comment:
+
+Q11
+- Rating:
+- Comment:
+
+Q12
+- Rating:
+- Comment:
+
+Fourth parties named in the answers:
+
+Concentration risk observed:
+
+Recommendation and reason:
+
+Conditions (up to five; mark each 'before signature' or 'after signature by <date>'):
+1.
+2.
+3.
+4.
+5.
+
+3. Part B: BIA
+P01
+- MTD:
+- RTO (and why):
+- RPO (and why):
+- Recovery priority:
+- Supplier gap or note:
+
+P02
+- MTD:
+- RTO (and why):
+- RPO (and why):
+- Recovery priority:
+- Supplier gap or note:
+
+P03
+- MTD:
+- RTO (and why):
+- RPO (and why):
+- Recovery priority:
+- Supplier gap or note:
+
+P04
+- MTD:
+- RTO (and why):
+- RPO (and why):
+- Recovery priority:
+- Supplier gap or note:
+
+P05
+- MTD:
+- RTO (and why):
+- RPO (and why):
+- Recovery priority:
+- Supplier gap or note:
+
+Providers that appear more than once in key_dependencies:
+
+4. Discussion questions (two to five sentences each)
+Q1. Two realistic options for closing the gap between the BIA and Qamar Ledger Cloud's resilience answers, and who should decide.
+Q2. Where is the concentration risk, and where is the fourth-party risk? Why would a review of Qamar Ledger Cloud on its own not reveal the concentration?
+Q3. Why can Falaj Cooling Services (V04) be Tier 1 without seeing any data, and what should its due diligence focus on?

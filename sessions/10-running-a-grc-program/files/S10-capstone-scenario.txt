@@ -1,0 +1,151 @@
+GRC 101 - Capstone - Scenario fact pack
+Al Noor Health Digital Care (ANDC)
+ESLabs Academy - fictional organisation for course use only
+
+All names, figures and events below are fictional. Al Noor Health Digital
+Care is a fictional subsidiary of Al Noor Health, the course's fictional
+Abu Dhabi hospital group. Do not use real organisations, employers or
+documents in your capstone.
+
+------------------------------------------------------------------------
+1. THE ORGANISATION
+------------------------------------------------------------------------
+Al Noor Health Digital Care (ANDC) is a wholly owned subsidiary of Al Noor
+Health, set up in January 2026 in Abu Dhabi to deliver digital health
+services to patients at home. It has about 140 staff: doctors and nurses
+working in shifts (some from home), a digital and technology team of 25,
+a patient support team, a pharmacy and delivery coordination team, and
+small finance, HR and GRC functions.
+
+Registered patients: 20,000 at the end of Q3 2026. The board's growth plan
+is 60,000 registered patients by the end of 2027.
+
+ANDC has its own board, with three Al Noor Health executives and two
+independent members. The board has an Audit and Risk Committee (ARC),
+chaired by an independent member, which meets quarterly. Al Noor Health's
+group internal audit function provides internal audit to ANDC under a
+service agreement and reports to the ARC on ANDC matters.
+
+Key roles (use roles, not names, in your pack):
+- Chief Executive Officer (CEO)
+- Medical Director (clinical services and patient safety)
+- Chief Technology Officer (CTO) (platforms, integration, IT operations)
+- Head of Digital Operations (day-to-day running of the telehealth service)
+- Head of Pharmacy and Delivery
+- Finance Director (also responsible for procurement)
+- HR Manager
+- Head of GRC (second line: risk, compliance, information security
+  governance; also the data protection lead)
+- GRC Analyst (second line; reports to the Head of GRC)  <- this is you
+- Group Head of Internal Audit (Al Noor Health; third line for ANDC)
+
+------------------------------------------------------------------------
+2. SERVICES
+------------------------------------------------------------------------
+S1 Telehealth consultations: patients book and hold video consultations
+   with doctors in the Al Noor app; doctors read and update the patient's
+   record in the group electronic medical record (EMR) during the call.
+   Hours: 07:00-23:00, seven days a week.
+S2 Remote patient monitoring: patients with chronic conditions use home
+   blood-pressure and glucose devices that send readings to a monitoring
+   platform; nurses review alerts from 07:00 to 23:00.
+S3 E-prescriptions and home medicine delivery: doctors issue
+   e-prescriptions; the pharmacy team prepares orders; a delivery partner
+   delivers them.
+S4 Online payment: self-pay patients pay by card in the app. Card details
+   are entered on a payment page hosted by the payment service provider;
+   ANDC systems do not store full card numbers.
+
+------------------------------------------------------------------------
+3. SUPPLIERS (THIRD PARTIES)
+------------------------------------------------------------------------
+V1 Telehealth platform provider - software as a service; hosts the video
+   and booking platform in a cloud region in the UAE. Contract: 99.5%
+   monthly availability; no recovery time stated; security schedule
+   included.
+V2 App development company - built and maintains the Al Noor app;
+   developers have remote access to the test and production environments.
+V3 Remote monitoring platform provider - supplies devices and the data
+   platform. Its latest security questionnaire (May 2026) reveals that it
+   uses another company to host the monitoring data; that company is not
+   named in ANDC's contract.
+V4 Payment service provider - hosts the payment page and processes card
+   payments.
+V5 Medicine delivery partner - receives patient name, address, phone
+   number and a sealed package; uses its own driver app.
+V6 Cloud infrastructure provider - hosts ANDC's integration layer, which
+   connects the app, the telehealth platform, the monitoring platform and
+   the group EMR.
+
+------------------------------------------------------------------------
+4. WHAT IS ALREADY IN PLACE
+------------------------------------------------------------------------
+- ANDC adopted Al Noor Health's group information security policy and
+  topic-specific policies "by reference" in February 2026. There is no
+  ANDC-specific policy for clinicians working from home (remote clinical
+  work), although 30 doctors and nurses do so.
+- A first risk register (12 risks) was drafted by the CTO in March 2026.
+  Ratings were never reviewed with business owners.
+- No Statement of Applicability exists for ANDC. Al Noor Health group
+  runs an ISMS aligned with ISO/IEC 27001:2022, but ANDC is NOT yet in
+  its scope. The ANDC board wants ANDC brought into the group ISMS, ready
+  for an ISO/IEC 27001 certification audit, by the end of 2027.
+- No obligations register exists for ANDC.
+- Supplier contracts V1-V6 were signed by the Finance Director. Only V1
+  and V4 have been through a security due-diligence review.
+- No business impact analysis (BIA) has been done.
+- Policy exceptions: 4 open; 2 are past their expiry date.
+
+------------------------------------------------------------------------
+5. EVENTS IN 2026
+------------------------------------------------------------------------
+E1 (12 August) S1 telehealth platform outage of 3 hours on a Thursday
+   evening, caused by a failed change at V1. 46 consultations were
+   cancelled; 3 patients were sent to the emergency department as a
+   precaution. V1's post-incident report arrived 19 days later.
+E2 (July) Two patient complaints that consultations were overheard: in
+   both cases a doctor was working from home in a shared space.
+E3 (September) Group internal audit's review of ANDC access management
+   tested a sample of 25 staff who left between February and July 2026.
+   For 6 of the 25, telehealth platform accounts were still active more
+   than 30 days after the leaving date; one of the 6 accounts had been used
+   to log in 9 days after the person left. ANDC's access standard
+   (adopted from the group) requires access to be removed by the end of
+   the leaving day. HR sends leaver notifications by email to the IT
+   service desk; the telehealth platform is administered separately by
+   the Digital Operations team, which is not on the email list.
+E4 (September) The integration layer's backups run daily, but a restore
+   has never been tested.
+E5 (October) The ARC asked: "Are we safe to scale from 20,000 to 60,000
+   patients next year, and what do you need from us?"
+
+------------------------------------------------------------------------
+6. RISK APPETITE (approved by the ANDC board, March 2026)
+------------------------------------------------------------------------
+- Patient safety: LOW appetite. We will not accept risks that could
+  plausibly lead to patient harm from our digital services.
+- Privacy and confidentiality of patient information: LOW appetite.
+- Service availability: MODERATE appetite. Tolerance: telehealth
+  availability of at least 99.5% in each month during service hours.
+- Regulatory compliance: LOW appetite.
+- Growth and innovation: HIGH appetite for new digital services, provided
+  the above appetites are respected.
+- Tolerance set by the ARC in June 2026: critical vulnerabilities on
+  internet-facing systems fixed within 14 days.
+
+------------------------------------------------------------------------
+7. MONITORING DATA
+------------------------------------------------------------------------
+See S10-andc-metrics-data.csv for quarterly data from Q1 to Q3 2026.
+
+------------------------------------------------------------------------
+8. WHAT YOU MUST DECIDE YOURSELF
+------------------------------------------------------------------------
+- Which laws, regulations, contracts and voluntary frameworks apply to
+  ANDC, and why (use Session 07). This course explains obligations at
+  foundation level; it is not legal advice.
+- Which tier each supplier is in: Tier 1 (critical), Tier 2
+  (significant) or Tier 3 (low) (use Session 08's tiering rule).
+- Ratings, owners, treatments, indicators, thresholds and targets, based on
+  the facts above and the appetite. Where you must assume a fact, state
+  the assumption in one line.

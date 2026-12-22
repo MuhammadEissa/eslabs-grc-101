@@ -1,0 +1,366 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S02-L04 — Aligning security strategy with business objectives | GRC 101</title><meta name="description" content="Session 02: Governance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/02-governance/S02-L04-aligning-security-strategy-with-business-objectives.md">View on GitHub</a></div></div><main><p class="ses">Session 02: Governance</p><h1>S02-L04 — Aligning security strategy with business objectives</h1><h2 id="overview">Overview</h2>
+<p>A security strategy that lists tools ("buy a new SIEM, deploy EDR")
+will not win a board's support or survive a budget round. One that shows
+how security lets the organisation reach its own objectives, within the
+risk it has agreed to take, usually will. This lesson shows how to start
+from the business, using the NIST CSF 2.0 Govern function and COBIT's
+goals cascade, and how to keep the strategy aligned once it is
+running.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S02-O4</strong> Explain how security strategy aligns
+with business objectives</li>
+</ul>
+<h2 id="1-what-a-security-strategy-is">1. What a security strategy
+is</h2>
+<p>A <strong>security strategy</strong> is a plan, approved by
+leadership, that sets the security objectives, priorities, resources and
+roadmap needed to support the organisation's business objectives within
+its risk appetite. <strong>Risk appetite</strong> is the types and
+amount of risk an organisation is willing to accept in pursuit of its
+objectives; the board sets it.</p>
+<p>A strategy usually covers three to five years and answers four
+questions:</p>
+<ol type="1">
+<li><strong>Where is the business going?</strong> Its objectives,
+services, markets and obligations.</li>
+<li><strong>Where is security today?</strong> Current capabilities, main
+risks, gaps.</li>
+<li><strong>Where does security need to be, and by when?</strong>
+Security objectives and a target state.</li>
+<li><strong>How will we get there and know it is working?</strong>
+Initiatives, resources, roadmap and measures.</li>
+</ol>
+<p>The first question comes first. A strategy that begins with question
+3 is a wish list; a strategy that begins with question 1 is aligned.</p>
+<h2 id="2-start-from-the-business-nist-csf-20-govern">2. Start from the
+business: NIST CSF 2.0 Govern</h2>
+<p>NIST CSF 2.0 places a <strong>Govern</strong> function at the centre
+of its other five functions (Identify, Protect, Detect, Respond,
+Recover), because it informs how the organisation implements them. The
+<strong>Govern function (NIST CSF 2.0)</strong> is the CSF 2.0 function
+under which the organisation's cybersecurity risk management strategy,
+expectations and policy are established, communicated and monitored.
+NIST says Govern "provides outcomes to inform what an organization may
+do to achieve and prioritize the outcomes of the other five
+Functions".</p>
+<p>Govern has six categories:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>ID</th>
+<th>What it asks for, in short</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Organizational Context</td>
+<td>GV.OC</td>
+<td>Understand the mission, stakeholders, obligations and
+dependencies</td>
+</tr>
+<tr class="even">
+<td>Risk Management Strategy</td>
+<td>GV.RM</td>
+<td>Set risk objectives, appetite and tolerance, and how risk decisions
+are made</td>
+</tr>
+<tr class="odd">
+<td>Roles, Responsibilities, and Authorities</td>
+<td>GV.RR</td>
+<td>Make leadership accountable and roles clear (Lesson S02-L03)</td>
+</tr>
+<tr class="even">
+<td>Policy</td>
+<td>GV.PO</td>
+<td>Establish, communicate and enforce policy (Session 03)</td>
+</tr>
+<tr class="odd">
+<td>Oversight</td>
+<td>GV.OV</td>
+<td>Use results to review and adjust the strategy</td>
+</tr>
+<tr class="even">
+<td>Cybersecurity Supply Chain Risk Management</td>
+<td>GV.SC</td>
+<td>Manage risks from suppliers (Session 08)</td>
+</tr>
+</tbody>
+</table></div>
+<p>For alignment, start with <strong>GV.OC</strong>. Its first outcome
+is that "the organizational mission is understood and informs
+cybersecurity risk management" (GV.OC-01). The other GV.OC outcomes ask
+you to understand stakeholders' needs and expectations, the legal,
+regulatory and contractual requirements, the critical services others
+depend on, and what the organisation itself depends on. Then
+<strong>GV.RM</strong> turns that context into risk management
+objectives "agreed to by organizational stakeholders" (GV.RM-01) and
+into risk appetite and tolerance statements (GV.RM-02).</p>
+<p>In practice, before writing a single security objective, collect:</p>
+<ul>
+<li>the business strategy and the board's top objectives for the
+period;</li>
+<li>the critical services and the stakeholders who depend on them;</li>
+<li>the obligations (laws, regulators' rules, contracts) in the
+obligations register;</li>
+<li>the board-approved risk appetite;</li>
+<li>the top risks in the risk register.</li>
+</ul>
+<h2 id="3-cobits-goals-cascade">3. COBIT's goals cascade</h2>
+<p>COBIT 2019 offers a structured way to link business goals to I&amp;T
+work. The <strong>goals cascade</strong> is, in COBIT 2019, the
+translation of stakeholder needs into enterprise goals, then alignment
+goals, then priorities among governance and management objectives.</p>
+<ul>
+<li>An <strong>enterprise goal</strong> is, in COBIT 2019, a
+business-level goal derived from stakeholder needs, such as managed
+digital transformation programmes, that information and technology must
+support.</li>
+<li>An <strong>alignment goal</strong> is, in COBIT 2019, an
+I&amp;T-related goal that links enterprise goals to the governance and
+management objectives that support them.</li>
+</ul>
+<pre class="text"><code>Stakeholder needs (board, customers, regulators)
+        |
+        v
+Enterprise goals          e.g. managed digital transformation programmes
+        |
+        v
+Alignment goals           I&amp;T-related goals that support them
+        |
+        v
+Governance and management objectives to prioritise
+                          e.g. EDM03, APO12, APO13, DSS05</code></pre>
+<p><em>Course diagram based on ISACA's description of the COBIT 2019
+goals cascade.</em></p>
+<p>COBIT provides standard lists of enterprise and alignment goals so
+that organisations do not invent their own wording. You do not have to
+use COBIT's lists to apply the idea. The point is the direction of
+travel: <strong>every security objective should trace upwards to a
+business goal and a stakeholder need.</strong> If it cannot, either the
+objective is unnecessary or the business goal is missing from your
+analysis.</p>
+<h2 id="4-a-worked-alignment-at-gulf-meridian-bank">4. A worked
+alignment at Gulf Meridian Bank</h2>
+<p>Gulf Meridian Bank's board has set three objectives for the next
+three years (fictional):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Business objective</th>
+<th>Security objective that supports it</th>
+<th>Example initiatives</th>
+<th>How progress is measured</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Double the number of customers using the mobile app</td>
+<td>Customers can trust digital channels: fraud and account takeover
+stay within appetite</td>
+<td>Stronger customer authentication; fraud monitoring on mobile
+transactions</td>
+<td>Account takeover cases per 10,000 active users (KRI); share of
+customers using strong authentication (KPI)</td>
+</tr>
+<tr class="even">
+<td>Move 60% of applications to cloud services</td>
+<td>Cloud services meet the bank's security standards and the
+regulator's outsourcing rules from day one</td>
+<td>Cloud security standard; security review in every migration; cloud
+configuration monitoring</td>
+<td>Migrations completed with security sign-off (KPI); critical cloud
+misconfigurations open more than 7 days (KRI)</td>
+</tr>
+<tr class="odd">
+<td>Keep payment services available at all times</td>
+<td>Recover critical services within the agreed time after a cyber
+attack</td>
+<td>Immutable backups; ransomware recovery exercise twice a year</td>
+<td>Recovery time achieved in exercises versus target (KPI)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two measures appear in the table:</p>
+<ul>
+<li>A <strong>key performance indicator (KPI)</strong> is a measure of
+how well an activity or programme is achieving its objective, for
+example the share of migrations completed with security sign-off.</li>
+<li>A <strong>key risk indicator (KRI)</strong> is a measure that gives
+early warning that a risk is rising towards or beyond appetite, for
+example the number of critical cloud misconfigurations left open.</li>
+</ul>
+<p>Sessions 05 and 10 develop KPIs and KRIs in depth.</p>
+<p>Notice what is <em>not</em> in the table: "buy a SIEM". Tools appear
+inside initiatives only when they serve a security objective that serves
+a business objective.</p>
+<h2 id="5-communicating-the-strategy-up-and-down">5. Communicating the
+strategy up and down</h2>
+<p>NIST CSF 2.0 describes information flowing two ways "between
+executives who focus on the organization's priorities and strategic
+direction and managers" who manage specific cybersecurity risks, and
+between managers and the practitioners who run the technology.
+Executives "communicate expectations about risk appetite,
+accountability, and resources"; practitioners provide KPIs and KRIs back
+up the chain.</p>
+<p>CSF 2.0 gives two tools for making the strategy concrete:</p>
+<ul>
+<li><strong>Current Profile (NIST CSF 2.0)</strong> — The cybersecurity
+outcomes an organisation is currently achieving, or attempting to
+achieve, and how far each is achieved.</li>
+<li><strong>Target Profile (NIST CSF 2.0)</strong> — The cybersecurity
+outcomes an organisation has selected and prioritised to achieve its
+risk management objectives; compared with the Current Profile to find
+gaps.</li>
+</ul>
+<p>The gap between the two profiles becomes the strategy's roadmap. CSF
+2.0 also offers four <strong>Tiers</strong> (Partial, Risk Informed,
+Repeatable, Adaptive) that describe how rigorous an organisation's
+cybersecurity risk governance and management practices are; a strategy
+might aim to move from Tier 2 to Tier 3, for example.</p>
+<p>Tailor the message to the audience:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Audience</th>
+<th>What they need from the strategy</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Board and its risk committee</td>
+<td>How security supports the business objectives; top risks against
+appetite; investment needed and what it buys; three to five
+measures</td>
+</tr>
+<tr class="even">
+<td>Executives</td>
+<td>Priorities, dependencies on their areas, resources and decisions
+needed</td>
+</tr>
+<tr class="odd">
+<td>Managers and practitioners</td>
+<td>The roadmap, standards and targets for their area</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="6-keeping-the-strategy-aligned">6. Keeping the strategy
+aligned</h2>
+<p>Alignment is not a one-off. The Oversight category of CSF 2.0 expects
+that "cybersecurity risk management strategy outcomes are reviewed to
+inform and adjust strategy and direction" (GV.OV-01). Review the
+strategy:</p>
+<ul>
+<li>at least once a year, as part of the business planning cycle;</li>
+<li>after a major change: a new business objective, acquisition, new
+regulation or major incident;</li>
+<li>when measures show an objective is off track or a risk is
+persistently outside appetite.</li>
+</ul>
+<p>Each review should ask whether the business objectives have changed,
+whether the security objectives still trace to them, and whether
+resources are still matched to the top risks.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank's new CISO presents a draft three-year security
+strategy to the executive committee. Its five priorities are: replace
+the SIEM, deploy a new email gateway, achieve ISO/IEC 27001
+certification, hire six SOC analysts, and "mature security culture".
+There is no reference to the bank's business objectives, the risk
+appetite or the risk register. The chief executive says: "I can't tell
+which of these helps our mobile growth or the cloud programme, so I
+can't defend the budget to the board."</p>
+<ol type="1">
+<li>Using the four strategy questions in section 1, explain what is
+missing from the draft.</li>
+<li>Pick two of the five priorities and rewrite each as a security
+objective that traces to one of the bank's business objectives in
+section 4.</li>
+<li>Which NIST CSF 2.0 Govern categories should the CISO work through
+first to fix the draft, and why?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Which NIST CSF 2.0 Govern category is about understanding the
+mission, stakeholders, obligations and dependencies?</li>
+</ol>
+<p>Answer: Organizational Context (GV.OC).</p>
+<ol start="2" type="1">
+<li>In COBIT 2019's goals cascade, what comes between enterprise goals
+and the governance and management objectives?</li>
+</ol>
+<p>Answer: Alignment goals: the I&amp;T-related goals that link
+enterprise goals to the objectives that support them.</p>
+<ol start="3" type="1">
+<li>A security initiative cannot be traced to any business objective or
+top risk. What should you do?</li>
+</ol>
+<p>Answer: Question it. Either it is not needed now, or the analysis has
+missed a business objective, obligation or risk that justifies it; find
+which, and document the link or drop the initiative.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Alignment goal</strong> — In COBIT 2019, an I&amp;T-related
+goal that links enterprise goals to the governance and management
+objectives that support them.</li>
+<li><strong>Current Profile (NIST CSF 2.0)</strong> — The cybersecurity
+outcomes an organisation is currently achieving, or attempting to
+achieve, and how far each is achieved.</li>
+<li><strong>Enterprise goal</strong> — In COBIT 2019, a business-level
+goal derived from stakeholder needs, such as managed digital
+transformation programmes, that information and technology must
+support.</li>
+<li><strong>Goals cascade</strong> — In COBIT 2019, the translation of
+stakeholder needs into enterprise goals, then alignment goals, then
+priorities among governance and management objectives.</li>
+<li><strong>Govern function (NIST CSF 2.0)</strong> — The CSF 2.0
+function under which the organisation's cybersecurity risk management
+strategy, expectations and policy are established, communicated and
+monitored.</li>
+<li><strong>Key performance indicator (KPI)</strong> — A measure of how
+well an activity or programme is achieving its objective.</li>
+<li><strong>Key risk indicator (KRI)</strong> — A measure that gives
+early warning that a risk is rising towards or beyond appetite.</li>
+<li><strong>Risk appetite</strong> — The types and amount of risk an
+organisation is willing to accept in pursuit of its objectives; the
+board sets it.</li>
+<li><strong>Security strategy</strong> — A plan, approved by leadership,
+that sets the security objectives, priorities, resources and roadmap
+needed to support the organisation's business objectives within its risk
+appetite.</li>
+<li><strong>Target Profile (NIST CSF 2.0)</strong> — The cybersecurity
+outcomes an organisation has selected and prioritised to achieve its
+risk management objectives; compared with the Current Profile to find
+gaps.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A security strategy sets objectives, priorities, resources and a
+roadmap to support the business objectives within risk appetite; it
+starts from the business, not from tools.</li>
+<li>NIST CSF 2.0 Govern provides the starting points: Organizational
+Context (GV.OC) for the mission, stakeholders and obligations, and Risk
+Management Strategy (GV.RM) for objectives and appetite.</li>
+<li>COBIT 2019's goals cascade links stakeholder needs to enterprise
+goals, alignment goals and the objectives to prioritise.</li>
+<li>Current and Target Profiles turn the strategy into a gap-based
+roadmap; Oversight (GV.OV) keeps it aligned through regular review.</li>
+<li><strong>Practical takeaway:</strong> for every security initiative,
+write one line that links it to a business objective and a measure. If
+you cannot write the line, the initiative is not yet justified.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li><em>The NIST Cybersecurity Framework (CSF) 2.0</em>, NIST CSWP 29,
+26 February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST CSF 2.0 Reference Tool, National Institute of Standards and
+Technology: <a
+href="https://csrc.nist.gov/Projects/cybersecurity-framework/Filters">https://csrc.nist.gov/Projects/cybersecurity-framework/Filters</a></li>
+<li>"Using COBIT 2019 to Plan and Execute an Organization Transformation
+Strategy", ISACA Industry News, 2020: <a
+href="https://www.isaca.org/resources/news-and-trends/industry-news/2020/using-cobit-2019-to-plan-and-execute-an-organization-transformation-strategy">https://www.isaca.org/resources/news-and-trends/industry-news/2020/using-cobit-2019-to-plan-and-execute-an-organization-transformation-strategy</a></li>
+<li>COBIT (framework hub), ISACA: <a
+href="https://www.isaca.org/resources/cobit">https://www.isaca.org/resources/cobit</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S02-L03.html">← S02-L03 — RACI: who decides, who does, who is told</a><a href="S02-L05.html">S02-L05 — The security governance charter →</a></nav></main></body></html>

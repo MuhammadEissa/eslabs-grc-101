@@ -1,0 +1,354 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab 06 — Control mapping for Gulf Meridian Bank | GRC 101</title><meta name="description" content="Session 06: Control Frameworks"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/06-control-frameworks/lab.md">View on GitHub</a></div></div><main><p class="ses">Session 06: Control Frameworks</p><h1>Lab 06 — Control mapping for Gulf Meridian Bank</h1><div class="files"><h2>Files for this practice</h2><ul><li><a href="../sessions/06-control-frameworks/files/S06-control-mapping-template.csv" download>Lab 06 control mapping template (CSV)</a></li><li><a href="../sessions/06-control-frameworks/files/S06-soa-template.csv" download>Lab 06 Statement of Applicability template (CSV)</a></li><li><a href="../sessions/06-control-frameworks/files/S06-framework-extract.txt" download>Lab 06 framework extract: Annex A titles, CSF 2.0 subcategories, CIS v8.1 Safeguards (TXT)</a></li><li><a href="../sessions/06-control-frameworks/worksheet.txt" download>Worksheet to fill in</a></li></ul></div><h2 id="objectives">Objectives</h2>
+<p>By the end of this lab you will be able to:</p>
+<ul>
+<li><strong>GRC101-S06-O5</strong> Map eight controls from a bank's
+control library to ISO/IEC 27001:2022 Annex A, NIST CSF 2.0 and CIS
+Controls v8.1, with a mapping strength and a rationale for each
+link.</li>
+<li><strong>GRC101-S06-O6</strong> Correct and write Statement of
+Applicability entries with specific, factual and traceable
+justifications.</li>
+<li><strong>GRC101-S06-O1</strong> Classify each control by type and
+category before you map it.</li>
+</ul>
+<p>Time: about 1.5 hours. In class you have 70 minutes (Part A 40, Part
+B 20, Part C 5, peer review 5); finish any remaining rows after
+class.</p>
+<h2 id="scenario">Scenario</h2>
+<p>Gulf Meridian Bank is the fictional UAE bank you have met throughout
+this course. It holds an ISO/IEC 27001:2022 certificate for its
+information security management system (ISMS), reports to its board risk
+committee using NIST CSF 2.0, and has adopted the CIS Controls v8.1 as
+the technical baseline for IT. The Head of GRC wants one control library
+mapped to all three frameworks, so that each control is tested once and
+the results are reused for the ISO/IEC 27001 surveillance audit, the CSF
+Current Profile and the regulator's questionnaires.</p>
+<p>You are a GRC analyst in the second line. Your first task is to map
+eight controls. Your second is to fix a colleague's draft Statement of
+Applicability (SoA) entries before the ISMS manager sends the SoA to the
+information security steering committee.</p>
+<p><strong>Controls to map</strong> (from the bank's control
+library):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Description</th>
+<th>Owner</th>
+<th>Frequency</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>C-031</td>
+<td>Each quarter, system owners review all privileged accounts on
+in-scope systems; access no longer needed is removed within five working
+days</td>
+<td>Head of IT Operations</td>
+<td>Quarterly</td>
+<td>Signed review reports; removal tickets</td>
+</tr>
+<tr class="even">
+<td>C-052</td>
+<td>Multi-factor authentication (MFA) is required for all remote access
+to the bank's network and for all administrative access to servers,
+network devices and cloud consoles</td>
+<td>Head of IT Security Operations</td>
+<td>Continuous</td>
+<td>Configuration export; quarterly exception report</td>
+</tr>
+<tr class="odd">
+<td>C-058</td>
+<td>Operating system and application security patches are deployed
+through automated patch management every month; critical patches on
+internet-facing systems within 14 days</td>
+<td>Head of IT Operations</td>
+<td>Monthly</td>
+<td>Patch compliance report</td>
+</tr>
+<tr class="even">
+<td>C-063</td>
+<td>Core banking and card platform databases are backed up daily to an
+isolated, immutable store; a sample of backups is restored and checked
+each quarter</td>
+<td>Head of IT Infrastructure</td>
+<td>Daily; restore test quarterly</td>
+<td>Backup job logs; restore test records</td>
+</tr>
+<tr class="odd">
+<td>C-070</td>
+<td>The security operations centre (SOC) monitors security information
+and event management (SIEM) alerts 24/7 and triages every high-severity
+alert within 15 minutes</td>
+<td>Head of IT Security Operations</td>
+<td>Continuous</td>
+<td>Alert queue metrics; sampled tickets</td>
+</tr>
+<tr class="even">
+<td>C-077</td>
+<td>All staff complete security awareness training on joining and every
+year, and receive at least four phishing simulations a year</td>
+<td>CISO</td>
+<td>Annual; quarterly simulations</td>
+<td>Training completion report; simulation results</td>
+</tr>
+<tr class="odd">
+<td>C-083</td>
+<td>Procurement includes the bank's standard security schedule (incident
+notification, right to audit, data protection, return or deletion of
+data at exit) in every IT service contract; Legal approves any
+deviation</td>
+<td>Head of Procurement</td>
+<td>Every new or renewed contract</td>
+<td>Contract register; signed schedules; deviation approvals</td>
+</tr>
+<tr class="even">
+<td>C-090</td>
+<td>Entry to the primary data centre is by personal badge and PIN; the
+access list is reviewed every quarter by Facilities Security</td>
+<td>Head of Facilities</td>
+<td>Continuous; review quarterly</td>
+<td>Badge system configuration; access list reviews</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Facts for the SoA</strong> (true at the time of the lab):</p>
+<ul>
+<li>The digital channels team (12 developers) builds the mobile banking
+app in-house. The internet banking portal is developed and maintained by
+an external software vendor under contract.</li>
+<li>The bank uses a cloud email and collaboration service for all staff.
+A cloud security standard has been drafted but not yet approved; cloud
+configuration is reviewed only when projects ask.</li>
+<li>Internal audit report IA-2026-04 found that C-031 privileged access
+reviews were not performed in two of the last four quarters. Action
+ACT-131 (automated review reminders and escalation to the CISO) is due
+by the end of next quarter.</li>
+<li>Backups (C-063) are in place for core banking and the card platform.
+Restore tests in the last four quarters were all completed and
+passed.</li>
+<li>Badge access (C-090) protects the primary data centre. The disaster
+recovery site is a colocation facility run by a provider whose contract
+includes the bank's security schedule.</li>
+</ul>
+<p><strong>Risk register and obligations extract</strong> (use these IDs
+in your justifications):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Item</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R-014</td>
+<td>Privileged access misuse on core banking (risk)</td>
+</tr>
+<tr class="even">
+<td>R-022</td>
+<td>Insider fraud (risk)</td>
+</tr>
+<tr class="odd">
+<td>R-031</td>
+<td>Ransomware encrypts core banking data (risk)</td>
+</tr>
+<tr class="even">
+<td>R-036</td>
+<td>Phishing leads to stolen staff credentials (risk)</td>
+</tr>
+<tr class="odd">
+<td>R-040</td>
+<td>A supplier's security failure exposes customer data (risk)</td>
+</tr>
+<tr class="even">
+<td>R-045</td>
+<td>Unauthorised physical access to the data centre (risk)</td>
+</tr>
+<tr class="odd">
+<td>R-048</td>
+<td>Vulnerabilities in mobile or internet banking software are exploited
+(risk)</td>
+</tr>
+<tr class="even">
+<td>R-053</td>
+<td>Misconfigured cloud services expose bank data (risk)</td>
+</tr>
+<tr class="odd">
+<td>OB-007</td>
+<td>Card data standard: review user access regularly (obligation)</td>
+</tr>
+<tr class="even">
+<td>OB-012</td>
+<td>Internal access control policy (obligation)</td>
+</tr>
+<tr class="odd">
+<td>OB-019</td>
+<td>Regulator's outsourcing requirements for material service providers
+(obligation)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A colleague's draft SoA entries</strong> (each one needs
+correcting):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Annex A control</th>
+<th>Applicable?</th>
+<th>Justification</th>
+<th>Implementation status</th>
+<th>Implementing controls</th>
+<th>Evidence / reference</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>8.2 Privileged access rights</td>
+<td>Yes</td>
+<td>Best practice</td>
+<td>Implemented</td>
+<td>C-031</td>
+<td></td>
+<td>CISO</td>
+</tr>
+<tr class="even">
+<td>8.28 Secure coding</td>
+<td>No</td>
+<td>We buy our software</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>8.30 Outsourced development</td>
+<td>No</td>
+<td>Not yet implemented</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>5.23 Information security for use of cloud services</td>
+<td>No</td>
+<td>All our systems are on premises</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>7.2 Physical entry</td>
+<td>Yes</td>
+<td></td>
+<td>Implemented</td>
+<td></td>
+<td></td>
+<td>Facilities</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="instructions">Instructions</h2>
+<h3 id="part-a-map-the-controls-about-40-minutes-in-class">Part A: map
+the controls (about 40 minutes in class)</h3>
+<ol type="1">
+<li>Download <code>S06-control-mapping-template.csv</code> and
+<code>S06-framework-extract.txt</code> from this lesson's resources. The
+extract lists the Annex A control titles, CSF 2.0 subcategories and CIS
+v8.1 Safeguards you may choose from, including some that do not fit. Use
+only IDs from the extract or from the official sources in the
+references.</li>
+<li>For each of the eight controls, record its primary
+<strong>type</strong> and <strong>category</strong> (Lesson
+S06-L01).</li>
+<li>For each framework, choose the <strong>primary</strong> mapping: one
+Annex A control, one CSF 2.0 subcategory and one CIS v8.1 Safeguard. Add
+at most one secondary mapping per framework where it really applies. If
+nothing fits, write "None" and treat it as a gap.</li>
+<li>Rate each primary mapping <strong>full</strong>,
+<strong>partial</strong> or <strong>none</strong> (Lesson S06-L05), and
+write a one-line rationale that explains the rating.</li>
+<li>Write every reference with its ID and title, for example "8.13
+Information backup", "PR.DS-11" or "CIS v8.1 11.2 Perform Automated
+Backups". Do not use ISO/IEC 27001:2013 or CSF 1.1 identifiers.</li>
+</ol>
+<h3 id="part-b-correct-the-draft-soa-entries-about-20-minutes">Part B:
+correct the draft SoA entries (about 20 minutes)</h3>
+<ol type="1">
+<li>Download <code>S06-soa-template.csv</code>.</li>
+<li>Rewrite each of the five draft entries using the facts above. For
+every entry, decide applicability, write a justification that cites risk
+or obligation IDs (or, for an exclusion, the fact that makes the control
+unnecessary), set an honest implementation status, and name the
+implementing controls, evidence and owner (a role).</li>
+<li>Write one new entry from scratch for <strong>8.13 Information
+backup</strong>.</li>
+<li>Where a control is applicable but not fully implemented, say what
+action will close the gap and by when, if the facts tell you.</li>
+</ol>
+<h3 id="part-c-gap-note-about-5-minutes">Part C: gap note (about 5
+minutes)</h3>
+<p>Write a short note to the Head of GRC (60–120 words) that names:</p>
+<ul>
+<li>any control that maps to <strong>none</strong> in a framework, and
+what that means;</li>
+<li>the mapping you rated <strong>partial</strong> that worries you
+most, and what extra control or evidence would make coverage full;</li>
+<li>one thing the bank must do before telling the regulator that its
+controls "meet" any framework.</li>
+</ul>
+<h3 id="peer-review-in-class-about-5-minutes">Peer review (in class,
+about 5 minutes)</h3>
+<p>Swap your Part B entries with a neighbour. Each of you marks one
+justification that is vague, untrue or untraceable, and suggests a
+rewrite.</p>
+<h2 id="deliverable-checklist">Deliverable checklist</h2>
+<p>Submit everything as text in the <strong>Lab 06 deliverable</strong>
+practical.</p>
+<ul>
+<li>Mapping table for all eight controls: type, category, Annex A, CSF
+2.0 and CIS v8.1 primary mappings, each with a strength.</li>
+<li>A one-line rationale for each control, explaining every partial or
+none.</li>
+<li>All references written with ID and title (CSF: ID), using only
+ISO/IEC 27001:2022, CSF 2.0 and CIS v8.1 identifiers.</li>
+<li>Five corrected SoA entries and one new entry for 8.13, each with
+applicability, justification, status, implementing controls, evidence
+and owner.</li>
+<li>Justifications cite risk or obligation IDs, or the fact behind an
+exclusion; no "best practice" or "not relevant".</li>
+<li>Implementation status consistent with the audit finding and the
+other facts.</li>
+<li>Gap note of 60–120 words.</li>
+<li>Only the fictional organisation used; no real employer names, real
+internal documents or invented framework IDs.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+<li>NIST CSWP 29, <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+26 February 2024, NIST: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST, CSF 2.0 Informative References: <a
+href="https://www.nist.gov/cyberframework/csf-20-informative-references">https://www.nist.gov/cyberframework/csf-20-informative-references</a></li>
+<li>CIS Controls Assessment Specification for Controls v8.1, Center for
+Internet Security: <a
+href="https://cas.docs.cisecurity.org/en/latest/">https://cas.docs.cisecurity.org/en/latest/</a></li>
+<li>CIS Controls Navigator (v8.1 mappings), Center for Internet
+Security: <a
+href="https://www.cisecurity.org/controls/cis-controls-navigator">https://www.cisecurity.org/controls/cis-controls-navigator</a></li>
+<li>Lessons S06-L01 (types and categories), S06-L02 (Annex A), S06-L03
+(CSF 2.0), S06-L04 (CIS Controls) and S06-L05 (mapping and the SoA) in
+this session.</li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S06-L05.html">← S06-L05 — Mapping controls across frameworks and writing the SoA</a><a href="S07-L01.html">S07-L01 — Legal obligations and voluntary frameworks →</a></nav></main></body></html>

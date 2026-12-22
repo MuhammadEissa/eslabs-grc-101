@@ -1,0 +1,426 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S10-L02 — Designing KPIs and KRIs | GRC 101</title><meta name="description" content="Session 10: Running a GRC Program"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/10-running-a-grc-program/S10-L02-designing-kpis-and-kris.md">View on GitHub</a></div></div><main><p class="ses">Session 10: Running a GRC Program</p><h1>S10-L02 — Designing KPIs and KRIs</h1><h2 id="overview">Overview</h2>
+<p>A board cannot oversee what it cannot see, and a GRC team cannot
+improve what it does not measure. But most security dashboards are full
+of numbers that nobody acts on. This lesson shows you how to design
+indicators that are linked to an objective or a risk, defined precisely
+enough to be trusted, and given thresholds that tell someone when to
+act.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S10-O1</strong> Design KPIs and KRIs for a GRC
+programme</li>
+</ul>
+<h2 id="1-three-kinds-of-indicator">1. Three kinds of indicator</h2>
+<p>Session 02 introduced two kinds of measure:</p>
+<ul>
+<li>a <strong>key performance indicator (KPI)</strong> is a measure of
+how well an activity or programme is achieving its objective;</li>
+<li>a <strong>key risk indicator (KRI)</strong> is a measure that gives
+early warning that a risk is rising towards or beyond appetite.</li>
+</ul>
+<p>Many organisations add a third:</p>
+<ul>
+<li>a <strong>key control indicator (KCI)</strong> is a measure of
+whether a specific key control is operating as designed, such as the
+share of quarterly access reviews completed on time.</li>
+</ul>
+<p>The same number can play different roles depending on what it is
+linked to. "Percentage of laptops with full-disk encryption" is a KPI if
+it tracks a rollout project's progress, a KCI if it checks that an
+existing encryption control is working, and only becomes useful as a KRI
+if a threshold links it to the risk of patient data being lost from
+stolen devices. So the question is never "Is this a KPI or a KRI?" in
+the abstract. It is "What is this number linked to, and who acts when it
+moves?"</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Indicator</th>
+<th>Linked to</th>
+<th>Question it answers</th>
+<th>Example (Gulf Meridian Bank)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>KPI</td>
+<td>An objective of the programme or an activity</td>
+<td>Are we delivering what we planned?</td>
+<td>Percentage of the year's planned control tests completed</td>
+</tr>
+<tr class="even">
+<td>KCI</td>
+<td>A key control</td>
+<td>Is this control working?</td>
+<td>Percentage of privileged accounts reviewed in the last 90 days</td>
+</tr>
+<tr class="odd">
+<td>KRI</td>
+<td>A risk in the register, and the appetite</td>
+<td>Is this risk getting closer to, or beyond, what we accept?</td>
+<td>Number of critical vulnerabilities on internet-facing systems open
+longer than 14 days</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2-leading-and-lagging">2. Leading and lagging</h2>
+<p>Session 05 introduced both terms. A <strong>lagging
+indicator</strong> is a measure that records what has already happened,
+such as the number of incidents last quarter. A <strong>leading
+indicator</strong> is a measure that changes before a loss happens, so
+it can warn in time to act, such as the number of unpatched critical
+vulnerabilities.</p>
+<p>Both are needed. Lagging indicators show whether the risk is actually
+happening. Leading indicators give the warning that makes KRIs useful. A
+KRI set made only of incident counts tells the board about problems
+after they have arrived.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Risk</th>
+<th>Lagging indicator</th>
+<th>Leading indicator</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ransomware stops clinical systems</td>
+<td>Hours of clinical system outage caused by malware</td>
+<td>Critical vulnerabilities open longer than 14 days; backups not
+restore-tested this quarter</td>
+</tr>
+<tr class="even">
+<td>Patient data disclosed by staff</td>
+<td>Confirmed privacy incidents</td>
+<td>Leavers whose access was not removed within one working day</td>
+</tr>
+<tr class="odd">
+<td>Supplier failure disrupts a service</td>
+<td>Hours of service lost because of supplier incidents</td>
+<td>Critical suppliers without a current assessment</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-anatomy-of-a-good-indicator">3. Anatomy of a good
+indicator</h2>
+<p>An indicator that is not defined precisely gets measured differently
+every quarter, and then the trend means nothing. A <strong>metric
+definition card</strong> is a one-page record that defines an indicator:
+its purpose, link to an objective or risk, formula, data source,
+frequency, owner, thresholds and the action expected when a threshold is
+crossed. It is the course's template. Every capstone indicator needs
+one.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>What to write</th>
+<th>Example: KRI-02 at Gulf Meridian Bank</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ID and name</td>
+<td>Short, unique, plain words</td>
+<td>KRI-02 Privileged accounts not reviewed</td>
+</tr>
+<tr class="even">
+<td>Type</td>
+<td>KPI, KCI or KRI; leading or lagging</td>
+<td>KRI, leading</td>
+</tr>
+<tr class="odd">
+<td>Linked to</td>
+<td>Objective, risk ID or control ID</td>
+<td>Risk R-03 (misuse of privileged access to the card platform);
+control C-12</td>
+</tr>
+<tr class="even">
+<td>Purpose</td>
+<td>Which decision it supports</td>
+<td>Shows when access review is slipping, before misuse happens</td>
+</tr>
+<tr class="odd">
+<td>Formula</td>
+<td>Numerator, denominator, scope, period</td>
+<td>Privileged accounts on in-scope systems with no completed review in
+the last 90 days, at month end</td>
+</tr>
+<tr class="even">
+<td>Unit and direction</td>
+<td>Count, %, hours; is higher better or worse?</td>
+<td>Count; lower is better</td>
+</tr>
+<tr class="odd">
+<td>Data source</td>
+<td>System or record, not "IT"</td>
+<td>Identity governance export and review sign-off records</td>
+</tr>
+<tr class="even">
+<td>Frequency</td>
+<td>How often it is measured and reported</td>
+<td>Measured monthly; reported quarterly</td>
+</tr>
+<tr class="odd">
+<td>Owner</td>
+<td>Role accountable for the measure</td>
+<td>Head of Card Operations (control owner); collected by the GRC
+analyst</td>
+</tr>
+<tr class="even">
+<td>Thresholds</td>
+<td>Green / amber / red boundaries, tied to appetite or tolerance</td>
+<td>Green 0; Amber 1–5; Red more than 5</td>
+</tr>
+<tr class="odd">
+<td>Action on breach</td>
+<td>Who does what when amber or red</td>
+<td>Amber: owner explains at the monthly risk meeting. Red: escalate to
+the CRO; reported to the board risk committee</td>
+</tr>
+</tbody>
+</table></div>
+<p>Five tests for a good indicator, which the course calls
+<strong>LIMIT</strong>:</p>
+<ol type="1">
+<li><strong>Linked</strong>: tied to a named objective, risk or control,
+not just "security".</li>
+<li><strong>Interpretable</strong>: someone who did not build it can
+read it and know whether it is good or bad.</li>
+<li><strong>Measurable reliably</strong>: from a defined data source,
+the same way every period, ideally automatically.</li>
+<li><strong>Influenceable</strong>: the owner can change it through
+their own decisions.</li>
+<li><strong>Triggers action</strong>: thresholds say when to act and who
+acts.</li>
+</ol>
+<p>A <strong>vanity metric</strong> is a number that looks impressive
+but does not support a decision, such as "2.3 million attacks blocked
+this month". The firewall blocked them; the number would be just as high
+if the organisation were about to be breached through an unpatched
+server. Ask of any indicator: "If this number doubled, what would we do
+differently?" If the answer is "nothing", it is a vanity metric.</p>
+<h2 id="4-thresholds-where-indicators-meet-appetite">4. Thresholds:
+where indicators meet appetite</h2>
+<p>Thresholds turn a number into a signal. A <strong>RAG status</strong>
+is a red, amber or green rating that shows whether an indicator or item
+is within its target or tolerance (green), approaching a limit (amber)
+or beyond it (red). Session 04 taught that <strong>risk
+appetite</strong> is the types and amount of risk an organisation is
+willing to accept in pursuit of its objectives, set by the board, and
+that <strong>risk tolerance</strong> is the acceptable variation around
+a specific objective or risk measure, usually set as a measurable limit
+within the risk appetite. KRI thresholds are where those words become
+operational:</p>
+<pre class="text"><code>GREEN                      AMBER                          RED
+within appetite     |  approaching tolerance limit  |  beyond tolerance: escalate
+                    ^                               ^
+            early-warning trigger            tolerance limit (from the
+            (set by management)              risk appetite statement)</code></pre>
+<p>Practical rules:</p>
+<ul>
+<li><strong>The red line comes from the appetite statement</strong>, not
+from the GRC analyst's preference. If the board's tolerance for
+internet-facing critical vulnerabilities is "fixed within 14 days", the
+red boundary is set on that basis.</li>
+<li><strong>The amber line is an early warning</strong>, set so that the
+owner has time to act before red.</li>
+<li><strong>Every boundary has an owner and an action</strong>: an
+indicator that is red for three quarters with no action is a governance
+failure, not a measurement problem.</li>
+<li><strong>Thresholds change only with approval</strong>: moving a red
+line to make a dashboard look green is a decision about appetite, so it
+goes back to whoever set the appetite.</li>
+</ul>
+<p>KPIs work the same way, but against a <strong>target</strong> (what
+the programme plans to achieve, for example "95% of planned control
+tests completed") rather than a tolerance.</p>
+<h2 id="5-choosing-a-small-set-and-where-the-standards-fit">5. Choosing
+a small set, and where the standards fit</h2>
+<p>Good programmes report few indicators. A board can follow perhaps
+eight to twelve. Managers may follow more. A practical approach:</p>
+<ol type="1">
+<li>Start from the top risks in the register and the objectives in the
+GRC plan, not from the data you happen to have.</li>
+<li>For each top risk, pick one or two KRIs, at least one of them
+leading.</li>
+<li>For each programme objective, pick one KPI.</li>
+<li>Add KCIs only for the key controls that the top risks rely on most,
+typically those with a large gap between inherent and residual
+risk.</li>
+<li>Write a metric definition card for each, and agree thresholds with
+the owners and, for KRIs, with the risk function.</li>
+<li>Review the set once a year. Retire indicators that never move or
+never trigger action.</li>
+</ol>
+<p>Several published sources support this work:</p>
+<ul>
+<li><strong>ISO/IEC 27001:2022</strong> requires the organisation to
+decide what needs to be monitored and measured to evaluate information
+security performance and the effectiveness of the ISMS. This sits in
+clause 9.1, <em>Monitoring, measurement, analysis and
+evaluation</em>.</li>
+<li><strong>ISO/IEC 27004</strong> gives guidance on that measurement.
+The current published edition is from 2016, and a new edition is in
+development.</li>
+<li><strong>NIST SP 800-55 Vol. 1</strong> (December 2024),
+<em>Measurement Guide for Information Security: Identifying and
+Selecting Measures</em>, replaced the 2008 guide and helps organisations
+develop measures of how adequate their policies, procedures and controls
+are.</li>
+<li><strong>NIST CSF 2.0</strong>: under the Govern function, the
+Oversight category (GV.OV) expects results and performance to be used to
+adjust the risk management strategy. GV.OV-03 reads "Organizational
+cybersecurity risk management performance is evaluated and reviewed for
+adjustments needed".</li>
+</ul>
+<p>None of these gives you a ready list of indicators. They give you the
+discipline; the indicators must come from your own risks and
+objectives.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health, the course's fictional Abu Dhabi hospital group,
+sends this "security KPI dashboard" to its executive committee each
+quarter:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Indicator</th>
+<th>Q2</th>
+<th>Q3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Emails scanned</td>
+<td>4.1 million</td>
+<td>4.4 million</td>
+</tr>
+<tr class="even">
+<td>Attacks blocked by the firewall</td>
+<td>2.3 million</td>
+<td>2.9 million</td>
+</tr>
+<tr class="odd">
+<td>Security awareness e-learning completion</td>
+<td>61%</td>
+<td>88%</td>
+</tr>
+<tr class="even">
+<td>Number of security policies</td>
+<td>22</td>
+<td>24</td>
+</tr>
+<tr class="odd">
+<td>Patching</td>
+<td>Good</td>
+<td>Good</td>
+</tr>
+</tbody>
+</table></div>
+<p>The executive committee has never asked a question about it. The
+group's risk register lists, among its top risks, ransomware stopping
+clinical systems and unauthorised access to patient records by
+staff.</p>
+<ol type="1">
+<li>Apply the LIMIT tests. Which indicators fail, and why? Is any worth
+keeping?</li>
+<li>Design two KRIs, one for each of the two top risks, at least one of
+them leading. For each, give the formula, the owner role and green /
+amber / red thresholds.</li>
+<li>"Patching: Good" is not a measure. Rewrite it as a KCI with a
+formula.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>The share of planned control tests completed this year is 70%
+against a target of 95%. Is this a KPI, a KCI or a KRI?</li>
+</ol>
+<p>Answer: A KPI. It measures how well the GRC programme is achieving
+its own plan, against a target. It does not measure a specific control's
+operation or the level of a specific risk.</p>
+<ol start="2" type="1">
+<li>Why should a set of KRIs include leading indicators?</li>
+</ol>
+<p>Answer: Lagging indicators, such as incident counts, report a risk
+after it has happened. Leading indicators move before the outcome, so
+they give the risk owner time to act while the risk is still within
+tolerance.</p>
+<ol start="3" type="1">
+<li>A manager asks to move a KRI's red threshold from "more than 5" to
+"more than 15" because the indicator has been red for two quarters. What
+should happen?</li>
+</ol>
+<p>Answer: The threshold is linked to the risk tolerance, so changing it
+is a decision about appetite. It should go to whoever set the tolerance,
+normally through the risk function to the risk committee, with the
+reason. Meanwhile the red status stays and the action on breach
+applies.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Key control indicator (KCI)</strong> — A measure of whether
+a specific key control is operating as designed, such as the share of
+quarterly access reviews completed on time.</li>
+<li><strong>Key performance indicator (KPI)</strong> — A measure of how
+well an activity or programme is achieving its objective.</li>
+<li><strong>Key risk indicator (KRI)</strong> — A measure that gives
+early warning that a risk is rising towards or beyond appetite.</li>
+<li><strong>Lagging indicator</strong> — A measure that records what has
+already happened, such as the number of incidents last quarter.</li>
+<li><strong>Leading indicator</strong> — A measure that changes before a
+loss happens, so it can warn in time to act.</li>
+<li><strong>Metric definition card</strong> — A one-page record that
+defines an indicator: its purpose, link to an objective or risk,
+formula, data source, frequency, owner, thresholds and the action
+expected when a threshold is crossed.</li>
+<li><strong>RAG status</strong> — A red, amber or green rating that
+shows whether an indicator or item is within its target or tolerance
+(green), approaching a limit (amber) or beyond it (red).</li>
+<li><strong>Risk appetite</strong> — The types and amount of risk an
+organisation is willing to accept in pursuit of its objectives; the
+board sets it.</li>
+<li><strong>Risk tolerance</strong> — The acceptable variation around a
+specific objective or risk measure, usually set as a measurable limit
+within the risk appetite; some standards use the term for the readiness
+to bear risk after treatment.</li>
+<li><strong>Vanity metric</strong> — A number that looks impressive but
+does not support a decision, such as a count of attacks blocked.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>KPIs measure progress against objectives, KCIs measure whether key
+controls operate, and KRIs warn that a risk is moving towards or beyond
+appetite. The same number can play different roles depending on its
+link.</li>
+<li>Use both leading and lagging indicators; leading ones are what make
+KRIs an early warning.</li>
+<li>Define every indicator on a metric definition card and apply the
+LIMIT tests: linked, interpretable, measurable reliably, influenceable,
+triggers action.</li>
+<li>KRI red thresholds come from the board's tolerances, and changing
+them is an appetite decision.</li>
+<li><strong>Practical takeaway:</strong> for each top risk you know, ask
+"Which number would warn us a month before this happens, and who would
+act?" That is your first KRI.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO/IEC 27004:2016 <em>Information security management — Monitoring,
+measurement, analysis and evaluation</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/64120.html">https://www.iso.org/standard/64120.html</a></li>
+<li>NIST SP 800-55 Vol. 1 <em>Measurement Guide for Information
+Security: Volume 1 — Identifying and Selecting Measures</em>, December
+2024, National Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/55/v1/final">https://csrc.nist.gov/pubs/sp/800/55/v1/final</a></li>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>, 26
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST IR 8286r1 <em>Integrating Cybersecurity and Enterprise Risk
+Management (ERM)</em>, December 2025, National Institute of Standards
+and Technology: <a
+href="https://doi.org/10.6028/NIST.IR.8286r1">https://doi.org/10.6028/NIST.IR.8286r1</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S10-L01.html">← S10-L01 — Running GRC as a programme</a><a href="S10-L03.html">S10-L03 — Reporting to the board on one page →</a></nav></main></body></html>

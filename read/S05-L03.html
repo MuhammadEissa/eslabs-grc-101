@@ -1,0 +1,335 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S05-L03 — Quantitative analysis and FAIR: an introduction | GRC 101</title><meta name="description" content="Session 05: Risk Assessment &amp; Treatment"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/05-risk-assessment-treatment/S05-L03-quantitative-analysis-and-fair-an-introduction.md">View on GitHub</a></div></div><main><p class="ses">Session 05: Risk Assessment &amp; Treatment</p><h1>S05-L03 — Quantitative analysis and FAIR: an introduction</h1><h2 id="overview">Overview</h2>
+<p>A board member looks at a red cell on the heat map and asks: "How
+much could this cost us, and is the AED 2 million you want for the fix
+worth it?" A 5 × 5 matrix cannot answer that question. Quantitative
+analysis can, if it is done honestly. This lesson explains the basic
+idea of quantitative risk analysis, introduces FAIR, the most widely
+used model for putting information risk in financial terms, and shows
+what it can and cannot tell you. It is an introduction: the aim is to
+understand the model and read a FAIR result, not to run a full
+analysis.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S05-O3</strong> Explain quantitative analysis and
+FAIR at an introductory level</li>
+</ul>
+<h2 id="1-why-quantify">1. Why quantify?</h2>
+<p><strong>Quantitative risk analysis</strong> is estimating risk in
+numbers that keep their meaning outside the assessment, usually how
+often a loss could occur per year and how much it would cost. "AED 3
+million a year" means the same thing to the risk team, the finance team
+and the board. "High" does not.</p>
+<p>NIST SP 800-30 Rev. 1 sums up the trade-off. Quantitative assessment
+"most effectively supports cost-benefit analyses of alternative risk
+responses", but "the meaning of the quantitative results may not always
+be clear and may require interpretation and explanation". NIST also
+warns that rigour is lost "when subjective determinations are buried
+within the quantitative assessments".</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Qualitative matrix</th>
+<th>Quantitative analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Output</td>
+<td>A level: Low, Medium, High, Critical</td>
+<td>A range of possible loss in money, per year</td>
+</tr>
+<tr class="even">
+<td>Speed</td>
+<td>Fast; many risks in one workshop</td>
+<td>Slower; usually a few important risks</td>
+</tr>
+<tr class="odd">
+<td>Good for</td>
+<td>Sorting and reporting a whole register</td>
+<td>Comparing treatment options, budgets, insurance and capacity</td>
+</tr>
+<tr class="even">
+<td>Weakness</td>
+<td>Cannot compare cost with benefit; scores invite false
+arithmetic</td>
+<td>Needs data and estimating skill; numbers can look more certain than
+they are</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two are not rivals. Many organisations rate the whole register
+qualitatively and use quantitative analysis for the handful of risks
+where a large spending decision depends on the answer.</p>
+<h2 id="2-the-basic-idea-how-often-and-how-much">2. The basic idea: how
+often, and how much</h2>
+<p>Every quantitative method rests on two questions, the same two as the
+matrix, asked in numbers:</p>
+<ul>
+<li><strong>How often</strong> could the loss happen in a year?</li>
+<li><strong>How much</strong> would it cost each time?</li>
+</ul>
+<p>Multiplying the two gives a rough expected annual loss. If a fraud
+happens about twice a year and costs about AED 500,000 each time, the
+expected loss is about AED 1 million a year.</p>
+<p>That single figure hides something important:
+<strong>uncertainty</strong>. Nobody knows that the fraud will happen
+exactly twice or cost exactly AED 500,000. Good quantitative analysis
+therefore works with <strong>ranges</strong>, for example "between once
+and five times a year, most likely twice", and shows the spread of
+possible results, not one number. Ranges should come from evidence where
+it exists (the organisation's own incident and loss records, insurance
+claims, industry reports) and from people who know the area where it
+does not, with the reasoning written down.</p>
+<p>A <strong>Monte Carlo simulation</strong> is a calculation that draws
+thousands of random values from estimated ranges and combines them to
+show the spread of possible outcomes. It answers questions a single
+figure cannot, such as "in a bad year, one year in ten, how much could
+we lose?".</p>
+<h2 id="3-fair-a-model-for-information-risk">3. FAIR: a model for
+information risk</h2>
+<p><strong>FAIR (Factor Analysis of Information Risk)</strong> is a
+model for analysing information risk in financial terms, published by
+The Open Group as the Open FAIR standards, which breaks risk into how
+often loss is likely to happen and how large it is likely to be. The
+Open FAIR body of knowledge has two standards from The Open Group: the
+<strong>Risk Taxonomy (O-RT)</strong>, which defines the factors
+(version 3.1), and <strong>Risk Analysis (O-RA)</strong>, which
+describes how to carry out an analysis (version 2.1).</p>
+<p>In FAIR, risk is not a thing you can point to. It is expressed as the
+probable frequency and the probable magnitude of future loss. Each of
+those two halves is broken into factors that are easier to estimate.</p>
+<pre class="text"><code>                                   RISK
+             probable frequency and probable magnitude of future loss
+                     /                                   \
+       LOSS EVENT FREQUENCY                         LOSS MAGNITUDE
+          /              \                          /            \
+ THREAT EVENT        SUSCEPTIBILITY          PRIMARY LOSS    SECONDARY LOSS
+  FREQUENCY       (earlier: vulnerability)</code></pre>
+<p><em>Course diagram simplified from the Open FAIR taxonomy; the lower
+levels of the taxonomy are not shown.</em></p>
+<p><strong>The frequency side</strong></p>
+<ul>
+<li><strong>Threat event frequency</strong> is, in FAIR, how often
+within a given period a threat source is likely to act against an asset,
+whether or not it succeeds. For example, how many fraudulent payment
+requests arrive in a year.</li>
+<li><strong>Susceptibility</strong> is, in FAIR, the probability that a
+threat event becomes a loss event; earlier FAIR material calls it
+vulnerability. For example, the share of fraudulent requests that get
+past the checks. Note the different meaning: in the course glossary, a
+vulnerability is a weakness; in FAIR, the same word was used for a
+probability. Current FAIR material accepts "susceptibility" to avoid the
+confusion.</li>
+<li><strong>Loss event frequency</strong> is, in FAIR, how often within
+a given period, usually a year, a threat event is likely to turn into a
+loss. Put simply, threat event frequency multiplied by
+susceptibility.</li>
+</ul>
+<p><strong>The magnitude side</strong></p>
+<ul>
+<li><strong>Loss magnitude</strong> is, in FAIR, the likely size of the
+loss from one loss event, made up of primary and secondary loss.</li>
+<li><strong>Primary loss</strong> is, in FAIR, the loss that falls
+directly on the organisation from the event itself, such as lost funds,
+response costs and downtime.</li>
+<li><strong>Secondary loss</strong> is, in FAIR, the further loss that
+comes from the reactions of others, such as regulators, customers and
+the media, after the event. Fines, compensation and lost customers sit
+here.</li>
+</ul>
+<p>The model's value is that each factor points to something you can
+measure or reason about, and to a control that acts on it. Some controls
+reduce how often losses happen (fewer threat events, lower
+susceptibility); others limit how much each loss costs. The Open Group's
+2020 update of the standards named these two groups loss prevention
+controls and loss mitigation controls.</p>
+<h2 id="4-a-worked-example-at-gulf-meridian-bank">4. A worked example at
+Gulf Meridian Bank</h2>
+<p>The bank's finance team pays thousands of suppliers. Criminals
+sometimes email the team pretending to be a supplier and ask for the
+supplier's bank account to be changed. The bank's policy says every
+change must be confirmed by phoning the supplier on a known number, but
+internal audit found that 3 of 20 sampled changes had not been called
+back during month-end pressure.</p>
+<p><em>All figures below are illustrative estimates for the fictional
+bank. They are not industry data.</em></p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>Estimate (range, most likely)</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Threat event frequency</td>
+<td>6 to 20 fraudulent change requests a year, most likely 10</td>
+<td>The bank's own log of suspicious requests over three years</td>
+</tr>
+<tr class="even">
+<td>Susceptibility</td>
+<td>5% to 20%, most likely 10%</td>
+<td>Audit sample (3 of 20 changes not called back); not every skipped
+check meets a fraudster</td>
+</tr>
+<tr class="odd">
+<td>Loss event frequency</td>
+<td>Most likely about 1 a year (10 × 10%)</td>
+<td>Calculated</td>
+</tr>
+<tr class="even">
+<td>Primary loss per event</td>
+<td>AED 0.3 million to 3 million, most likely 0.8 million</td>
+<td>Size of typical supplier payments, less likely recovery</td>
+</tr>
+<tr class="odd">
+<td>Secondary loss per event</td>
+<td>AED 0.05 million to 0.5 million, most likely 0.1 million</td>
+<td>Investigation, reporting and supplier relationship costs</td>
+</tr>
+</tbody>
+</table></div>
+<p>Using only the most likely values, the expected loss is about 1 event
+× AED 0.9 million ≈ <strong>AED 0.9 million a year</strong>.</p>
+<p>A Monte Carlo simulation run for this course on the full ranges gives
+a different picture: an <strong>average of about AED 2.2 million a
+year</strong>, and <strong>in one year in ten, a loss above about AED 5
+million</strong>. The average is higher than the "most likely" figure
+because the ranges stretch further upwards than downwards: a bad year
+with two or three large frauds pulls the average up. This is exactly the
+information a single "most likely" number hides.</p>
+<p>Now the decision. The finance director proposes a system change:
+bank-detail changes cannot be released until a second person confirms
+them through a separate channel. It costs about AED 250,000 a year to
+run. The team estimates it would cut susceptibility to 1%–5% (most
+likely 2%). Rerunning the simulation gives an average of about
+<strong>AED 0.5 million a year</strong>. The control reduces the
+expected annual loss by roughly AED 1.7 million for a cost of AED 0.25
+million, a clear case that the board can understand. The same risk on a
+5 × 5 matrix might move from "High" to "Medium", which says nothing
+about whether the money is well spent.</p>
+<h2 id="5-limits-and-when-to-use-fair">5. Limits, and when to use
+FAIR</h2>
+<ul>
+<li><strong>Garbage in, garbage out.</strong> A FAIR result is only as
+good as its estimates. Always show the ranges and where each one came
+from.</li>
+<li><strong>Effort.</strong> A careful FAIR analysis of one scenario can
+take days. Use it for the few risks where a decision turns on money:
+large investments, insurance, risks close to appetite or capacity.</li>
+<li><strong>Scope the scenario tightly.</strong> FAIR analyses one
+clearly defined loss scenario at a time, which is another reason Session
+04's well-formed risk statements matter.</li>
+<li><strong>Communicate uncertainty.</strong> Report ranges and "one
+year in ten" figures, not a single number with false precision.</li>
+<li><strong>It works with the other methods.</strong> The Open Group
+positions FAIR as a way of measuring risk that can support frameworks
+such as ISO/IEC 27005 and NIST SP 800-30, not replace them. A FAIR
+result can also be mapped back onto a qualitative band in the
+register.</li>
+</ul>
+<p>This course stays at introductory level. Running FAIR properly needs
+training in estimating and in the full taxonomy, which goes beyond a
+foundation course.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank's Chief Financial Officer (CFO) asks the CISO:
+"The heat map says ransomware is Critical. What is the number? The
+insurer is offering cover of up to AED 50 million for a premium of AED
+1.2 million a year, and I need to know whether to buy it." The CISO's
+team has two weeks.</p>
+<ol type="1">
+<li>Which FAIR factors would the team need to estimate for a ransomware
+scenario on the core banking platform? Give one example source of
+evidence for each.</li>
+<li>Which parts of the loss could insurance cover, and which could it
+not? Use the primary and secondary loss distinction.</li>
+<li>The team's first estimate is "AED 40 million". What should the CFO
+ask for instead of a single figure, and why?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>In FAIR, what are the two halves into which risk is broken
+down?</li>
+</ol>
+<p>Answer: Loss event frequency (how often a loss is likely to happen in
+a period) and loss magnitude (how large each loss is likely to be).</p>
+<ol start="2" type="1">
+<li>Why does a quantitative analysis use ranges rather than single
+values?</li>
+</ol>
+<p>Answer: Because the frequency and size of future losses are
+uncertain. Ranges capture that uncertainty, and a simulation turns them
+into a spread of possible annual losses, including bad years, which a
+single figure would hide.</p>
+<ol start="3" type="1">
+<li>A colleague says "FAIR replaces our ISO/IEC 27005 risk process." Is
+that right?</li>
+</ol>
+<p>Answer: No. FAIR is a model for analysing and measuring risk in
+financial terms. It can be used inside a process such as ISO/IEC 27005
+or NIST SP 800-30, typically for the most important risks, not as a
+replacement for the whole process.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>FAIR (Factor Analysis of Information Risk)</strong> — A
+model for analysing information risk in financial terms, published by
+The Open Group as the Open FAIR standards, which breaks risk into how
+often loss is likely to happen and how large it is likely to be.</li>
+<li><strong>Loss event frequency</strong> — In FAIR, how often within a
+given period, usually a year, a threat event is likely to turn into a
+loss.</li>
+<li><strong>Loss magnitude</strong> — In FAIR, the likely size of the
+loss from one loss event, made up of primary and secondary loss.</li>
+<li><strong>Monte Carlo simulation</strong> — A calculation that draws
+thousands of random values from estimated ranges and combines them to
+show the spread of possible outcomes.</li>
+<li><strong>Primary loss</strong> — In FAIR, the loss that falls
+directly on the organisation from the event itself, such as lost funds,
+response costs and downtime.</li>
+<li><strong>Quantitative risk analysis</strong> — Estimating risk in
+numbers that keep their meaning outside the assessment, usually how
+often a loss could occur per year and how much it would cost.</li>
+<li><strong>Secondary loss</strong> — In FAIR, the further loss that
+comes from the reactions of others, such as regulators, customers and
+the media, after the event.</li>
+<li><strong>Susceptibility</strong> — In FAIR, the probability that a
+threat event becomes a loss event; earlier FAIR material calls it
+vulnerability.</li>
+<li><strong>Threat event frequency</strong> — In FAIR, how often within
+a given period a threat source is likely to act against an asset,
+whether or not it succeeds.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Quantitative analysis expresses risk in money and frequency, which
+supports cost-benefit decisions that a matrix cannot.</li>
+<li>Honest quantitative analysis uses ranges and shows the spread of
+results, often with a Monte Carlo simulation.</li>
+<li>FAIR (Open FAIR: O-RT and O-RA, The Open Group) breaks risk into
+loss event frequency (threat event frequency and susceptibility) and
+loss magnitude (primary and secondary loss).</li>
+<li>Use FAIR for the few risks where a decision depends on money, show
+where every estimate comes from, and report ranges.</li>
+<li><strong>Practical takeaway:</strong> when someone gives you a single
+figure for a risk, ask "What is the range, and what is the
+one-year-in-ten figure?"</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>The Open Group Standard for Risk Taxonomy (O-RT), Version 3.1, The
+Open Group: <a
+href="https://pubs.opengroup.org/security/o-rt">https://pubs.opengroup.org/security/o-rt</a></li>
+<li>The Open Group Standard for Risk Analysis (O-RA), Version 2.1, The
+Open Group: <a
+href="https://pubs.opengroup.org/security/o-ra">https://pubs.opengroup.org/security/o-ra</a></li>
+<li>"Updates to the Open FAIR Body of Knowledge, Part 2", The Open Group
+blog, December 2020: <a
+href="https://blog.opengroup.org/2020/12/02/updates-to-the-open-fair-body-of-knowledge-part-2">https://blog.opengroup.org/2020/12/02/updates-to-the-open-fair-body-of-knowledge-part-2</a></li>
+<li>NIST SP 800-30 Rev. 1 <em>Guide for Conducting Risk
+Assessments</em>, September 2012 (Sec. 2.3.2), National Institute of
+Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/30/r1/final">https://csrc.nist.gov/pubs/sp/800/30/r1/final</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S05-L02.html">← S05-L02 — Rating risk with a likelihood × impact matrix</a><a href="S05-L04.html">S05-L04 — Choosing and justifying risk treatment →</a></nav></main></body></html>

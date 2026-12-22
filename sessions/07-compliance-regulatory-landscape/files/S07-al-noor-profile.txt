@@ -1,0 +1,39 @@
+AL NOOR HEALTH - ORGANISATION PROFILE FOR EXERCISE 07
+Fictional organisation for training use only. All facts are invented for this exercise.
+
+1. Who we are
+- Private hospital group headquartered in Abu Dhabi, licensed by the Department of Health - Abu Dhabi (DoH).
+- Three hospitals: Al Noor Abu Dhabi (220 beds), Al Noor Al Ain (90 beds), Al Noor Musaffah day-surgery centre (18 beds); six outpatient clinics.
+- About 3,200 staff. The group is not a bank, insurer or payer and holds no Central Bank of the UAE licence.
+- Al Noor Health is a private company. It has received no designation as critical information infrastructure (CII) from any national or emirate authority.
+
+2. Data we hold
+- Electronic medical record (EMR): diagnoses, results and treatment notes for about 400,000 patients. The EMR is hosted and supported by a UAE-based EMR provider under contract.
+- Human resources system: contracts, salaries, Emirates ID copies and sick-leave notes for all staff.
+- "Healthy Living" newsletter: names, email addresses and interests of about 25,000 members of the public.
+- Second Opinion Online (launched March 2026): a website in English, French and German, marketed to patients living in Europe. Patients upload scans and reports; Al Noor consultants review them and send a written opinion. Al Noor has no office, branch or staff in the EU. All data is stored in the UAE.
+
+3. Payments
+- Hospital pharmacies accept cards on payment terminals supplied by the acquiring bank, Gulf Meridian Bank. The merchant agreement requires Al Noor to comply with PCI DSS.
+- Patients pay online for Second Opinion Online through a payment service provider's hosted payment page. Card numbers are entered on the provider's page, not on Al Noor's servers.
+
+4. Contracts
+- Telehealth agreement (signed June 2026) with a Saudi government hospital: Al Noor consultants give remote consultations to the hospital's patients. Schedule 4 of the agreement requires Al Noor to "apply the hospital's cybersecurity requirements and policies and the relevant legislative and regulatory requirements", to notify the hospital of cybersecurity incidents under an agreed communication procedure, and to securely remove the hospital's data at the end of the service. The hospital states that it is subject to the NCA Essential Cybersecurity Controls (ECC-2:2024).
+- EMR hosting and support agreement with the UAE-based EMR provider.
+
+5. Voluntary commitments
+- ISO/IEC 27001:2022 certification for group IT and the EMR service (board decision, 2024; surveillance audit due in December).
+- NIST CSF 2.0 Current and Target Profiles used in the CISO's quarterly board report.
+
+6. Governance
+- The CISO reports to the CIO. A data protection office, led by the Head of Data Protection, maintains privacy procedures. Procurement is led by the Head of Procurement. The Chief Operating Officer (COO) owns clinical and operational incident escalation.
+
+7. Extract from the control library
+ANH-IR-01  Incident response and breach notification procedure (classification, escalation, notifications)   Owner: COO
+ANH-TP-01  Supplier security clauses and annual supplier security review                                   Owner: Head of Procurement
+ANH-DP-01  Records of processing (personal data inventory)                                                   Owner: Head of Data Protection
+ANH-DP-02  Data protection impact assessment procedure                                                       Owner: Head of Data Protection
+ANH-DP-03  Data protection officer appointment and terms of reference                                        Owner: Chief Executive
+ANH-AC-01  Access control and quarterly privileged access review                                             Owner: CIO
+ANH-PCI-01 Card payment segmentation and use of the provider's hosted payment page                            Owner: Chief Financial Officer
+ANH-AW-01  Security and privacy awareness training                                                           Owner: Director of Human Resources

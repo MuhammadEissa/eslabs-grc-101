@@ -1,0 +1,348 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S03-L02 — The policy lifecycle | GRC 101</title><meta name="description" content="Session 03: Policy Framework"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/03-policy-framework/S03-L02-the-policy-lifecycle.md">View on GitHub</a></div></div><main><p class="ses">Session 03: Policy Framework</p><h1>S03-L02 — The policy lifecycle</h1><h2 id="overview">Overview</h2>
+<p>A policy is not finished when it is approved. Unless people know
+about it, accept it and can find the current version, and unless someone
+keeps it up to date, it slowly becomes a document that describes an
+organisation that no longer exists. This lesson walks through the seven
+stages of the policy lifecycle, the document control that holds them
+together, and the evidence an auditor expects at each stage.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S03-O2</strong> Describe the policy lifecycle</li>
+</ul>
+<h2 id="1-seven-stages">1. Seven stages</h2>
+<p>The <strong>policy lifecycle</strong> is the stages a policy passes
+through from creation to withdrawal: draft, review, approve, publish,
+communicate, review again and retire. The same lifecycle applies to
+standards and procedures, with lower approval levels.</p>
+<pre class="text"><code>DRAFT -&gt; REVIEW -&gt; APPROVE -&gt; PUBLISH -&gt; COMMUNICATE -&gt; (in force) -&gt; REVIEW AGAIN
+  ^                                                                      |
+  |                       minor or major update needed                   |
+  +----------------------------------------------------------------------+
+                                                                         |
+                                        no longer needed or superseded   v
+                                                                       RETIRE</code></pre>
+<p>Every policy needs a <strong>policy owner</strong>: the person
+accountable for a policy's content, for keeping it current and for
+answering questions and exception requests about it. The owner is
+usually a senior manager in the function that knows the topic best, for
+example the CISO for the information security policy or the head of HR
+for the disciplinary rules that support it. The owner does not have to
+write every word; they are answerable for the result.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>What happens</th>
+<th>Who</th>
+<th>Evidence an auditor would expect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Draft</td>
+<td>Define purpose and scope; collect inputs (obligations, risks,
+incidents, existing documents); write in plain language</td>
+<td>Policy owner, usually with a second-line writer such as the GRC or
+security team</td>
+<td>Draft with version number; list of inputs</td>
+</tr>
+<tr class="even">
+<td>2. Review</td>
+<td>Stakeholders check that the draft is accurate, workable and lawful:
+legal, HR, compliance, IT, the business, staff representatives</td>
+<td>Reviewers named by the owner</td>
+<td>Review log: who commented, what changed, what was rejected and
+why</td>
+</tr>
+<tr class="odd">
+<td>3. Approve</td>
+<td>The right authority formally approves the final text</td>
+<td>Board, executive committee, CISO or process owner, depending on
+level (Lesson S03-L01)</td>
+<td>Signed approval or minutes, with the approved version number</td>
+</tr>
+<tr class="even">
+<td>4. Publish</td>
+<td>The approved version is placed where everyone in scope can find it,
+with old versions withdrawn</td>
+<td>Policy owner or document controller</td>
+<td>Published copy on the intranet or policy portal; archive of
+superseded versions</td>
+</tr>
+<tr class="odd">
+<td>5. Communicate</td>
+<td>People are told what changed and what it means for them; they
+confirm they have read it</td>
+<td>Owner, with HR and the awareness team</td>
+<td>Announcement, training content, acknowledgement records</td>
+</tr>
+<tr class="even">
+<td>6. Review again</td>
+<td>Scheduled review at a planned interval, or earlier when something
+significant changes</td>
+<td>Policy owner</td>
+<td>Review record, even when the outcome is "no change"</td>
+</tr>
+<tr class="odd">
+<td>7. Retire</td>
+<td>The policy is withdrawn when it is superseded, merged or no longer
+needed; links and references are updated; the old version is
+archived</td>
+<td>Policy owner, approved by the original approval level</td>
+<td>Withdrawal record, archived copy, updated policy index</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2-document-control-what-holds-the-lifecycle-together">2.
+Document control: what holds the lifecycle together</h2>
+<p><strong>Document control</strong> is the practices that keep a
+governed document reliable: a unique ID, version number, owner,
+approver, effective and review dates, change history, and controlled
+distribution and archiving. ISO/IEC 27001:2022 clause 7.5, "Documented
+information", contains the requirements for creating, updating and
+controlling the documents the ISMS needs (its sub-clauses are 7.5.2,
+"Creating and updating", and 7.5.3, "Control of documented
+information"). In practice, every policy starts with a document control
+block like this one:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Document ID</td>
+<td>GMB-ISP-004</td>
+</tr>
+<tr class="even">
+<td>Title</td>
+<td>Acceptable Use Policy</td>
+</tr>
+<tr class="odd">
+<td>Version</td>
+<td>3.0 (major change)</td>
+</tr>
+<tr class="even">
+<td>Classification</td>
+<td>Internal</td>
+</tr>
+<tr class="odd">
+<td>Policy owner</td>
+<td>Chief Information Security Officer</td>
+</tr>
+<tr class="even">
+<td>Approved by</td>
+<td>Executive Risk Committee, 14 May 2026</td>
+</tr>
+<tr class="odd">
+<td>Effective date</td>
+<td>1 June 2026</td>
+</tr>
+<tr class="even">
+<td>Next review</td>
+<td>May 2027</td>
+</tr>
+<tr class="odd">
+<td>Related documents</td>
+<td>Information Security Policy; Information Classification Standard;
+Disciplinary Procedure</td>
+</tr>
+</tbody>
+</table></div>
+<p>Followed by a change history:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Date</th>
+<th>Author</th>
+<th>Summary of change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1</td>
+<td>Mar 2025</td>
+<td>GRC team</td>
+<td>Updated contact details (minor; approved by owner)</td>
+</tr>
+<tr class="even">
+<td>3.0</td>
+<td>May 2026</td>
+<td>GRC team</td>
+<td>Added rules on generative AI tools; removed fax rules (major;
+re-approved)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Major and minor changes.</strong> A useful rule: a change
+that alters what people must or must not do is <em>major</em> and goes
+back through review and approval; a change that only corrects typing
+errors, contact details or broken links is <em>minor</em> and can be
+approved by the owner. Write the rule down in the framework so it is not
+decided case by case.</p>
+<h2 id="3-communicate-and-acknowledge">3. Communicate and
+acknowledge</h2>
+<p>Publishing is not communicating. A policy on the intranet that nobody
+has been told about is invisible. Communication should tell each
+audience what changed, why, and what they now need to do
+differently.</p>
+<p>A <strong>policy acknowledgement</strong> is a recorded confirmation
+by a person that they have received, read and agreed to follow a policy,
+often captured electronically and repeated after major changes. Typical
+points at which organisations collect it:</p>
+<ul>
+<li>when someone joins, before they receive system access;</li>
+<li>when a major version is published;</li>
+<li>once a year, combined with security awareness training.</li>
+</ul>
+<p>Acknowledgement is evidence that people were informed, which matters
+if a rule is later broken and disciplinary action follows. In ISO/IEC
+27001:2022, clause 7.3 is titled "Awareness" and Annex A includes
+control 6.3, "Information security awareness, education and training";
+in course practice, making sure people know the policies that apply to
+them is part of that awareness work. For acceptable use in particular, a
+short briefing with examples works far better than a link to a 12-page
+PDF.</p>
+<h2 id="4-review-again-planned-and-triggered-reviews">4. Review again:
+planned and triggered reviews</h2>
+<p>Policies are reviewed at planned intervals and whenever something
+significant changes. NIST CSF 2.0 states the expected outcome directly
+in subcategory GV.PO-02: "Policy for managing cybersecurity risks is
+reviewed, updated, communicated, and enforced to reflect changes in
+requirements, threats, technology, and organizational mission" (NIST
+CSWP 29, 2024).</p>
+<ul>
+<li><strong>Planned review.</strong> Many organisations review each
+policy at least once a year. Yearly is common practice, not a figure set
+by ISO/IEC 27001; what matters is that the interval is defined, written
+in the framework and actually followed.</li>
+<li><strong>Triggered review.</strong> Do not wait for the anniversary
+when there is a new law or regulation, a significant incident, a major
+audit finding, a merger or reorganisation, a new technology in
+widespread use (generative AI tools are a recent example) or a pattern
+of exception requests against the same rule (Lesson S03-L03).</li>
+</ul>
+<p>A review that concludes "no change needed" is still a review: record
+the date, the reviewer and the outcome, and update the next review date.
+"Last reviewed 2021" on a policy is one of the first things an auditor
+notices.</p>
+<p><strong>Enforcement</strong> closes the loop. Annex A control 5.36,
+"Compliance with policies, rules and standards for information
+security", is about checking that policies are actually followed, and
+control 6.4, "Disciplinary process", is about acting when they are not.
+Compliance monitoring results are an important input to the next review:
+if a rule is broken constantly, either the rule or the way it is
+supported needs to change.</p>
+<h2 id="5-retire">5. Retire</h2>
+<p>Policies are retired when they are replaced, merged into another
+policy or no longer needed (for example, a fax policy). Retirement is a
+lifecycle stage of its own, because a careless retirement leaves
+gaps:</p>
+<ul>
+<li><strong>Check dependencies.</strong> Which standards, procedures,
+contracts, controls and training materials point to this policy? Update
+them.</li>
+<li><strong>Approve the withdrawal</strong> at the same level that
+approved the policy. Withdrawing a rule is a decision.</li>
+<li><strong>Archive, do not delete.</strong> Keep the retired version
+for the retention period the organisation has set, so that past
+decisions and incidents can be judged against the rules that applied at
+the time.</li>
+<li><strong>Remove it from circulation</strong> so that nobody follows
+an old version.</li>
+</ul>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank's internal audit team reviews the bank's
+Information Classification Policy. They find:</p>
+<ul>
+<li>the document control block shows version 1.0, approved in 2022, with
+"next review: 2023";</li>
+<li>the policy refers to a data-centre site that was closed in
+2024;</li>
+<li>the intranet holds two different versions, and the service desk uses
+the older one;</li>
+<li>the CISO says the policy "was reviewed last year", but there is no
+record;</li>
+<li>new joiners have signed an acknowledgement since 2022, but existing
+staff have never been asked to.</li>
+</ul>
+<ol type="1">
+<li>For each finding, name the lifecycle stage that failed.</li>
+<li>Which finding would you fix first, and why?</li>
+<li>Draft the document control fields that should be updated after the
+policy is corrected.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>The CISO approves a change to the Acceptable Use Policy that adds a
+ban on uploading customer data to public AI tools. The change is
+published on the intranet the same day. What is missing?</li>
+</ol>
+<p>Answer: Two things. A change to what people must or must not do is a
+major change, so it should go through review and be approved at the
+policy's approval level, not just by the CISO if the policy is
+executive-approved. It also needs communication and, ideally, renewed
+acknowledgement: publishing alone does not tell people the rule has
+changed.</p>
+<ol start="2" type="1">
+<li>Why should a retired policy be archived rather than deleted?</li>
+</ol>
+<p>Answer: Past decisions, incidents and disciplinary cases must be
+judged against the rules that applied at the time, and auditors and
+regulators may ask for them. The archive must be kept out of circulation
+so that nobody follows the old version.</p>
+<ol start="3" type="1">
+<li>Give two events that should trigger a policy review before its
+planned date.</li>
+</ol>
+<p>Answer: Any two of: a new law or regulation; a significant incident;
+a major audit finding; a merger or reorganisation; a widely adopted new
+technology; repeated exception requests against the same rule.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Document control</strong> — The practices that keep a
+governed document reliable: a unique ID, version number, owner,
+approver, effective and review dates, change history, and controlled
+distribution and archiving.</li>
+<li><strong>Policy acknowledgement</strong> — A recorded confirmation by
+a person that they have received, read and agreed to follow a policy,
+often captured electronically and repeated after major changes.</li>
+<li><strong>Policy lifecycle</strong> — The stages a policy passes
+through from creation to withdrawal: draft, review, approve, publish,
+communicate, review again and retire.</li>
+<li><strong>Policy owner</strong> — The person accountable for a
+policy's content, for keeping it current and for answering questions and
+exception requests about it.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The seven stages are draft, review, approve, publish, communicate,
+review again and retire; each leaves evidence.</li>
+<li>Document control (ID, version, owner, approver, dates, change
+history) holds the lifecycle together; ISO/IEC 27001:2022 clause 7.5
+covers documented information.</li>
+<li>Publishing is not communicating: tell people what changed and
+collect acknowledgements.</li>
+<li>Review at a defined interval and on significant change (NIST CSF 2.0
+GV.PO-02); record every review, even "no change".</li>
+<li><strong>Practical takeaway:</strong> for any policy you inherit,
+check four things first: owner, approval record, last review date and
+whether the published version is the only one in circulation.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+<li><em>The NIST Cybersecurity Framework (CSF) 2.0</em>, NIST CSWP 29,
+26 February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S03-L01.html">← S03-L01 — The policy hierarchy: policy, standard, procedure and guideline</a><a href="S03-L03.html">S03-L03 — Policy exceptions: risk acceptance and expiry →</a></nav></main></body></html>

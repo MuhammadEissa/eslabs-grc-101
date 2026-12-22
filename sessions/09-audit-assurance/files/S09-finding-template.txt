@@ -1,0 +1,56 @@
+GRC 101 - Lab 09 - Audit finding template
+ESLabs Academy - for use with the fictional organisation Gulf Meridian Bank only
+
+Copy this block once for each finding (three findings in total).
+Use only facts from S09-evidence-pack.txt. About 150-250 words each.
+
+----------------------------------------------------------------------
+Engagement:        IA-2026-11 Access and resilience controls (follow-up)
+Finding number:    IA-2026-11-F__
+Control(s):        C-___
+Evidence item(s):  E_
+
+Title (one line, states the problem, not the topic):
+
+
+CONDITION - What is? Verified facts: what you tested, how many items,
+which period, what you found, with numbers and dates. Name the
+evidence. No adjectives in place of facts.
+
+
+CRITERIA - What should be? Document, version and section (for example
+"Access Control Standard v3.1, section 5.4"), and the control library
+entry.
+
+
+CAUSE - Why did it happen? The root cause that management can fix.
+Do not restate the condition.
+
+
+EFFECT - So what? The risk or actual consequence. Cite risk register or
+obligation IDs from Section 1.7. Be realistic: an exposure is not an
+incident.
+
+
+RECOMMENDATION - What should be done? A specific change that removes
+the cause. Not "ensure compliance".
+
+
+SIGNIFICANCE RATING (course scale, Lesson S09-L05):  High / Medium / Low
+Reason for the rating (one or two sentences):
+
+
+PROPOSED MANAGEMENT ACTION
+Action:
+Owner (a role, not a name):
+Due date:
+----------------------------------------------------------------------
+
+Checklist before you submit
+[ ] Condition has numbers, dates, the period and the sample
+[ ] Criteria cite document, version and section
+[ ] Cause answers "why?", not "what?"
+[ ] Effect cites a risk or obligation ID
+[ ] Recommendation would stop the problem recurring
+[ ] Rating matches the effect
+[ ] Owner is a role; due date is realistic for the rating

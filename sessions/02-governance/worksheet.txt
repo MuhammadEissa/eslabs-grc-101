@@ -1,0 +1,113 @@
+Exercise 02 worksheet — Who decides? RACI for a cloud encryption exception (Gulf Meridian Bank)
+
+Complete Exercise 02 (see the exercise lesson in this session) using S02-raci-template.csv, then copy this template into your answer and fill in every section. Use only the fictional bank in the scenario; do not include real employer names or documents.
+
+Role names: Board risk committee / Audit committee / Executive risk committee / Head of Digital Banking / CRO / CISO / Head of IT Security Operations / Cloud project team / Head of Compliance / Internal audit (CAE). Write "none" where a letter has no role.
+
+1. RACI chart
+A01
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A02
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A03
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A04
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A05
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A06
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A07
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A08
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A09
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A10
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A11
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A12
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+A13
+- A (one role only):
+- R:
+- C:
+- I:
+- Governance or management:
+
+2. RACI checks (one line each: pass or fail, and why)
+- Exactly one A per row:
+- At least one R per row:
+- The A has the decision right (delegation of authority):
+- Not too many Cs:
+- Columns are balanced:
+- Escalation is visible:
+- Independent roles stay independent:
+
+3. Discussion questions (two to five sentences each)
+Q1. Why is the Head of Digital Banking not the A for A07? Which document decides that?
+Q2. A nine-month exception: who approves it, and which rows of your chart change?
+Q3. Should the cloud provider appear in the chart? Could it ever be the A for a row?
+Q4. Which rows test segregation of duties, and how does your chart keep assessing and approving apart?
+Q5. Which elements of a security governance charter should contain this RACI and the delegation-of-authority table?

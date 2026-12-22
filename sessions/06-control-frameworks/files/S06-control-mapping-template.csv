@@ -1,0 +1,9 @@
+control_id,control_description,type,category,iso27001_2022_annex_a_primary,iso_strength,iso_secondary,nist_csf_2_0_primary,csf_strength,csf_secondary,cis_v8_1_primary,cis_strength,cis_secondary,rationale
+C-031,"Each quarter, system owners review all privileged accounts on in-scope systems; access no longer needed is removed within five working days",,,,,,,,,,,,
+C-052,"MFA is required for all remote access to the bank's network and for all administrative access to servers, network devices and cloud consoles",,,,,,,,,,,,
+C-058,"Operating system and application security patches are deployed through automated patch management every month; critical patches on internet-facing systems within 14 days",,,,,,,,,,,,
+C-063,"Core banking and card platform databases are backed up daily to an isolated, immutable store; a sample of backups is restored and checked each quarter",,,,,,,,,,,,
+C-070,"The SOC monitors SIEM alerts 24/7 and triages every high-severity alert within 15 minutes",,,,,,,,,,,,
+C-077,"All staff complete security awareness training on joining and every year, and receive at least four phishing simulations a year",,,,,,,,,,,,
+C-083,"Procurement includes the bank's standard security schedule (incident notification, right to audit, data protection, return or deletion of data at exit) in every IT service contract; Legal approves any deviation",,,,,,,,,,,,
+C-090,"Entry to the primary data centre is by personal badge and PIN; the access list is reviewed every quarter by Facilities Security",,,,,,,,,,,,

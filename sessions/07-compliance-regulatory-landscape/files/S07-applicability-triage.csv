@@ -1,0 +1,11 @@
+item_id,instrument,version_or_date,issuer,obligation_type,binding_mechanism,applicability,reason
+I01,Abu Dhabi Healthcare Information and Cyber Security Standard (ADHICS),V2 (May 2024; effective August 2024),Department of Health - Abu Dhabi,,,,
+I02,UAE Personal Data Protection Law (PDPL),Federal Decree by Law No. 45 of 2021 (in force 2 January 2022),UAE federal government,,,,
+I03,Federal Law on the use of information and communication technology in health fields,Federal Law No. 2 of 2019,UAE federal government,,,,
+I04,General Data Protection Regulation (GDPR),Regulation (EU) 2016/679 (applies from 25 May 2018),European Union,,,,
+I05,PCI DSS,v4.0.1 (June 2024),PCI Security Standards Council,,,,
+I06,CBUAE Outsourcing Regulation for Banks,C 14/2021 (effective 15 July 2021),Central Bank of the UAE,,,,
+I07,Essential Cybersecurity Controls (ECC),ECC-2:2024,National Cybersecurity Authority (Saudi Arabia),,,,
+I08,UAE Information Assurance Standard,Version 2.1 (November 2025),UAE Cyber Security Council,,,,
+I09,ISO/IEC 27001,2022,ISO/IEC,,,,
+I10,NIST Cybersecurity Framework,CSF 2.0 (February 2024),US National Institute of Standards and Technology,,,,

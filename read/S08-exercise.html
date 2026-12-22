@@ -1,0 +1,340 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercise 08 — Supplier tiering, due diligence and BIA | GRC 101</title><meta name="description" content="Session 08: Third-Party Risk &amp; Resilience"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/08-third-party-risk-resilience/exercise.md">View on GitHub</a></div></div><main><p class="ses">Session 08: Third-Party Risk &amp; Resilience</p><h1>Exercise 08 — Supplier tiering, due diligence and BIA</h1><div class="files"><h2>Files for this practice</h2><ul><li><a href="../sessions/08-third-party-risk-resilience/files/S08-supplier-tiering.csv" download>Exercise 08 supplier tiering: Gulf Meridian Bank (CSV)</a></li><li><a href="../sessions/08-third-party-risk-resilience/files/S08-due-diligence-questionnaire.csv" download>Exercise 08 due diligence questionnaire: Qamar Ledger Cloud (CSV)</a></li><li><a href="../sessions/08-third-party-risk-resilience/files/S08-bia-worksheet.csv" download>Exercise 08 business impact analysis worksheet: Gulf Meridian Bank (CSV)</a></li><li><a href="../sessions/08-third-party-risk-resilience/worksheet.txt" download>Worksheet to fill in</a></li></ul></div><h2 id="objectives">Objectives</h2>
+<p>By the end of this exercise you will be able to:</p>
+<ul>
+<li><strong>GRC101-S08-O2</strong> Apply a tiered vendor due-diligence
+questionnaire.</li>
+<li><strong>GRC101-S08-O4</strong> Conduct a simple BIA and set RTO and
+RPO.</li>
+<li><strong>GRC101-S08-O5</strong> Identify concentration and
+fourth-party risk.</li>
+</ul>
+<p>Time: about 50 minutes in class (40 minutes of work and 10 minutes of
+discussion), or about 1 hour on your own.</p>
+<h2 id="scenario">Scenario</h2>
+<p>Gulf Meridian Bank is a fictional UAE bank. It plans to move the back
+end of its mobile banking platform to a fictional cloud software
+provider, Qamar Ledger Cloud. The Head of Retail Banking, who owns the
+mobile banking service and its risks, wants a recommendation before the
+contract is negotiated. At the same time, the bank's business continuity
+manager is refreshing the BIA for five business processes, and mobile
+banking is one of them.</p>
+<p>You are a GRC analyst in the second-line information security risk
+team. Your manager has asked you to do three things: tier five
+suppliers, assess Qamar Ledger Cloud's questionnaire, and complete the
+BIA so that the bank can compare its own recovery needs with what Qamar
+Ledger Cloud offers.</p>
+<p>All suppliers and providers in this exercise are fictional.</p>
+<h2 id="instructions">Instructions</h2>
+<h3
+id="part-a-tier-the-suppliers-and-assess-the-questionnaire-about-22-minutes">Part
+A: Tier the suppliers and assess the questionnaire (about 22
+minutes)</h3>
+<p><strong>Step 1: Tier five suppliers (about 7 minutes).</strong></p>
+<ol type="1">
+<li>Download <code>S08-supplier-tiering.csv</code>. It describes
+suppliers V01–V05.</li>
+<li>Rate each supplier High, Medium or Low on the four factors from
+Lesson S08-L02: criticality of the service, data, access and
+substitutability.</li>
+<li>Apply the course's tiering rule:
+<ul>
+<li><strong>Tier 1:</strong> criticality is High, or both data and
+access are High.</li>
+<li><strong>Tier 2:</strong> not Tier 1, but at least one factor is
+Medium or High.</li>
+<li><strong>Tier 3:</strong> all four factors are Low.</li>
+</ul></li>
+<li>Give a one-sentence reason for each tier.</li>
+</ol>
+<p><strong>Step 2: Assess Qamar Ledger Cloud's due diligence
+questionnaire (about 15 minutes).</strong></p>
+<ol type="1">
+<li>Download <code>S08-due-diligence-questionnaire.csv</code>. It
+contains Qamar Ledger Cloud's (V01) answers to questions Q01–Q12, the
+evidence it provided and the bank's minimum requirement for each
+question. The <code>asked_of_tiers</code> column shows which tiers
+receive each question.</li>
+<li>Rate each answer against the bank's requirement using one of:
+<strong>Satisfactory</strong>, <strong>Partially satisfactory</strong>,
+<strong>Unsatisfactory</strong> or <strong>Not evidenced</strong>. Rate
+what the evidence shows, not what the supplier claims.</li>
+<li>Add a short comment for every rating below Satisfactory.</li>
+<li>Name every fourth party that appears in the answers, and note any
+concentration risk you can see. The bank's in-house card authorisation
+system also runs on Ghayma Cloud, UAE region A.</li>
+<li>Write a recommendation for the Head of Retail Banking:
+<strong>Approve</strong>, <strong>Approve with conditions</strong> or
+<strong>Do not approve</strong>, with a reason of two to four
+sentences.</li>
+<li>List up to five conditions or contract clauses you would require,
+and say for each whether it must be met <strong>before
+signature</strong> or <strong>by a date after signature</strong>.</li>
+</ol>
+<h3 id="part-b-complete-the-bia-about-18-minutes">Part B: Complete the
+BIA (about 18 minutes)</h3>
+<ol type="1">
+<li>Download <code>S08-bia-worksheet.csv</code>. It gives the impact of
+losing each process P01–P05 after 1, 4, 8, 24 and 72 hours, the catch-up
+time needed after the system is restored, and how much data loss each
+owner can tolerate.</li>
+<li>Apply the bank's BIA rules:
+<ul>
+<li><strong>MTD:</strong> the bank treats <strong>Severe</strong> impact
+as unacceptable. Set the maximum tolerable downtime (MTD) to the
+earliest interval at which impact reaches Severe. If impact never
+reaches Severe within 72 hours, record "more than 72 hours" and propose
+a value with a reason.</li>
+<li><strong>RTO:</strong> the recovery time objective must be no longer
+than the MTD minus the catch-up time. You may set it shorter to keep a
+margin; if you do, say why.</li>
+<li><strong>RPO:</strong> set the recovery point objective from the data
+loss tolerance column.</li>
+</ul></li>
+<li>Rank the processes in recovery order (1 = recover first).</li>
+<li>For P02 (mobile banking), compare your RTO and RPO with Qamar Ledger
+Cloud's answers to Q09 and Q10. Record the gap in the
+<code>supplier_gap</code> column.</li>
+<li>Look at the <code>key_dependencies</code> column for all five
+processes and note any provider that appears more than once.</li>
+</ol>
+<h3 id="discussion-questions">Discussion questions</h3>
+<ol type="1">
+<li>Your BIA and Qamar Ledger Cloud's resilience answers do not match.
+Describe two realistic options for closing the gap, and say who at the
+bank should decide which option to take.</li>
+<li>Where exactly is the concentration risk in this exercise, and where
+is the fourth-party risk? Why would a review of Qamar Ledger Cloud on
+its own not reveal the concentration?</li>
+<li>Falaj Cooling Services (V04) never sees any bank data. Explain why
+it can still be a Tier 1 supplier, and name two things its due diligence
+should focus on.</li>
+</ol>
+<h3 id="worksheet">Worksheet</h3>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Criticality</th>
+<th>Data</th>
+<th>Access</th>
+<th>Substitutability</th>
+<th>Tier</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V01</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>V02</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>V03</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>V04</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>V05</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Rating</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Q01</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Q02</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Q03</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Q04</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Q05</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Q06</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Q07</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Q08</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Q09</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Q10</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Q11</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Q12</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>MTD</th>
+<th>RTO</th>
+<th>RPO</th>
+<th>Recovery priority</th>
+<th>Supplier gap or note</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P01</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P02</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>P03</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P04</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>P05</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="deliverable-checklist">Deliverable checklist</h2>
+<p>Submit everything as text in the <strong>Exercise 08
+deliverable</strong> practical.</p>
+<ul>
+<li>All five suppliers rated on the four factors and given a tier, each
+with a reason.</li>
+<li>All twelve questionnaire answers rated, with a comment for every
+rating below Satisfactory.</li>
+<li>The fourth parties in Qamar Ledger Cloud's answers named, and the
+concentration risk described.</li>
+<li>A recommendation (approve, approve with conditions or do not
+approve) with a reason, and up to five conditions, each marked before
+signature or after signature with a date.</li>
+<li>MTD, RTO, RPO and recovery priority set for all five processes, each
+consistent with the bank's BIA rules.</li>
+<li>The P02 supplier gap stated in hours and minutes.</li>
+<li>All three discussion questions answered in two to five sentences
+each.</li>
+<li>No real organisations, employers or internal documents used.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST SP 800-161 Rev. 1 <em>Cybersecurity Supply Chain Risk
+Management Practices for Systems and Organizations</em>, May 2022
+(updated November 2024), National Institute of Standards and Technology:
+<a
+href="https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final">https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final</a></li>
+<li>NIST SP 800-34 Rev. 1 <em>Contingency Planning Guide for Federal
+Information Systems</em>, May 2010 (updated November 2010), National
+Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final">https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final</a></li>
+<li>ISO 22301:2019 <em>Security and resilience — Business continuity
+management systems — Requirements</em>, ISO: <a
+href="https://www.iso.org/standard/75106.html">https://www.iso.org/standard/75106.html</a></li>
+<li>Lessons S08-L01 (Third parties and the TPRM lifecycle), S08-L02
+(Tiering suppliers and running due diligence), S08-L04 (Business impact
+analysis: setting RTO and RPO) and S08-L05 (Concentration and
+fourth-party risk) in this session.</li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S08-L05.html">← S08-L05 — Concentration and fourth-party risk</a><a href="S09-L01.html">S09-L01 — Audit and assurance: who audits, and for whom →</a></nav></main></body></html>

@@ -1,0 +1,25 @@
+Lab 09 deliverable — Control test plan, evidence evaluation and three audit findings for Gulf Meridian Bank
+
+Complete Lab 09 (see the lab lesson in this session) using S09-evidence-pack.txt, S09-control-test-worksheet.csv and S09-finding-template.txt, then copy this structure into your answer and fill in every part. Use only the fictional bank and the facts in the evidence pack; do not include real employer names or documents.
+
+1. Test plan (Part A)
+For each control, give: one test of design step; the test of operating effectiveness; population and source; population size; sample size and the course rule used; selection method; test methods; expected evidence.
+- C-031 Privileged access review:
+- C-052 MFA for remote and administrative access:
+- C-063 Backups and restore tests:
+- C-070 SOC triage of high-severity alerts:
+- C-090 Data centre entry:
+
+2. Evidence evaluation (Part B)
+For each evidence item, give the outcome (finding, no finding, opportunity for improvement, more evidence needed or scope limitation) and a two- or three-sentence justification covering evidence reliability, sufficiency and any other explanation.
+- E1:
+- E2:
+- E3:
+- E4:
+- E5:
+
+3. Three audit findings (Part C)
+For each finding, give: title; condition; criteria; cause; effect (with risk or obligation IDs); recommendation; significance rating (High, Medium or Low) with a reason; proposed management action with owner (a role) and due date.
+- Finding 1:
+- Finding 2:
+- Finding 3:

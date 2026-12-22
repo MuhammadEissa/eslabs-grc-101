@@ -1,0 +1,76 @@
+Exercise 01 worksheet — Who owns it? (Gulf Meridian Bank)
+
+Complete Exercise 01 (see the exercise lesson in this session) using the task cards in S01-task-cards.csv, then copy this template into your answer and fill in every section. Use only the fictional bank in the scenario; do not include real employer names or documents.
+
+For "Line", use exactly one of: Board / Management (first line) / Second-line role / Internal audit function (third line) / Other provider of assurance or advice.
+
+1. Classification
+C01
+- Line:
+- Accountable person or body:
+- Justification:
+
+C02
+- Line:
+- Accountable person or body:
+- Justification:
+
+C03
+- Line:
+- Accountable person or body:
+- Justification:
+
+C04
+- Line:
+- Accountable person or body:
+- Justification:
+
+C05
+- Line:
+- Accountable person or body:
+- Justification:
+
+C06
+- Line:
+- Accountable person or body:
+- Justification:
+
+C07
+- Line:
+- Accountable person or body:
+- Justification:
+
+C08
+- Line:
+- Accountable person or body:
+- Justification:
+
+C09
+- Line:
+- Accountable person or body:
+- Justification:
+
+C10
+- Line:
+- Accountable person or body:
+- Justification:
+
+C11
+- Line:
+- Accountable person or body:
+- Justification:
+
+C12
+- Line:
+- Accountable person or body:
+- Justification:
+
+2. Overlaps
+- Card(s) where one person or function performs two roles:
+- Safeguards that should be in place:
+
+3. Discussion questions (two to five sentences each)
+Q1. C07 and C08: assurance or advice in each? What must internal audit avoid in C08 to stay objective for a later audit?
+Q2. C12: which line does the compliance work belong to while the CAE supervises it? Three safeguards, and who gives assurance over compliance during that year?
+Q3. C02: why is the job title not enough to decide the line? Describe one change that would make it a second-line role.
+Q4. Choose two cards. For each, which GRC artefact (policy, risk register, control library, compliance obligations register, audit report) holds the evidence that the task was done?

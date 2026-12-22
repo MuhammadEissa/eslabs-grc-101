@@ -1,0 +1,381 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S06-L04 — CIS Controls v8.1 and Implementation Groups | GRC 101</title><meta name="description" content="Session 06: Control Frameworks"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/06-control-frameworks/S06-L04-cis-controls-v8-1-and-implementation-groups.md">View on GitHub</a></div></div><main><p class="ses">Session 06: Control Frameworks</p><h1>S06-L04 — CIS Controls v8.1 and Implementation Groups</h1><h2 id="overview">Overview</h2>
+<p>ISO/IEC 27001 tells you how to run a management system, and NIST CSF
+2.0 tells you which outcomes to aim for. Neither tells an IT team which
+concrete things to do first on Monday morning. The CIS Controls fill
+that gap with a prioritised list of specific actions. This lesson
+explains how CIS Controls v8.1 is structured, how Implementation Groups
+set priorities, and where the CIS Controls fit alongside the other two
+frameworks.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S06-O4</strong> Explain CIS Controls and
+implementation groups</li>
+<li><strong>GRC101-S06-O1</strong> Classify controls by type and
+category</li>
+</ul>
+<h2 id="1-what-the-cis-controls-are">1. What the CIS Controls are</h2>
+<p>The <strong>CIS Controls</strong> (CIS Critical Security Controls)
+are a prioritised set of specific defensive actions, called Safeguards,
+published by the Center for Internet Security (CIS) to defend against
+the most common cyber attacks. The current version is
+<strong>v8.1</strong>, which CIS describes as "an iterative update to
+v8". In CIS's own words, the Controls are "a prioritized set of CIS
+Safeguards to defend against the most prevalent cyber attacks".</p>
+<p>Compared with the other two frameworks:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>ISO/IEC 27001:2022 Annex A</th>
+<th>NIST CSF 2.0</th>
+<th>CIS Controls v8.1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Expressed as</td>
+<td>Controls (what to have in place)</td>
+<td>Outcomes (what should be true)</td>
+<td>Safeguards (specific actions, often with a frequency)</td>
+</tr>
+<tr class="even">
+<td>Level of detail</td>
+<td>Medium; guidance in ISO/IEC 27002</td>
+<td>High-level</td>
+<td>Detailed and technical</td>
+</tr>
+<tr class="odd">
+<td>Prioritisation</td>
+<td>By your risk assessment</td>
+<td>By your Target Profile</td>
+<td>Built in, through Implementation Groups</td>
+</tr>
+<tr class="even">
+<td>Management system</td>
+<td>Yes (clauses 4–10)</td>
+<td>Govern function, but no management system</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Certification</td>
+<td>Yes (organisations)</td>
+<td>No</td>
+<td>Not covered in this course</td>
+</tr>
+</tbody>
+</table></div>
+<p>Version 8.1 changes matter for mapping:</p>
+<ul>
+<li>It added <strong>Govern</strong> as a security function, matching
+NIST CSF 2.0. CIS says it "Realigned NIST CSF security function mappings
+to match NIST CSF 2.0."</li>
+<li>It revised asset classes and Safeguard descriptions, and expanded
+its glossary.</li>
+</ul>
+<h2 id="2-the-18-controls">2. The 18 Controls</h2>
+<p>v8.1 has 18 Controls, each a topic containing several Safeguards:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Control</th>
+<th>#</th>
+<th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Inventory and Control of Enterprise Assets</td>
+<td>10</td>
+<td>Malware Defenses</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Inventory and Control of Software Assets</td>
+<td>11</td>
+<td>Data Recovery</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Data Protection</td>
+<td>12</td>
+<td>Network Infrastructure Management</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Secure Configuration of Enterprise Assets and Software</td>
+<td>13</td>
+<td>Network Monitoring and Defense</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Account Management</td>
+<td>14</td>
+<td>Security Awareness and Skills Training</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Access Control Management</td>
+<td>15</td>
+<td>Service Provider Management</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Continuous Vulnerability Management</td>
+<td>16</td>
+<td>Application Software Security</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Audit Log Management</td>
+<td>17</td>
+<td>Incident Response Management</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Email and Web Browser Protections</td>
+<td>18</td>
+<td>Penetration Testing</td>
+</tr>
+</tbody>
+</table></div>
+<p>The order is deliberate: you cannot protect what you do not know you
+have, so inventories of assets and software come first.</p>
+<h2 id="3-safeguards-the-unit-you-map-to">3. Safeguards: the unit you
+map to</h2>
+<p>A <strong>CIS Safeguard</strong> is one specific, numbered action
+within a CIS Control, such as 5.3 "Disable Dormant Accounts". Each has
+an asset class, a security function and the Implementation Groups it
+belongs to. There are 153 Safeguards in v8.1.</p>
+<p>An example from the CIS Controls Assessment Specification for
+v8.1:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Safeguard 5.3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Title</td>
+<td>Disable Dormant Accounts</td>
+</tr>
+<tr class="even">
+<td>Description</td>
+<td>"Delete or disable any dormant accounts after a period of 45 days of
+inactivity, where supported."</td>
+</tr>
+<tr class="odd">
+<td>Asset class</td>
+<td>Users</td>
+</tr>
+<tr class="even">
+<td>Security function</td>
+<td>Protect</td>
+</tr>
+<tr class="odd">
+<td>Implementation Groups</td>
+<td>IG1, IG2, IG3</td>
+</tr>
+</tbody>
+</table></div>
+<p>Points to notice:</p>
+<ul>
+<li><strong>Safeguards are specific.</strong> Many include a frequency
+or a threshold: 45 days for dormant accounts, quarterly account
+validation in 5.1, and quarterly backup recovery tests in 11.5. This
+makes them easy to test, and easy to fail. If your bank's standard
+differs, record the difference and the reason.</li>
+<li><strong>Each Safeguard has a security function.</strong> It uses CSF
+function names (Govern, Identify, Protect, Detect, Respond, Recover), so
+5.1 (inventory of accounts) is Identify, while 6.1 and 6.2 (access
+granting and revoking processes) are Govern. This is CIS's own
+classification. It is a useful hint for mapping, but it is not a CSF
+subcategory.</li>
+<li><strong>Cite Safeguards as "CIS v8.1 5.3"</strong>, with the title.
+Safeguard numbers changed between versions (in v7.1, account management
+was a different Control number), so always state the version.</li>
+</ul>
+<h2 id="4-implementation-groups-built-in-prioritisation">4.
+Implementation Groups: built-in prioritisation</h2>
+<p>An <strong>Implementation Group (IG)</strong> is one of three
+cumulative sets of CIS Safeguards, IG1, IG2 and IG3, that CIS defines to
+help an organisation prioritise according to its resources, risk and the
+sensitivity of its data.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>IG1</th>
+<th>IG2</th>
+<th>IG3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CIS description</td>
+<td>"Essential cyber hygiene", "an emerging minimum standard of
+information security for all enterprises"</td>
+<td>Builds on IG1; for an enterprise that "employs individuals who are
+responsible for managing and protecting IT infrastructure"</td>
+<td>All the Controls and Safeguards; for an enterprise that "commonly
+employs security experts", where Safeguards "must abate targeted attacks
+from a sophisticated adversary"</td>
+</tr>
+<tr class="even">
+<td>Safeguards</td>
+<td>56</td>
+<td>56 + 74 more = 130</td>
+<td>130 + 23 more = all 153</td>
+</tr>
+<tr class="odd">
+<td>Typical fit</td>
+<td>Small organisation, limited IT expertise, mainly commodity
+attacks</td>
+<td>Multiple departments with different risk profiles, possibly
+regulatory burdens</td>
+<td>Sensitive data or functions under regulatory oversight; attacks
+could harm the public</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three rules to remember:</p>
+<ul>
+<li><strong>IGs are cumulative.</strong> IG2 includes all of IG1; IG3
+includes all of IG2. An organisation never "does IG2 instead of
+IG1".</li>
+<li><strong>IG1 is a floor, not a goal for a bank.</strong> CIS calls
+IG1 the minimum for <em>all</em> enterprises. A UAE bank holding
+customer and card data, under regulatory oversight, will usually aim for
+IG3 for its critical systems, while making sure IG1 is complete
+everywhere first.</li>
+<li><strong>An IG is chosen, then justified.</strong> Like a CSF Target
+Profile, the IG is a decision. Record who made it and why, in the risk
+register or the security strategy.</li>
+</ul>
+<h2 id="5-where-the-cis-controls-fit-in-a-grc-programme">5. Where the
+CIS Controls fit in a GRC programme</h2>
+<p>GRC teams use the CIS Controls in four ways:</p>
+<ol type="1">
+<li><strong>As a baseline for technical controls.</strong> When a
+control library says "privileged access is restricted", the CIS
+Safeguards give the concrete expectations: dedicated admin accounts
+(5.4), MFA for administrative access (6.5).</li>
+<li><strong>To prioritise.</strong> IG1 gives a defensible first list
+for a new or recovering programme.</li>
+<li><strong>To test.</strong> Thresholds such as 45 days and quarterly
+give a clear pass or fail in control testing.</li>
+<li><strong>To map.</strong> CIS publishes mappings from v8.1 to other
+frameworks, including NIST CSF 2.0 and ISO/IEC 27001:2022 (through its
+CIS Controls Navigator), and a CIS Controls v8.1 Informative Reference
+appears in NIST's CSF 2.0 resources.</li>
+</ol>
+<p>Know the limits, too:</p>
+<ul>
+<li><strong>There are no physical security Safeguards.</strong> Badge
+access to a data centre has no direct CIS v8.1 Safeguard; you will meet
+this gap in the lab.</li>
+<li><strong>Board-level governance is thin.</strong> Risk appetite,
+board oversight and the management system come from ISO/IEC 27001 and
+CSF Govern.</li>
+<li><strong>Several frequencies are minimums written for typical
+enterprises.</strong> A regulator's rule may be stricter, and then the
+stricter rule wins.</li>
+</ul>
+<h3 id="types-and-categories-in-the-cis-controls">Types and categories
+in the CIS Controls</h3>
+<p>Most Safeguards are technical (for example 7.3 automated OS patching)
+or administrative processes (for example 17.4 incident response
+process). Their types vary: 13.1 "Centralize Security Event Alerting" is
+detective; 6.5 "Require MFA for Administrative Access" is preventive;
+11.2 "Perform Automated Backups" supports recovery. Don't confuse CIS's
+security function label with the control type. 14.1, the security
+awareness programme, is labelled Govern, but as a control it is
+directive and preventive.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health runs a large main hospital in Abu Dhabi and has just
+bought three small outpatient clinics. Each clinic has about 20 staff, a
+shared IT technician and no security staff. The clinics connect to the
+main hospital's EMR. The hospital's CISO proposes: "The clinics are
+small, so they only need IG1. The main hospital already does IG3."</p>
+<p>Questions:</p>
+<ol type="1">
+<li>What does IG1 give the clinics, and why is it a sensible first
+step?</li>
+<li>The clinics connect to the main EMR, which holds sensitive patient
+data. Why might IG1 not be enough for the connection points, even if it
+is acceptable for the clinics' own office IT?</li>
+<li>Name two IG1 Safeguards you would check first in the clinics, and
+say what evidence you would ask for.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>How many Controls and Safeguards does CIS Controls v8.1 have, and
+how many Safeguards are in IG1?</li>
+</ol>
+<p>Answer: 18 Controls and 153 Safeguards; IG1 contains 56
+Safeguards.</p>
+<ol start="2" type="1">
+<li>An organisation says it has "chosen IG2 instead of IG1 because it is
+more advanced". What is wrong?</li>
+</ol>
+<p>Answer: IGs are cumulative. IG2 includes every IG1 Safeguard plus 74
+more, so choosing IG2 means doing all of IG1 as well.</p>
+<ol start="3" type="1">
+<li>Which CIS v8.1 Safeguard would you map to a bank control that
+disables accounts not used for 45 days, and what is its security
+function in CIS?</li>
+</ol>
+<p>Answer: Safeguard 5.3, Disable Dormant Accounts. CIS gives it the
+security function Protect.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>CIS Controls</strong> — The CIS Critical Security Controls:
+a prioritised set of specific defensive actions, called Safeguards,
+published by the Center for Internet Security (CIS) to defend against
+the most common cyber attacks; the current version is v8.1.</li>
+<li><strong>CIS Safeguard</strong> — One specific, numbered action
+within a CIS Control, such as 5.3 "Disable Dormant Accounts"; each has
+an asset class, a security function and the Implementation Groups it
+belongs to.</li>
+<li><strong>Implementation Group (IG)</strong> — One of three cumulative
+sets of CIS Safeguards (IG1, IG2, IG3) that CIS defines to help an
+organisation prioritise according to its resources, risk and the
+sensitivity of its data.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>CIS Controls v8.1: 18 Controls and 153 Safeguards, each Safeguard
+with an asset class, a security function (now including Govern) and
+Implementation Groups.</li>
+<li>Implementation Groups are cumulative: IG1 has 56 Safeguards
+("essential cyber hygiene"), IG2 adds 74, and IG3 adds 23 to cover all
+153.</li>
+<li>CIS Safeguards are specific and testable, which makes them the most
+practical of the three frameworks for IT teams.</li>
+<li>CIS has no physical security Safeguards and little board-level
+governance; pair it with ISO/IEC 27001 and NIST CSF 2.0.</li>
+<li><strong>Practical takeaway:</strong> when you inherit a programme,
+check IG1 completeness first. A bank that cannot evidence all 56 IG1
+Safeguards has basic gaps, whatever its certificates say.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>CIS Critical Security Controls v8.1, Center for Internet Security:
+<a
+href="https://www.cisecurity.org/controls/v8-1">https://www.cisecurity.org/controls/v8-1</a></li>
+<li>CIS Controls list (v8.1), Center for Internet Security: <a
+href="https://www.cisecurity.org/controls/cis-controls-list">https://www.cisecurity.org/controls/cis-controls-list</a></li>
+<li>CIS Critical Security Controls Implementation Groups (v8 and v8.1),
+Center for Internet Security: <a
+href="https://www.cisecurity.org/controls/implementation-groups">https://www.cisecurity.org/controls/implementation-groups</a></li>
+<li>CIS Controls Assessment Specification for Controls v8.1, Center for
+Internet Security: <a
+href="https://cas.docs.cisecurity.org/en/latest/">https://cas.docs.cisecurity.org/en/latest/</a></li>
+<li>CIS Controls Navigator (v8.1 mappings), Center for Internet
+Security: <a
+href="https://www.cisecurity.org/controls/cis-controls-navigator">https://www.cisecurity.org/controls/cis-controls-navigator</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S06-L03.html">← S06-L03 — NIST CSF 2.0: functions, Profiles and Tiers</a><a href="S06-L05.html">S06-L05 — Mapping controls across frameworks and writing the SoA →</a></nav></main></body></html>

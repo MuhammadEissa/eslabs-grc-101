@@ -1,0 +1,6 @@
+control_id,control_summary,test_of_design_step,operating_effectiveness_test,population_and_source,population_size,sample_size_and_rule,selection_method,test_methods,expected_evidence,evidence_item,outcome,justification
+C-031,"Quarterly review of privileged accounts on 4 in-scope systems; access no longer needed removed within 5 working days",,,,,,,,,E1,,
+C-052,"MFA required for all remote access and all administrative access",,,,,,,,,E2,,
+C-063,"Daily backups of core banking and card platform databases to an isolated, immutable store; quarterly restore test",,,,,,,,,E3,,
+C-070,"SOC monitors SIEM alerts 24/7 and triages every high-severity alert within 15 minutes",,,,,,,,,E4,,
+C-090,"Data centre entry by personal badge and PIN; access list reviewed quarterly by Facilities Security",,,,,,,,,E5,,

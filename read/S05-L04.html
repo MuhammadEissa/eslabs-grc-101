@@ -1,0 +1,411 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S05-L04 — Choosing and justifying risk treatment | GRC 101</title><meta name="description" content="Session 05: Risk Assessment &amp; Treatment"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/05-risk-assessment-treatment/S05-L04-choosing-and-justifying-risk-treatment.md">View on GitHub</a></div></div><main><p class="ses">Session 05: Risk Assessment &amp; Treatment</p><h1>S05-L04 — Choosing and justifying risk treatment</h1><h2 id="overview">Overview</h2>
+<p>Rating a risk is only useful if it leads to a decision. Once a risk
+has been evaluated as outside appetite, someone has to choose what to do
+about it, pay for it and live with what remains. This lesson covers the
+four treatment options, the different names that standards give them,
+when each one fits, and the traps in each. It then gives you a simple
+method for analysing the options and writing a justification that a risk
+owner, an auditor or a board member can follow.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S05-O4</strong> Choose and justify a risk treatment
+option</li>
+</ul>
+<h2 id="1-four-options-several-names">1. Four options, several
+names</h2>
+<p>The course glossary defines <strong>risk treatment</strong> as the
+choice and action taken to change a risk: reduce (modify) it, avoid it,
+share it or accept (retain) it. Different sources use different words
+for the same four ideas, so learn to recognise them all:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Course term</th>
+<th>ISO/IEC 27005:2022 (3.2.7 notes)</th>
+<th>NIST IR 8286r1</th>
+<th>NIST SP 800-30 Rev. 1</th>
+<th>Plain question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modify</td>
+<td>Removing the risk source; changing the likelihood; changing the
+consequences ("risk mitigation", "risk reduction")</td>
+<td>Mitigate</td>
+<td>Mitigation</td>
+<td>Can we make it less likely or less damaging?</td>
+</tr>
+<tr class="even">
+<td>Avoid</td>
+<td>Avoiding the risk by not starting or continuing the activity</td>
+<td>Avoid</td>
+<td>Avoidance</td>
+<td>Should we stop doing this?</td>
+</tr>
+<tr class="odd">
+<td>Share</td>
+<td>Sharing the risk with another party, including contracts and risk
+financing</td>
+<td>Transfer</td>
+<td>Sharing, transfer</td>
+<td>Can someone else carry part of it?</td>
+</tr>
+<tr class="even">
+<td>Retain</td>
+<td>Retaining the risk by informed decision</td>
+<td>Accept</td>
+<td>Acceptance</td>
+<td>Can we live with it, for now?</td>
+</tr>
+</tbody>
+</table></div>
+<p>ISO/IEC 27005:2022 also lists "taking or increasing risk in order to
+pursue an opportunity", but notes that information security risk
+treatment does not include it. In this course, the four options above
+are the ones you choose from.</p>
+<h2 id="2-the-options-in-detail">2. The options in detail</h2>
+<h3 id="modify-mitigate">Modify (mitigate)</h3>
+<p><strong>Risk modification</strong> is the treatment option of
+changing a risk's likelihood or consequence, or removing its source,
+usually with controls; often called risk mitigation or risk reduction.
+It is the most common choice.</p>
+<ul>
+<li>Acting on the <strong>cause</strong> lowers likelihood: multi-factor
+authentication, patching, segregation of duties.</li>
+<li>Acting on the <strong>consequence</strong> limits the damage: tested
+backups, encryption, payment limits, an incident response plan.</li>
+<li>Removing the <strong>risk source</strong> altogether: deleting
+customer data the bank no longer needs removes the risk of that data
+leaking.</li>
+</ul>
+<p>Traps: treatment "can create new risks or modify existing risks"
+(ISO/IEC 27005:2022, 3.2.7 Note 4). NIST IR 8286r1 gives the example of
+multi-factor authentication creating a risk of "decreased productivity".
+And a control that is bought but not operated changes nothing (Lesson
+S05-L02).</p>
+<h3 id="avoid">Avoid</h3>
+<p><strong>Risk avoidance</strong> is the treatment option of deciding
+not to start, or to stop, the activity that gives rise to the risk. It
+is the only option that takes the risk to zero, and it is the most
+underused.</p>
+<ul>
+<li>It fits when the activity's benefit is small compared with the risk,
+or when no affordable control would bring the risk within appetite. NIST
+IR 8286r1: avoiding a risk "may be the best option if there is not a
+cost-effective method for reducing the cybersecurity risk to an
+acceptable level".</li>
+<li>Trap: avoidance has a cost. NIST adds that "the cost of the lost
+opportunity associated with such a decision should be considered as
+well". A bank that avoids all cloud services avoids some risks and gives
+up the benefits, and may create other risks by running old systems
+longer.</li>
+</ul>
+<h3 id="share-transfer">Share (transfer)</h3>
+<p><strong>Risk sharing</strong> is the treatment option of agreeing
+with other parties to bear part of a risk, for example through insurance
+or contracts; risk transfer is a form of risk sharing. ISO/IEC
+27005:2022 notes that "Risk transfer is a form of risk sharing".</p>
+<p>Sharing is the most misunderstood option. Three traps:</p>
+<ul>
+<li><strong>Accountability does not move.</strong> If a supplier loses
+the bank's customer data, the customers and the regulator still hold the
+bank responsible. In Session 01 you learned that accountability stays
+with the person or body that holds it, even when work is
+outsourced.</li>
+<li><strong>Not every consequence can be shared.</strong> NIST IR
+8286r1: "there are often consequences that cannot be transferred, like
+the loss of customer trust". Insurance can pay for response costs; it
+cannot restore a reputation.</li>
+<li><strong>The law may limit it.</strong> ISO/IEC 27005:2022 notes that
+legal or regulatory requirements "can limit, prohibit or mandate risk
+sharing", and that how much risk is really shared "can depend on the
+reliability and clarity of the sharing arrangements". Read the
+exclusions in the insurance policy and the liability caps in the
+contract.</li>
+</ul>
+<p>Also note that <strong>paying a supplier to run a control is not
+sharing</strong>. If the bank hires a provider to filter attack traffic,
+that is modification: the control is outsourced, but the risk, and the
+accountability for it, stays with the bank.</p>
+<h3 id="retain-accept">Retain (accept)</h3>
+<p><strong>Risk retention</strong> is the treatment option of keeping a
+risk by informed decision, for a set period, recorded as a risk
+acceptance and monitored. The course glossary defines <strong>risk
+acceptance</strong> as a documented decision, by someone with the
+authority to make it, to keep a risk without further treatment, usually
+within risk appetite and for a set period.</p>
+<ul>
+<li>It fits when the residual risk is within appetite, or when the cost
+of further treatment is out of proportion to the benefit.</li>
+<li>ISO/IEC 27005:2022 notes that "Accepted risks are subject to
+monitoring and review". Retention is a decision with an expiry date, not
+a way of closing a risk.</li>
+<li>Trap: retention outside appetite needs escalation to someone with
+the authority to accept it (Session 04). A project manager who "accepts
+the rest" has exceeded their authority.</li>
+</ul>
+<p>Retention is not the same as ignoring a risk. An unrecorded risk that
+nobody has decided about has not been retained; it has been missed.</p>
+<h2 id="3-analysing-the-options">3. Analysing the options</h2>
+<p>Treatment is a choice between alternatives, so analyse them side by
+side. For each realistic option, ask:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What does it do to likelihood and to consequence?</td>
+<td>Shows the expected residual and target rating</td>
+</tr>
+<tr class="even">
+<td>Will the expected residual risk be within appetite?</td>
+<td>The test the risk owner must pass</td>
+</tr>
+<tr class="odd">
+<td>What does it cost, in money, people and time?</td>
+<td>Treatment should be proportionate to the risk</td>
+</tr>
+<tr class="even">
+<td>How long until it works?</td>
+<td>A two-year project leaves the risk open for two years; interim
+measures may be needed</td>
+</tr>
+<tr class="odd">
+<td>What new risks does it create?</td>
+<td>Treatment can create new risks</td>
+</tr>
+<tr class="even">
+<td>Who must approve it, and who will own each action?</td>
+<td>No owner, no treatment</td>
+</tr>
+<tr class="odd">
+<td>Are there legal, regulatory or contractual constraints?</td>
+<td>Some options may be required or not allowed</td>
+</tr>
+</tbody>
+</table></div>
+<p>Options are often <strong>combined</strong>: modify the likelihood
+with controls, share part of the financial consequence through
+insurance, and retain the small remainder with a documented acceptance.
+Combining options is normal; failing to say which part of the risk each
+option deals with is not.</p>
+<h3 id="writing-the-justification">Writing the justification</h3>
+<p>A justification is short, but it must answer three questions: why
+this option, why not the others, and what remains.</p>
+<pre class="text"><code>Recommended: &lt;option(s)&gt;, because &lt;effect on likelihood and/or consequence&gt;.
+Rejected: &lt;other options&gt;, because &lt;reason for each&gt;.
+Expected residual: &lt;level&gt; (target), which is &lt;within appetite / outside appetite and
+needs acceptance by &lt;role&gt; until &lt;date&gt;&gt;.</code></pre>
+<p>ISO/IEC 27005:2022 gives this a formal home: its clause on the risk
+treatment plan includes "Approval by risk owners" and "Acceptance of the
+residual information security risks". The risk owner approves the plan
+and accepts what is left; the risk function advises and challenges.</p>
+<h2 id="4-the-risk-treatment-plan">4. The risk treatment plan</h2>
+<p>A <strong>risk treatment plan</strong> is the documented actions,
+owners, resources, deadlines and target rating for carrying out the
+chosen treatment of a risk, approved by the risk owner. A useful plan
+has, for each risk:</p>
+<ul>
+<li>the risk ID and the option(s) chosen, with the justification;</li>
+<li>each action, its owner (often a control owner, not the risk owner)
+and its due date;</li>
+<li>resources and budget;</li>
+<li>the target residual rating and how success will be measured (often a
+key risk indicator, Lesson S05-L05);</li>
+<li>any interim measures until the main actions are complete;</li>
+<li>who accepted the residual risk, and when the acceptance
+expires.</li>
+</ul>
+<p>In an ISO/IEC 27001 management system, the treatment process also
+links to the selection of controls and to the Statement of Applicability
+(SoA), the document that records which ISO/IEC 27001 Annex A controls
+apply and why. Session 06 covers both.</p>
+<h2 id="5-worked-example-an-unsupported-trade-finance-system">5. Worked
+example: an unsupported trade-finance system</h2>
+<p>Gulf Meridian Bank's trade-finance system, used by 40 staff to issue
+letters of credit, runs on software whose vendor ended support last
+year. A replacement project will take 18 months.</p>
+<blockquote>
+<p>Because the trade-finance system runs on software the vendor no
+longer patches, an attacker could exploit an unpatched flaw to alter
+letters of credit or stop the system, leading to financial loss,
+disputes with corporate clients and regulatory attention.</p>
+</blockquote>
+<p>Residual rating today: likelihood 3, impact 4, score 12,
+<strong>High</strong>, outside appetite.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>What it would mean</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modify</td>
+<td>Isolate the system on its own network segment, allow access only
+from named trade-finance workstations, add monitoring of all logins and
+changes, require a second approval for every letter of credit above a
+limit</td>
+<td>Lowers likelihood (fewer routes in) and consequence (a second
+approval limits fraud); can be done in about two months; moderate
+cost</td>
+</tr>
+<tr class="even">
+<td>Avoid</td>
+<td>Shut the system down now and issue letters of credit manually until
+the replacement is ready</td>
+<td>Removes the cyber risk but creates large operational and error risks
+for 18 months; the business objective suffers</td>
+</tr>
+<tr class="odd">
+<td>Share</td>
+<td>Buy cyber insurance cover for this system</td>
+<td>Could pay some response costs; does not prevent the loss of clients'
+trust or regulatory attention; insurers may exclude unsupported
+software</td>
+</tr>
+<tr class="even">
+<td>Retain</td>
+<td>Accept the risk as it is until the replacement goes live</td>
+<td>Not possible within authority: High is outside appetite, and 18
+months is too long to leave it untreated</td>
+</tr>
+</tbody>
+</table></div>
+<p>Justification:</p>
+<blockquote>
+<p>Recommended: modify, through network isolation, restricted
+workstations, login and change monitoring and a second approval above
+the limit (controls also act as compensating controls for the missing
+patches), then retain the remaining risk until the replacement goes
+live. Rejected: avoid, because manual processing for 18 months creates
+greater operational risk; share, because insurance would not cover the
+main consequences and may exclude unsupported software. Expected
+residual: likelihood 2, impact 4, score 8, Medium, within appetite.
+Acceptance by the Head of Trade Finance, as risk owner, until the
+replacement goes live, reviewed every quarter.</p>
+</blockquote>
+<p>Notice the <strong>compensating control</strong>, a control put in
+place to reduce a risk when the control normally required cannot be
+applied, so that the risk stays close to the level the requirement
+intended. You met it in Session 03's exception process: the missing
+control here is vendor patching.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>The Emirates Digital Services Authority (EDSA) is moving its
+residents' appointment platform to a cloud service run by a large
+provider. The project board's paper says:</p>
+<blockquote>
+<p>"By outsourcing hosting to the cloud provider, EDSA transfers its
+availability and data security risks. The provider's contract includes a
+99.9% availability commitment and service credits. Therefore these risks
+can be closed in the register."</p>
+</blockquote>
+<p>The CISO is uneasy. The contract caps the provider's liability at
+three months of fees, and the platform holds residents' personal
+data.</p>
+<ol type="1">
+<li>Which treatment option does the project board believe it has chosen?
+Is that an accurate description of what the contract does?</li>
+<li>Which consequences remain with EDSA whatever the contract says? Use
+NIST's point about consequences that cannot be transferred.</li>
+<li>Rewrite the treatment decision for the availability risk as a
+combination of options, with a short justification in the course
+format.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Gulf Meridian Bank hires a specialist provider to filter attack
+traffic before it reaches online banking. Which treatment option is
+this, and why?</li>
+</ol>
+<p>Answer: Modify (mitigate). The provider runs a control that reduces
+the likelihood and consequence of an outage, but the risk and the
+accountability for online banking stay with the bank, so it is not
+sharing.</p>
+<ol start="2" type="1">
+<li>When is avoiding a risk the right choice?</li>
+</ol>
+<p>Answer: When no cost-effective treatment would bring the risk within
+appetite, or when the activity's benefit is small compared with the
+risk. The cost of the lost opportunity must be weighed as part of the
+decision.</p>
+<ol start="3" type="1">
+<li>A risk is rated High and outside appetite. The project manager
+writes "Accepted" in the register. What is wrong?</li>
+</ol>
+<p>Answer: Retaining a risk outside appetite requires a documented
+acceptance by someone with the authority to accept it, usually after
+escalation, with a reason, a set period and monitoring. A project
+manager accepting a High risk without that authority has not made a
+valid acceptance.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Compensating control</strong> — A control put in place to
+reduce a risk when the control normally required cannot be applied, so
+that the risk stays close to the level the requirement intended.</li>
+<li><strong>Risk acceptance</strong> — A documented decision, by someone
+with the authority to make it, to keep a risk without further treatment,
+usually within risk appetite and for a set period.</li>
+<li><strong>Risk avoidance</strong> — The treatment option of deciding
+not to start, or to stop, the activity that gives rise to the risk.</li>
+<li><strong>Risk modification</strong> — The treatment option of
+changing a risk's likelihood or consequence, or removing its source,
+usually with controls; often called risk mitigation or risk
+reduction.</li>
+<li><strong>Risk retention</strong> — The treatment option of keeping a
+risk by informed decision, for a set period, recorded as a risk
+acceptance and monitored.</li>
+<li><strong>Risk sharing</strong> — The treatment option of agreeing
+with other parties to bear part of a risk, for example through insurance
+or contracts; risk transfer is a form of risk sharing.</li>
+<li><strong>Risk treatment</strong> — The choice and action taken to
+change a risk: reduce (modify) it, avoid it, share it or accept (retain)
+it.</li>
+<li><strong>Risk treatment plan</strong> — The documented actions,
+owners, resources, deadlines and target rating for carrying out the
+chosen treatment of a risk, approved by the risk owner.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The four options are modify (mitigate), avoid, share (transfer) and
+retain (accept); learn the different names each source uses.</li>
+<li>Modification acts on the cause, the consequence or the source;
+avoidance stops the activity; sharing spreads part of the consequence
+but never the accountability; retention is an authorised, time-limited,
+monitored decision.</li>
+<li>Analyse options side by side: effect on likelihood and consequence,
+residual against appetite, cost, time, new risks, ownership and
+constraints. Combining options is normal.</li>
+<li>A justification says why this option, why not the others, and what
+residual remains and who accepts it.</li>
+<li><strong>Practical takeaway:</strong> whenever someone says a risk
+has been "transferred", ask which consequences the contract or policy
+actually pays for, and who the regulator and customers will hold
+responsible.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>ISO 31000:2018 <em>Risk management — Guidelines</em> (6.5 Risk
+treatment), International Organization for Standardization (ISO): <a
+href="https://www.iso.org/standard/65694.html">https://www.iso.org/standard/65694.html</a></li>
+<li>NIST IR 8286r1 <em>Integrating Cybersecurity and Enterprise Risk
+Management (ERM)</em>, December 2025 (Sec. 3.5), National Institute of
+Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.IR.8286r1">https://doi.org/10.6028/NIST.IR.8286r1</a></li>
+<li>NIST SP 800-30 Rev. 1 <em>Guide for Conducting Risk
+Assessments</em>, September 2012, National Institute of Standards and
+Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/30/r1/final">https://csrc.nist.gov/pubs/sp/800/30/r1/final</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S05-L03.html">← S05-L03 — Quantitative analysis and FAIR: an introduction</a><a href="S05-L05.html">S05-L05 — Key risk indicators and the risk register →</a></nav></main></body></html>

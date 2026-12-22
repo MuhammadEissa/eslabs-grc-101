@@ -1,0 +1,114 @@
+Exercise 07 worksheet — Cross-framework obligation map (Al Noor Health)
+
+Complete Exercise 07 (see the exercise lesson in this session) using S07-al-noor-profile.txt, S07-applicability-triage.csv and S07-obligation-map-template.csv, then copy this template into your answer and fill in every section. Use only the fictional organisation in the scenario and only what Lessons S07-L01 to S07-L06 teach about each instrument; do not include real employer names or documents. This is a training activity, not legal advice.
+
+For "Obligation type", use exactly one of: Law / Regulation / Regulator's standard / Contract / Voluntary framework.
+For "Applicability", use exactly one of: Yes / Partly / No / Confirm with counsel. For "Partly", name the data or activity in scope; for "Confirm with counsel", name the fact that makes it uncertain.
+For the map, write "check source" wherever the lessons did not give the requirement detail.
+
+1. Part A: applicability triage
+I01
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I02
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I03
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I04
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I05
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I06
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I07
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I08
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I09
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+I10
+- Obligation type:
+- Binding mechanism:
+- Applicability:
+- Reason:
+
+2. Part B: obligation map
+M1 Personal data breach and incident notification
+- Instruments that impose it (with article, control or domain where taught):
+- Key requirement as taught (or "check source"):
+- Common control ID:
+- Control owner:
+- Evidence:
+- Notes, strictest requirement or check source:
+
+M2 Supplier and processor security
+- Instruments that impose it (with article, control or domain where taught):
+- Key requirement as taught (or "check source"):
+- Common control ID:
+- Control owner:
+- Evidence:
+- Notes, strictest requirement or check source:
+
+M3 Records of processing
+- Instruments that impose it (with article, control or domain where taught):
+- Key requirement as taught (or "check source"):
+- Common control ID:
+- Control owner:
+- Evidence:
+- Notes, strictest requirement or check source:
+
+M4 Impact assessment before high-risk processing
+- Instruments that impose it (with article, control or domain where taught):
+- Key requirement as taught (or "check source"):
+- Common control ID:
+- Control owner:
+- Evidence:
+- Notes, strictest requirement or check source:
+
+M5 Data protection officer
+- Instruments that impose it (with article, control or domain where taught):
+- Key requirement as taught (or "check source"):
+- Common control ID:
+- Control owner:
+- Evidence:
+- Notes, strictest requirement or check source:
+
+3. Discussion questions (two to five sentences each)
+Q1. Theme M1: which requirement you could confirm from the lessons sets the tightest clock, and what will you do about the rows marked "check source"?
+Q2. One instrument you marked "Confirm with counsel": the facts, then the question you would send to legal counsel.
+Q3. Why are ISO/IEC 27001 and NIST CSF in the map if nobody forces Al Noor Health to follow them? (No more than three sentences.)

@@ -1,0 +1,363 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercise 02 — RACI chart for a cloud encryption exception | GRC 101</title><meta name="description" content="Session 02: Governance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/02-governance/exercise.md">View on GitHub</a></div></div><main><p class="ses">Session 02: Governance</p><h1>Exercise 02 — RACI chart for a cloud encryption exception</h1><div class="files"><h2>Files for this practice</h2><ul><li><a href="../sessions/02-governance/files/S02-raci-template.csv" download>Exercise 02 RACI template: cloud encryption exception (CSV)</a></li><li><a href="../sessions/02-governance/worksheet.txt" download>Worksheet to fill in</a></li></ul></div><h2 id="objectives">Objectives</h2>
+<p>By the end of this exercise you will be able to:</p>
+<ul>
+<li><strong>GRC101-S02-O3</strong> Build a RACI chart for a security
+decision.</li>
+<li><strong>GRC101-S02-O2</strong> Place board and management committees
+correctly in a security decision, using a delegation of authority.</li>
+<li><strong>GRC101-S02-O1</strong> Justify which steps of the decision
+are governance and which are management.</li>
+</ul>
+<p>Time: about 55 minutes in class (45 minutes of work and 10 minutes of
+discussion), or about 1 hour on your own.</p>
+<h2 id="scenario">Scenario</h2>
+<p>Gulf Meridian Bank is the fictional UAE bank you met in Session 01.
+Its structure:</p>
+<ul>
+<li>The <strong>board</strong> has a <strong>board risk
+committee</strong> and an <strong>audit committee</strong>.</li>
+<li>The <strong>executive risk committee</strong> is a management
+committee chaired by the chief executive. The CRO is its secretary.</li>
+<li>The <strong>CISO</strong> reports to the CRO. The CISO's team
+includes the information security risk team and owns the bank's security
+standards, including the cryptography standard.</li>
+<li>The <strong>Head of IT Security Operations</strong> reports to the
+COO and runs the security tools and the SOC.</li>
+<li>The <strong>cloud project team</strong> sits in IT, under the
+COO.</li>
+<li>The <strong>Head of Compliance</strong> maintains the compliance
+obligations register.</li>
+<li><strong>Internal audit</strong>, led by the chief audit executive
+(CAE), reports functionally to the audit committee.</li>
+</ul>
+<p><strong>The decision.</strong> The Head of Digital Banking sponsors a
+project to move the bank's customer analytics platform to a cloud
+provider's analytics service. The bank's cryptography standard requires
+customer data in the cloud to be encrypted with keys that the bank
+manages in its own key management system. The provider's analytics
+service will support bank-managed keys only in a later release. Until
+then it can use only keys managed by the provider.</p>
+<p>The Head of Digital Banking is the risk owner. She asks for a
+<strong>six-month exception</strong> to the cryptography standard so
+that the project can go live on time. She proposes compensating
+controls: extra monitoring of the provider's key access logs by the SOC,
+and a contract clause requiring the provider to support bank-managed
+keys within six months. After compensating controls, the information
+security risk team expects to rate the residual risk <strong>High,
+within the board's risk appetite</strong>.</p>
+<p><strong>The bank's delegation of authority</strong> (extract,
+fictional):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Decision</th>
+<th>Approved by</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exception to a security standard, residual risk Low or Medium, up to
+12 months</td>
+<td>The business head who owns the risk, after CISO review</td>
+</tr>
+<tr class="even">
+<td>Exception to a security standard, residual risk High, up to 6
+months</td>
+<td>Executive risk committee</td>
+</tr>
+<tr class="odd">
+<td>Any exception or risk acceptance outside the board's risk appetite,
+or longer than the limits above</td>
+<td>Board risk committee</td>
+</tr>
+<tr class="even">
+<td>Material risk exceptions</td>
+<td>Reported to the board risk committee quarterly by the CRO</td>
+</tr>
+</tbody>
+</table></div>
+<p>The CRO asks you, a GRC analyst in the CISO's team, to prepare the
+RACI chart for this decision so that it can be attached to the bank's
+security governance charter as the model for future cloud
+exceptions.</p>
+<h2 id="instructions">Instructions</h2>
+<ol type="1">
+<li>Download the template (<code>S02-raci-template.csv</code>) from this
+lesson's resources. It lists 13 activities (A01–A13) in the order they
+happen and 10 roles as columns.</li>
+<li>For each activity, assign the <strong>A first</strong>, using the
+delegation of authority above. Then assign R, C and I. Leave a cell
+blank if the role has no part.</li>
+<li>Follow the rules from Lesson S02-L03: exactly one A per row, at
+least one R per row, C only where the role's input changes the result,
+and I where the role only needs to know.</li>
+<li>Keep the chart consistent with the Three Lines Model from Session
+01: the risk owner owns the risk, second-line roles advise and
+challenge, and internal audit stays independent.</li>
+<li>Run the seven checks from Lesson S02-L03, section 5, on your
+finished chart, and write one line per check saying whether it
+passes.</li>
+<li>For each activity, note in one word whether it is a
+<strong>governance</strong> or a <strong>management</strong> activity
+(Lesson S02-L01). If an activity is independent assurance, which is
+neither, say so and justify the label you choose.</li>
+<li>Answer the five discussion questions below.</li>
+<li>Copy the template from this session's practical ("Exercise 02
+deliverable"), fill it in and submit it.</li>
+</ol>
+<p>If you work in a pair or a small group, agree a group chart but write
+your own check results and discussion answers.</p>
+<h3 id="worksheet">Worksheet</h3>
+<p>Roles: BRC = Board risk committee; AC = Audit committee; ERC =
+Executive risk committee; HDB = Head of Digital Banking; CRO; CISO;
+HITSO = Head of IT Security Operations; CPT = Cloud project team; HoC =
+Head of Compliance; IA = Internal audit (CAE).</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Activity</th>
+<th>BRC</th>
+<th>AC</th>
+<th>ERC</th>
+<th>HDB</th>
+<th>CRO</th>
+<th>CISO</th>
+<th>HITSO</th>
+<th>CPT</th>
+<th>HoC</th>
+<th>IA</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A01</td>
+<td>Raise the exception request with business justification and proposed
+expiry</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>A02</td>
+<td>Assess the risk of the exception and propose compensating
+controls</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>A03</td>
+<td>Challenge the risk assessment and rating, independently of the
+project</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>A04</td>
+<td>Check the regulatory and contractual obligations affected</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>A05</td>
+<td>Confirm that the compensating controls can be operated</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>A06</td>
+<td>Recommend approval or rejection to the decision body</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>A07</td>
+<td>Approve or reject the six-month exception</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>A08</td>
+<td>Record the exception in the exception register and the risk
+register</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>A09</td>
+<td>Implement and operate the compensating controls</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>A10</td>
+<td>Monitor the exception's conditions and expiry date; report status
+monthly</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>A11</td>
+<td>Report material risk exceptions, including this one, to the board
+quarterly</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>A12</td>
+<td>Give independent assurance on the exception process</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>A13</td>
+<td>At expiry, close the exception or decide whether to renew it</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="discussion-questions">Discussion questions</h3>
+<ol type="1">
+<li>Why is the Head of Digital Banking, the risk owner, not the A for
+approving this exception (A07)? Which document decides that?</li>
+<li>The Head of Digital Banking first wanted a nine-month exception.
+Using the delegation of authority, who would have had to approve it, and
+which rows of your chart would change?</li>
+<li>The cloud provider is not a column. Should it appear in the chart at
+all? Could it ever be the A for a row? Explain.</li>
+<li>Which rows test segregation of duties? Show how your chart stops the
+same role from both assessing the risk and approving the exception.</li>
+<li>Which elements of a security governance charter (Lesson S02-L05)
+should contain this RACI and the delegation-of-authority table?</li>
+</ol>
+<h2 id="deliverable-checklist">Deliverable checklist</h2>
+<p>Submit everything as text in the <strong>Exercise 02
+deliverable</strong> practical.</p>
+<ul>
+<li>All 13 activities have exactly one A and at least one R.</li>
+<li>C and I assigned where needed, with no role consulted on every row
+without reason.</li>
+<li>Each activity labelled governance or management.</li>
+<li>The seven RACI checks run, with one line per check.</li>
+<li>All five discussion questions answered in two to five sentences
+each.</li>
+<li>No real employer names or real internal documents used.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>Lessons S02-L01 (Governance versus management), S02-L02 (Boards and
+committees), S02-L03 (RACI) and S02-L05 (The security governance
+charter) in this session.</li>
+<li><em>The NIST Cybersecurity Framework (CSF) 2.0</em>, NIST CSWP 29,
+26 February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li><em>Assurance and Advice in Support of Effective Governance: Three
+Lines Model</em>, Statement of Position, 8 July 2026, The Institute of
+Internal Auditors: <a
+href="https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf">https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S02-L05.html">← S02-L05 — The security governance charter</a><a href="S03-L01.html">S03-L01 — The policy hierarchy: policy, standard, procedure and guideline →</a></nav></main></body></html>

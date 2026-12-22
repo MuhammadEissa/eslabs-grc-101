@@ -1,0 +1,49 @@
+GRC 101 - Capstone - One-page board report template
+ESLabs Academy - course template (seven blocks, fixed order)
+
+Rules
+- One page: no more than 450 words in total, excluding this guidance.
+- Keep the seven blocks in this order. Delete the guidance lines in [ ].
+- Every number has a threshold or target, a RAG status, a trend and a
+  "so what". Use roles, not names.
+- Numbers must match your risk register extract and KPI/KRI set.
+- Plain language: patients, services, money, regulators, reputation.
+- Fictional organisation only.
+
+========================================================================
+[1. HEADER - one line]
+<Organisation> - <Committee> - <Topic> - <Period>
+Prepared by: <role> | Date: <date> | Classification: <e.g. Board confidential>
+
+[2. OVERALL POSITION - two sentences: headline judgement and direction
+of travel]
+
+
+[3. DECISIONS REQUESTED - one to three lines; each with recommendation
+and deadline. Write "None this quarter" only if that is true.]
+1.
+2.
+
+[4. TOP RISKS AGAINST APPETITE - three to five risks]
+Risk ID and short name | Status vs appetite (G/A/R) | Trend (up/down/same) | Why, in one line | Owner (role)
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+[5. KEY INDICATORS - four to six KRIs/KPIs from your set]
+Indicator | Value Q3 | Threshold or target | RAG | Trend | So what
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+[6. PROGRAMME, COMPLIANCE AND ASSURANCE - three or four bullets:
+progress on the plan and maturity; significant audit findings and
+overdue actions; regulatory matters]
+-
+-
+-
+
+[7. OUTLOOK - one or two bullets: what is coming next quarter]
+-
+========================================================================

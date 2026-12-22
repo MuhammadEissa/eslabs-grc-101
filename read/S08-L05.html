@@ -1,0 +1,292 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S08-L05 — Concentration and fourth-party risk | GRC 101</title><meta name="description" content="Session 08: Third-Party Risk &amp; Resilience"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/08-third-party-risk-resilience/S08-L05-concentration-and-fourth-party-risk.md">View on GitHub</a></div></div><main><p class="ses">Session 08: Third-Party Risk &amp; Resilience</p><h1>S08-L05 — Concentration and fourth-party risk</h1><h2 id="overview">Overview</h2>
+<p>Assessing each supplier one at a time can miss the biggest risks. Ten
+suppliers that each pass due diligence may all run on the same cloud
+platform, in the same region, so one outage stops all ten at once. A
+well-run supplier may quietly hand your data to a subcontractor you have
+never heard of. This lesson explains concentration risk and fourth-party
+risk, how to find them, and what organisations can realistically do
+about them.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S08-O5</strong> Identify concentration and
+fourth-party risk</li>
+<li><strong>GRC101-S08-O1</strong> Describe the third-party risk
+management lifecycle</li>
+</ul>
+<h2 id="1-concentration-risk">1. Concentration risk</h2>
+<p><strong>Concentration risk</strong> is risk that arises when many
+critical services depend on the same third party, location or
+technology, so that one failure disrupts them all at once. It is a
+portfolio risk: you see it only when you look across suppliers and
+services, not at one supplier on its own.</p>
+<p>Concentration takes several forms:</p>
+<ul>
+<li><strong>Supplier concentration</strong>: several critical services
+rely on one provider. Gulf Meridian Bank's mobile banking, card
+authorisation and customer email all run on one cloud provider.</li>
+<li><strong>Location concentration</strong>: services from different
+suppliers run in the same data centre, region or city, so a flood or
+power failure affects them all.</li>
+<li><strong>Technology concentration</strong>: many services depend on
+the same software product or component, so one faulty update or one
+exploited vulnerability affects them together.</li>
+<li><strong>Market concentration</strong>: only a handful of providers
+offer a service at all, so if one fails, the others may not have
+capacity to take on its customers quickly. NIST SP 800-161 Rev. 1
+suggests that, during due diligence, an organisation "may consider the
+market concentration for the sought-after product or service as a means
+of identifying interdependencies within the supply chain".</li>
+</ul>
+<p>Concentration is not always bad. Using one large provider can be
+cheaper, simpler and more secure than spreading services across many
+small ones. The problem is <strong>unrecognised</strong> concentration:
+when nobody has measured it, nobody has decided whether it is within
+appetite, and nobody has planned for the shared failure.</p>
+<h2 id="2-fourth-parties-and-sub-tier-suppliers">2. Fourth parties and
+sub-tier suppliers</h2>
+<p>A <strong>fourth party</strong> is a supplier of your supplier: a
+subcontractor or provider that your third party relies on to deliver its
+service to you. NIST SP 800-161 Rev. 1 calls these
+<strong>sub-tier</strong> suppliers; "fourth party" is the common
+industry name. Beyond fourth parties there are fifth, sixth and further
+tiers.</p>
+<p><strong>Fourth-party risk</strong> is risk that arises from a third
+party's own suppliers and subcontractors, which the organisation does
+not contract with directly and often cannot see. Examples:</p>
+<ul>
+<li>A software-as-a-service provider hosts its platform on a cloud
+provider and uses an offshore support centre with administrator access.
+Both are fourth parties holding or reaching your data.</li>
+<li>A payroll bureau uses a print-and-post firm to mail payslips.</li>
+<li>A medical device supplier uses a component maker whose firmware
+contains a vulnerability.</li>
+</ul>
+<p>NIST SP 800-161 Rev. 1 gives an example of a manufacturer that
+suffers "a supply disruption for critical manufacturing components due
+to a ransomware attack at a supplier three tiers down in the supply
+chain". The organisation had no contract with that supplier and probably
+did not know it existed.</p>
+<p>The core difficulty is <strong>visibility</strong>. NIST notes that
+"Acquirers often lack visibility and understanding" of how acquired
+technology is built and how services are delivered. You cannot send a
+questionnaire to a company you do not know about, and you usually have
+no contractual right to audit it.</p>
+<h2 id="3-finding-concentration-and-fourth-parties">3. Finding
+concentration and fourth parties</h2>
+<p>You cannot manage what you cannot see, so the first step is mapping.
+Four sources help:</p>
+<ol type="1">
+<li><strong>The supplier inventory and outsourcing register.</strong>
+NIST CSF 2.0 ID.AM-04 expects that "Inventories of services provided by
+suppliers are maintained". An <strong>outsourcing register</strong> is a
+record of an organisation's outsourcing arrangements with key details
+such as the service, provider, criticality, location and contract dates.
+Add two columns that most registers lack: the <strong>hosting provider
+and location</strong>, and the <strong>key subcontractors</strong>.
+Concentration then shows up as repeated entries.</li>
+<li><strong>The BIA.</strong> The dependency step (Lesson S08-L04) lists
+the suppliers behind each priority activity. If the same provider
+appears behind several activities with short MTDs, that is
+concentration.</li>
+<li><strong>Due diligence questions.</strong> Ask Tier 1 and Tier 2
+suppliers which subcontractors store, process or access your data,
+where, and how the supplier assesses them. Refusal to name them is
+itself a finding.</li>
+<li><strong>Contract notice duties.</strong> Require suppliers to tell
+you before they add or change a subcontractor that handles your data or
+supports a critical service, so that the map stays current (monitoring,
+stage 5 of the lifecycle).</li>
+</ol>
+<p>A simple concentration view for Gulf Meridian Bank might look like
+this:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Critical service</th>
+<th>Direct supplier</th>
+<th>Hosting provider and region</th>
+<th>MTD</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mobile banking</td>
+<td>Qamar Ledger Cloud (fictional)</td>
+<td>Ghayma Cloud (fictional), UAE region A</td>
+<td>8 hours</td>
+</tr>
+<tr class="even">
+<td>Card authorisation</td>
+<td>In-house</td>
+<td>Ghayma Cloud (fictional), UAE region A</td>
+<td>4 hours</td>
+</tr>
+<tr class="odd">
+<td>Customer email notifications</td>
+<td>Tanbeeh Messaging (fictional)</td>
+<td>Ghayma Cloud (fictional), UAE region A</td>
+<td>24 hours</td>
+</tr>
+<tr class="even">
+<td>Corporate salary payments</td>
+<td>In-house</td>
+<td>Bank's own data centre</td>
+<td>24 hours</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three of the four critical services depend on one provider in one
+region, including the two with the shortest MTDs. One of those
+dependencies arrives through a third party, so it would not appear if
+the bank looked only at its direct contracts.</p>
+<h2 id="4-responding-to-concentration-and-fourth-party-risk">4.
+Responding to concentration and fourth-party risk</h2>
+<p>These are risks like any other: they need a risk statement, an owner
+and a treatment decision (Session 04 and Session 05). Typical
+responses:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Risk</th>
+<th>Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Concentration</td>
+<td>Measure it and report it to the risk committee; set a tolerance (for
+example a limit on how many critical services may share one region); use
+a second region or provider for the most critical services; keep and
+test an exit plan; agree in advance which services are restored
+first</td>
+</tr>
+<tr class="even">
+<td>Fourth party</td>
+<td>Require disclosure of material subcontractors; require notice or
+approval before changes; include <strong>flow-down clauses</strong> so
+subcontractors meet the same obligations; ask the supplier for evidence
+of how it assesses its own suppliers; extend the right to audit where it
+matters</td>
+</tr>
+<tr class="odd">
+<td>Both</td>
+<td>Include critical suppliers and their key fourth parties in
+continuity exercises (CSF GV.SC-08); monitor news and threat
+intelligence about them; review at least annually and on change</td>
+</tr>
+</tbody>
+</table></div>
+<p>Some concentration cannot be removed at a sensible cost, especially
+market concentration. Then the honest answer is to make it visible, have
+the risk owner accept it within appetite, and strengthen continuity
+plans for the shared failure.</p>
+<p><strong>Exit plans</strong> are the last line of defence. CSF 2.0
+GV.SC-10 asks that plans "include provisions for activities that occur
+after the conclusion of a partnership or service agreement". A tested
+exit plan for a concentrated provider answers: where would the data go,
+how long would the move take, who would do it, and what manual
+workaround runs in the meantime?</p>
+<p>A <strong>single point of failure</strong> is a component whose
+failure alone stops a service, because nothing else can take over.
+Concentration risk is a single point of failure at the level of the
+whole organisation.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>EDSA, a fictional UAE government entity, has moved three services to
+software-as-a-service suppliers over two years: the business licence
+portal (supplier A), the digital identity check (supplier B) and the
+payments gateway for government fees (supplier C). Each passed Tier 1
+due diligence separately. In a new questionnaire round, all three
+suppliers name the same fictional cloud provider, Ghayma Cloud, in the
+same region. Supplier B also reveals that its identity-matching engine
+is licensed from a smaller fictional company, Ufuq Biometrics, which
+hosts it in a different country. B's contract does not mention
+subcontractors.</p>
+<ol type="1">
+<li>Identify the concentration risk and the fourth-party risk in this
+case. Write one risk statement for each using the course template from
+Session 04.</li>
+<li>Why did three separate due diligence reviews not reveal the
+concentration?</li>
+<li>Recommend two actions for each risk, and say who in EDSA should own
+the decision.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>What is the difference between a third party and a fourth
+party?</li>
+</ol>
+<p>Answer: A third party is an organisation you have a direct business
+relationship with, such as a supplier. A fourth party is a supplier of
+that third party, which you usually have no contract with and may not
+know about.</p>
+<ol start="2" type="1">
+<li>Why can concentration risk not be found by assessing each supplier
+on its own?</li>
+</ol>
+<p>Answer: Concentration is a portfolio property: it appears only when
+several services or suppliers are compared and found to share a
+provider, location or technology. Each supplier on its own may be well
+controlled.</p>
+<ol start="3" type="1">
+<li>Name two contract clauses that help manage fourth-party risk.</li>
+</ol>
+<p>Answer: Any two of: disclosure of material subcontractors; notice of,
+or approval for, changes of subcontractor; flow-down clauses; a right to
+audit that extends to subcontractors where needed.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Concentration risk</strong> — Risk that arises when many
+critical services depend on the same third party, location or
+technology, so that one failure disrupts them all at once.</li>
+<li><strong>Fourth party</strong> — A supplier of your supplier: a
+subcontractor or provider that your third party relies on to deliver its
+service to you.</li>
+<li><strong>Fourth-party risk</strong> — Risk that arises from a third
+party's own suppliers and subcontractors, which the organisation does
+not contract with directly and often cannot see.</li>
+<li><strong>Flow-down clause</strong> — A contract clause requiring a
+supplier to impose the same security and other obligations on its own
+subcontractors.</li>
+<li><strong>Outsourcing register</strong> — A record of an
+organisation's outsourcing arrangements with key details such as the
+service, provider, criticality, location and contract dates.</li>
+<li><strong>Single point of failure</strong> — A component whose failure
+alone stops a service, because nothing else can take over.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Concentration risk arises when many critical services share one
+supplier, location or technology; it is visible only across the
+portfolio.</li>
+<li>Fourth parties are your suppliers' suppliers; fourth-party risk is
+hard to see and hard to control because you have no direct
+contract.</li>
+<li>Find both by adding hosting and subcontractor columns to the
+supplier inventory or outsourcing register, using BIA dependencies and
+asking due diligence questions.</li>
+<li>Respond with disclosure, notice and flow-down clauses,
+diversification where justified, tested exit plans, and formal
+acceptance where concentration cannot sensibly be removed.</li>
+<li><strong>Practical takeaway:</strong> for your most critical
+services, write down the provider and region underneath each supplier;
+if the same name appears more than once, take it to the risk owner.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST SP 800-161 Rev. 1 <em>Cybersecurity Supply Chain Risk
+Management Practices for Systems and Organizations</em>, May 2022
+(updated November 2024), National Institute of Standards and Technology:
+<a
+href="https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final">https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final</a></li>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>ISO/IEC 27036-3:2023 <em>Cybersecurity — Supplier relationships —
+Part 3: Guidelines for hardware, software, and services supply chain
+security</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/82890.html">https://www.iso.org/standard/82890.html</a></li>
+<li>Central Bank of the UAE, <em>Outsourcing Regulation for Banks</em>,
+Circular No. 14/2021: <a
+href="https://www.centralbank.ae/media/vvcmsuph/2021-05-31-outsourcing-reg-final_1.pdf">https://www.centralbank.ae/media/vvcmsuph/2021-05-31-outsourcing-reg-final_1.pdf</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S08-L04.html">← S08-L04 — Business impact analysis: setting RTO and RPO</a><a href="S08-exercise.html">Exercise 08 — Supplier tiering, due diligence and BIA →</a></nav></main></body></html>

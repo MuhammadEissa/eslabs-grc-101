@@ -1,0 +1,39 @@
+GRC 101 - Lab 03 - Policy exception request form
+ESLabs Academy - for the fictional organisation Al Noor Health only
+
+Complete every field. Where a field does not apply to your recommendation,
+write "Not applicable" and say why.
+
+======================================================================
+PART 1 - REQUEST (from the requester)
+======================================================================
+Reference:                 EX-2026-___
+Requester (role):
+Date received:
+Policy or standard and the exact requirement affected:
+Systems, information and people in scope:
+Reason the requirement cannot be met:
+Period requested:
+Requester's plan to comply:
+
+======================================================================
+PART 2 - ASSESSMENT (second line)
+======================================================================
+Risk if the requirement is not met (cause, event, consequence):
+Information classification involved:
+Can the requirement be met with tools that already exist? (yes / no, and how):
+Compensating controls (only controls already in place or required before approval):
+Residual risk rating after compensating controls (Low / Medium / High / Critical):
+Reasoning for the rating:
+
+======================================================================
+PART 3 - RECOMMENDATION AND DECISION
+======================================================================
+Recommendation (Approve / Approve with conditions / Reject):
+Reasons (two to four sentences):
+Conditions, if any:
+Alternative offered to the requester, if any:
+Who would approve the deviation (role):
+Who would need to accept the residual risk (role):
+Expiry date, if approved, and why:
+Register entry and follow-up actions:

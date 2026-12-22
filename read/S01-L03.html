@@ -1,0 +1,441 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S01-L03 — GRC artefacts and how work flows | GRC 101</title><meta name="description" content="Session 01: GRC Fundamentals"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/01-grc-fundamentals/S01-L03-grc-artefacts-and-how-work-flows.md">View on GitHub</a></div></div><main><p class="ses">Session 01: GRC Fundamentals</p><h1>S01-L03 — GRC artefacts and how work flows</h1><h2 id="overview">Overview</h2>
+<p>GRC work leaves a trail of documents and records. Auditors,
+regulators and boards judge a GRC function largely by the quality of
+that trail. This lesson introduces the five artefacts you will meet in
+almost every GRC job: the policy, the risk register, the control
+library, the compliance obligations register and the audit report. For
+each one you will learn what it is, who owns it and how it connects to
+the others.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S01-O3</strong> Identify common GRC artefacts:
+policy, risk register, control library, audit report</li>
+<li><strong>GRC101-S01-O1</strong> Define governance, risk management
+and compliance and explain how each supports the others</li>
+</ul>
+<h2 id="1-why-artefacts-matter">1. Why artefacts matter</h2>
+<p>In GRC, "if it is not written down, it did not happen" is close to
+the truth. Artefacts do three jobs:</p>
+<ul>
+<li><strong>They record decisions.</strong> Who accepted this risk,
+when, and on what basis?</li>
+<li><strong>They assign ownership.</strong> Every risk, control and
+obligation needs a named person, not a team.</li>
+<li><strong>They provide evidence.</strong> <strong>Evidence</strong> is
+information that shows a control operated or a requirement was met, such
+as a log, a signed approval, a report or a system record. Auditors work
+from evidence, not from assurances that "we always do that".</li>
+</ul>
+<p>Many organisations organise their security artefacts around an
+<strong>information security management system (ISMS)</strong>: the
+policies, processes, people, roles and controls an organisation uses to
+manage information security risk, as specified by ISO/IEC 27001. ISO/IEC
+27001:2022 requires, among other things, an information security policy
+(clause 5.2), a risk assessment and risk treatment process (clauses
+6.1.2 and 6.1.3) and an internal audit programme (clause 9.2). Even
+organisations that are not certified tend to use the same artefacts,
+because they are the practical way to run GRC.</p>
+<h2 id="2-the-policy">2. The policy</h2>
+<p>A <strong>policy</strong> is a short, formal statement of
+management's intent and rules on a topic, approved at a senior level,
+that everyone in scope must follow. An information security policy might
+say that all access to customer data is granted on a need-to-know basis
+and reviewed regularly.</p>
+<p>Policies sit at the top of a hierarchy:</p>
+<ul>
+<li>a <strong>standard (internal)</strong> is a mandatory, specific
+requirement that supports a policy, for example a minimum password
+length;</li>
+<li>a <strong>procedure</strong> gives step-by-step instructions for
+carrying out a task in line with the relevant policy and standards.</li>
+</ul>
+<p>Session 03 covers the full hierarchy, including guidelines and
+exceptions.</p>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>Typical owner</td>
+<td>A second-line or senior management role drafts it (for example the
+information security function); the board or an executive committee
+approves it</td>
+</tr>
+<tr class="even">
+<td>Updated</td>
+<td>On a fixed review cycle (often yearly) and whenever the risks,
+obligations or organisation change significantly</td>
+</tr>
+<tr class="odd">
+<td>Connects to</td>
+<td>Risk appetite (it puts the board's direction into rules), the
+control library (controls implement policy statements) and the
+obligations register (policy is often how an obligation is met)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-the-risk-register">3. The risk register</h2>
+<p>A <strong>risk register</strong> is a structured record of identified
+risks, each with a description, owner, rating, existing controls,
+treatment decision and status. It is the working memory of risk
+management.</p>
+<p>The register usually shows two ratings for each risk:
+<strong>inherent risk</strong>, the level of a risk before taking
+account of existing controls, and <strong>residual risk</strong>, the
+level of risk that remains after existing controls and treatment.</p>
+<p>Every risk in it has a <strong>risk owner</strong>, the person with
+the accountability and authority to manage a particular risk. The owner
+is normally a first-line manager, because the first line owns risk. The
+register also records the <strong>risk treatment</strong>, the choice
+and action taken to change a risk: reduce (modify) it, avoid it, share
+it or accept (retain) it. Where the decision is to accept, the register
+should show a <strong>risk acceptance</strong>: a documented decision,
+by someone with the authority to make it, to keep a risk without further
+treatment, usually within risk appetite and for a set period.</p>
+<p>An example entry at Gulf Meridian Bank, a fictional UAE bank:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Risk ID</td>
+<td>R-014</td>
+</tr>
+<tr class="even">
+<td>Risk statement</td>
+<td>Because privileged access to the core banking system is not reviewed
+regularly, a former administrator's account could be misused, leading to
+fraudulent transactions and regulatory censure</td>
+</tr>
+<tr class="odd">
+<td>Risk owner</td>
+<td>Head of IT Operations</td>
+</tr>
+<tr class="even">
+<td>Inherent rating (before controls)</td>
+<td>High</td>
+</tr>
+<tr class="odd">
+<td>Existing controls</td>
+<td>C-031 Quarterly privileged access review; C-044 Joiner-mover-leaver
+process</td>
+</tr>
+<tr class="even">
+<td>Residual rating (after controls)</td>
+<td>Medium</td>
+</tr>
+<tr class="odd">
+<td>Treatment</td>
+<td>Reduce: automate leaver removal by Q2</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Open, within appetite after treatment</td>
+</tr>
+</tbody>
+</table></div>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>Typical owner of the register</td>
+<td>A second-line risk function maintains the register and the method;
+each risk is owned by a first-line manager</td>
+</tr>
+<tr class="even">
+<td>Updated</td>
+<td>Continuously, with a formal review at least quarterly for
+significant risks</td>
+</tr>
+<tr class="odd">
+<td>Connects to</td>
+<td>Risk appetite (ratings are judged against it), the control library
+(existing controls) and the audit report (findings often create or
+change risks)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sessions 04 and 05 teach how to write risk statements and rate
+them.</p>
+<h2 id="4-the-control-library">4. The control library</h2>
+<p>A <strong>control library</strong> is a catalogue of the
+organisation's controls, each with an ID, description, owner, frequency,
+linked risks and obligations, and the evidence it produces. Its value is
+that one control can be linked to many risks and many obligations, so it
+is tested once and reused many times.</p>
+<p>Each control has a <strong>control owner</strong>, the person
+accountable for making sure a control is designed, operated and
+evidenced as described.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Control ID</td>
+<td>C-031</td>
+</tr>
+<tr class="even">
+<td>Description</td>
+<td>Each quarter, system owners review all privileged accounts on
+in-scope systems; access no longer needed is removed within five working
+days</td>
+</tr>
+<tr class="odd">
+<td>Control owner</td>
+<td>Head of IT Operations</td>
+</tr>
+<tr class="even">
+<td>Frequency</td>
+<td>Quarterly</td>
+</tr>
+<tr class="odd">
+<td>Linked risks</td>
+<td>R-014, R-022</td>
+</tr>
+<tr class="even">
+<td>Linked obligations</td>
+<td>OB-007 (card data standard), OB-012 (internal access control
+policy)</td>
+</tr>
+<tr class="odd">
+<td>Evidence</td>
+<td>Signed review report and removal tickets</td>
+</tr>
+</tbody>
+</table></div>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>Typical owner of the library</td>
+<td>A second-line role (often information security, risk or compliance)
+maintains it; first-line control owners operate the controls</td>
+</tr>
+<tr class="even">
+<td>Updated</td>
+<td>When controls change, and after each test or audit</td>
+</tr>
+<tr class="odd">
+<td>Connects to</td>
+<td>Risk register (which risks it reduces), obligations register (which
+obligations it meets), policy (which statement it implements) and audit
+reports (test results)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Session 06 maps controls across ISO/IEC 27001, NIST CSF 2.0 and the
+CIS Controls.</p>
+<h2 id="5-the-compliance-obligations-register-and-the-audit-report">5.
+The compliance obligations register and the audit report</h2>
+<h3 id="the-compliance-obligations-register">The compliance obligations
+register</h3>
+<p>A <strong>compliance obligations register</strong> is a record of the
+obligations that apply to the organisation, showing what each requires,
+who owns it, which controls meet it and how compliance is shown. For a
+bank in the UAE it might include, for example:</p>
+<ul>
+<li>the Central Bank of the UAE (CBUAE) Outsourcing Regulation for
+Banks;</li>
+<li>the CBUAE Consumer Protection Regulation and its Standards, which
+include rules on protecting customer data;</li>
+<li>PCI DSS v4.0.1, the card industry's data security standard, which
+the bank must meet under its agreements with the card schemes and its
+acquiring partners;</li>
+<li>the bank's own information security policy.</li>
+</ul>
+<p>Each entry is broken down into specific requirements, each with an
+owner and the controls that meet it.</p>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>Typical owner</td>
+<td>The compliance function (second line) maintains it and tracks new
+and changed obligations; first-line owners implement them</td>
+</tr>
+<tr class="even">
+<td>Updated</td>
+<td>Whenever a law, regulation, contract or standard changes, plus a
+periodic completeness review</td>
+</tr>
+<tr class="odd">
+<td>Connects to</td>
+<td>Risk register (non-compliance is a risk), control library (controls
+meet obligations) and policy (obligations often become policy
+statements)</td>
+</tr>
+</tbody>
+</table></div>
+<p>This course explains legal and regulatory obligations at foundation
+level so you can recognise and track them. It is not legal advice; how a
+law applies to a specific organisation is a question for qualified legal
+counsel. Session 07 covers the regulatory landscape.</p>
+<h3 id="the-audit-report">The audit report</h3>
+<p>An <strong>audit report</strong> is the formal output of an audit:
+its scope, overall conclusion, findings and the actions management has
+agreed, with owners and due dates. Internal audit issues it to
+management and, in summary, to the audit committee.</p>
+<p>Its building block is the <strong>audit finding</strong>: a
+documented difference between what should be in place (the criteria) and
+what was found (the condition), with its cause, its effect and a
+recommendation. For example: "The policy requires quarterly privileged
+access reviews (criteria). No review was performed for two of the last
+four quarters (condition)."</p>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>Typical owner</td>
+<td>The internal audit function (third line) writes and issues it;
+management owns and completes the agreed actions</td>
+</tr>
+<tr class="even">
+<td>Updated</td>
+<td>Issued once per audit; internal audit then follows up the actions
+until they are closed</td>
+</tr>
+<tr class="odd">
+<td>Connects to</td>
+<td>All the others: findings test whether policy is followed, whether
+the control library is accurate, whether the risk register is complete
+and whether obligations are met. Findings often create new risks or
+change ratings</td>
+</tr>
+</tbody>
+</table></div>
+<p>Session 09 teaches how to write findings.</p>
+<h2 id="6-how-work-flows-between-the-artefacts">6. How work flows
+between the artefacts</h2>
+<p>The artefacts are a connected system, not a filing cabinet.</p>
+<pre class="text"><code>New obligation (law, contract, standard)
+   -&gt; recorded in the COMPLIANCE OBLIGATIONS REGISTER (compliance)
+   -&gt; reflected in POLICY (drafted by second line, approved by board/executive)
+   -&gt; assessed as a risk in the RISK REGISTER (owned by first line)
+   -&gt; met by controls in the CONTROL LIBRARY (operated by first line)
+   -&gt; controls produce EVIDENCE
+   -&gt; second line monitors; internal audit tests and issues an AUDIT REPORT
+   -&gt; findings and actions update the risk register, control library and policy
+   -&gt; summary reported to the board, which adjusts direction and appetite</code></pre>
+<p>This is the GRC loop from Lesson 01 in practical form: governance
+(policy and appetite), risk management (risk register), compliance
+(obligations register), with controls and audit connecting them.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>During an internal audit at Gulf Meridian Bank, the auditors pick
+obligation OB-007, the card industry's requirement to review user access
+regularly. They ask the compliance team which control meets it.
+Compliance points to C-031 in the control library. The control library
+says C-031 runs quarterly and is owned by the Head of IT Operations. The
+risk register shows R-014, privileged access misuse, rated Medium
+residual "because C-031 operates". When the auditors ask for evidence,
+they receive review reports for only two of the last four quarters.</p>
+<ol type="1">
+<li>Which artefacts did the auditors use, in which order, and who owns
+each?</li>
+<li>Which artefact will record the problem, and what will it
+contain?</li>
+<li>What should change in the risk register after the audit, and who
+decides?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Which artefact would you open to answer "Which controls help us meet
+the data protection law, and who owns them?"</li>
+</ol>
+<p>Answer: The compliance obligations register, which links each
+obligation to its owner and the controls that meet it. The control
+library gives the detail of each control.</p>
+<ol start="2" type="1">
+<li>Who normally owns a risk in the risk register: the risk function or
+a business manager?</li>
+</ol>
+<p>Answer: A business (first-line) manager owns the risk. The
+second-line risk function maintains the register and the method and
+challenges the ratings.</p>
+<ol start="3" type="1">
+<li>What is the difference between a policy and a procedure?</li>
+</ol>
+<p>Answer: A policy states management's intent and rules and is approved
+at a senior level. A procedure gives the step-by-step instructions for
+carrying out a task in line with the policy and standards.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Audit finding</strong> — A documented difference between
+what should be in place (the criteria) and what was found (the
+condition), with its cause, its effect and a recommendation.</li>
+<li><strong>Audit report</strong> — The formal output of an audit: its
+scope, overall conclusion, findings and the actions management has
+agreed, with owners and due dates.</li>
+<li><strong>Compliance obligations register</strong> — A record of the
+obligations that apply to the organisation, showing what each requires,
+who owns it, which controls meet it and how compliance is shown.</li>
+<li><strong>Control library</strong> — A catalogue of the organisation's
+controls, each with an ID, description, owner, frequency, linked risks
+and obligations, and the evidence it produces.</li>
+<li><strong>Control owner</strong> — The person accountable for making
+sure a control is designed, operated and evidenced as described.</li>
+<li><strong>Evidence</strong> — Information that shows a control
+operated or a requirement was met, such as a log, a signed approval, a
+report or a system record.</li>
+<li><strong>Information security management system (ISMS)</strong> — The
+policies, processes, people, roles and controls an organisation uses to
+manage information security risk, as specified by ISO/IEC 27001.</li>
+<li><strong>Inherent risk</strong> — The level of a risk before taking
+account of existing controls.</li>
+<li><strong>Policy</strong> — A short, formal statement of management's
+intent and rules on a topic, approved at a senior level, that everyone
+in scope must follow.</li>
+<li><strong>Procedure</strong> — Step-by-step instructions for carrying
+out a task in line with the relevant policy and standards.</li>
+<li><strong>Residual risk</strong> — The level of risk that remains
+after existing controls and treatment.</li>
+<li><strong>Risk acceptance</strong> — A documented decision, by someone
+with the authority to make it, to keep a risk without further treatment,
+usually within risk appetite and for a set period.</li>
+<li><strong>Risk owner</strong> — The person with the accountability and
+authority to manage a particular risk.</li>
+<li><strong>Risk register</strong> — A structured record of identified
+risks, each with a description, owner, rating, existing controls,
+treatment decision and status.</li>
+<li><strong>Risk treatment</strong> — The choice and action taken to
+change a risk: reduce (modify) it, avoid it, share it or accept (retain)
+it.</li>
+<li><strong>Standard (internal)</strong> — A mandatory, specific
+requirement that supports a policy, for example a minimum password
+length.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Five core artefacts: policy, risk register, control library,
+compliance obligations register and audit report.</li>
+<li>Each has an owner: policies are approved by the board or executive,
+risks are owned by the first line, registers and libraries are usually
+maintained by second-line roles, and audit reports are issued by
+internal audit.</li>
+<li>They are linked: obligations shape policy, risks are reduced by
+controls, controls produce evidence, and audit findings update
+everything else.</li>
+<li>Evidence is what turns a claim into assurance.</li>
+<li><strong>Practical takeaway:</strong> pick any control and trace it
+in both directions, to the risks and obligations it serves and to the
+evidence it produces. A break in the chain is a finding waiting to
+happen.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO 31000:2018 <em>Risk management — Guidelines</em>, ISO: <a
+href="https://www.iso.org/standard/65694.html">https://www.iso.org/standard/65694.html</a></li>
+<li><em>Global Internal Audit Standards</em>, 2024 (effective 9 January
+2025), The Institute of Internal Auditors: <a
+href="https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/">https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/</a></li>
+<li>PCI DSS v4.0.1, PCI Security Standards Council, document library: <a
+href="https://www.pcisecuritystandards.org/document_library/">https://www.pcisecuritystandards.org/document_library/</a></li>
+<li>CBUAE Rulebook, Central Bank of the UAE: <a
+href="https://rulebook.centralbank.ae/en">https://rulebook.centralbank.ae/en</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S01-L02.html">← S01-L02 — The Three Lines Model (2026)</a><a href="S01-L04.html">S01-L04 — Who does what: classifying GRC tasks by line →</a></nav></main></body></html>

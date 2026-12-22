@@ -1,0 +1,201 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab 09 — Write three audit findings | GRC 101</title><meta name="description" content="Session 09: Audit &amp; Assurance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/09-audit-assurance/lab.md">View on GitHub</a></div></div><main><p class="ses">Session 09: Audit &amp; Assurance</p><h1>Lab 09 — Write three audit findings</h1><div class="files"><h2>Files for this practice</h2><ul><li><a href="../sessions/09-audit-assurance/files/S09-evidence-pack.txt" download>Lab 09 evidence pack: criteria, populations and fieldwork evidence (TXT)</a></li><li><a href="../sessions/09-audit-assurance/files/S09-control-test-worksheet.csv" download>Lab 09 control test worksheet (CSV)</a></li><li><a href="../sessions/09-audit-assurance/files/S09-finding-template.txt" download>Lab 09 audit finding template (TXT)</a></li><li><a href="../sessions/09-audit-assurance/worksheet.txt" download>Worksheet to fill in</a></li></ul></div><h2 id="objectives">Objectives</h2>
+<p>By the end of this lab you will be able to:</p>
+<ul>
+<li><strong>GRC101-S09-O4</strong> Plan tests for five controls: test of
+design, test of operating effectiveness, population and source, sample
+size, selection method, test methods and expected evidence.</li>
+<li><strong>GRC101-S09-O6</strong> Evaluate five evidence items and
+decide whether each supports a finding, no finding, an opportunity for
+improvement or more work.</li>
+<li><strong>GRC101-S09-O5</strong> Write three audit findings with
+condition, criteria, cause, effect and recommendation, plus a
+significance rating and a proposed management action.</li>
+<li><strong>GRC101-S09-O3</strong> Keep design testing and
+operating-effectiveness testing separate in your plan.</li>
+</ul>
+<p>Time: about 1.5 hours. In class you have 70 minutes (Part A 15, Part
+B 15, Part C 35, peer review 5); finish your findings after class.</p>
+<h2 id="scenario">Scenario</h2>
+<p>Gulf Meridian Bank is the fictional UAE bank you have met throughout
+this course. In Session 06 you mapped eight controls from its control
+library to ISO/IEC 27001:2022, NIST CSF 2.0 and the CIS Controls.
+Internal audit now wants to know whether five of them actually work.</p>
+<p>Earlier this year, internal audit report IA-2026-04 found that
+privileged access reviews (control C-031) were not performed in two of
+four quarters. Management agreed action ACT-131 (automated review
+reminders and escalation to the CISO) and reported it closed on 30 June
+2026. The audit committee has asked for a follow-up audit that covers
+C-031 and four other controls on the bank's access and resilience
+risks.</p>
+<p>You are an internal auditor in the bank's internal audit function,
+the third line. You report to a senior auditor, who will review your
+work before anything reaches management.</p>
+<p><strong>Engagement:</strong> IA-2026-11 Access and resilience
+controls (follow-up) · <strong>Test period:</strong> 1 January to 30
+September 2026 · <strong>Fieldwork:</strong> 5 to 16 October 2026</p>
+<p><strong>Controls in scope</strong> (from the control library,
+v4.2):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Description</th>
+<th>Owner</th>
+<th>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>C-031</td>
+<td>Each quarter, system owners review all privileged accounts on
+in-scope systems; access no longer needed is removed within five working
+days</td>
+<td>Head of IT Operations</td>
+<td>Quarterly</td>
+</tr>
+<tr class="even">
+<td>C-052</td>
+<td>Multi-factor authentication (MFA) is required for all remote access
+to the bank's network and for all administrative access to servers,
+network devices and cloud consoles</td>
+<td>Head of IT Security Operations</td>
+<td>Continuous</td>
+</tr>
+<tr class="odd">
+<td>C-063</td>
+<td>Core banking and card platform databases are backed up daily to an
+isolated, immutable store; a sample of backups is restored and checked
+each quarter</td>
+<td>Head of IT Infrastructure</td>
+<td>Daily; restore test quarterly</td>
+</tr>
+<tr class="even">
+<td>C-070</td>
+<td>The security operations centre (SOC) monitors security information
+and event management (SIEM) alerts 24/7 and triages every high-severity
+alert within 15 minutes</td>
+<td>Head of IT Security Operations</td>
+<td>Continuous</td>
+</tr>
+<tr class="odd">
+<td>C-090</td>
+<td>Entry to the primary data centre is by personal badge and PIN; the
+access list is reviewed every quarter by Facilities Security</td>
+<td>Head of Facilities</td>
+<td>Continuous; review quarterly</td>
+</tr>
+</tbody>
+</table></div>
+<p>The evidence pack (<code>S09-evidence-pack.txt</code>) has three
+sections:</p>
+<ul>
+<li><strong>Section 1:</strong> the criteria (extracts from the bank's
+standards and procedures) and the risk register extract.</li>
+<li><strong>Section 2:</strong> the populations available for
+testing.</li>
+<li><strong>Section 3:</strong> the evidence collected during fieldwork,
+in five items E1 to E5.</li>
+</ul>
+<h2 id="instructions">Instructions</h2>
+<h3 id="part-a-plan-the-tests-about-15-minutes-in-class">Part A: plan
+the tests (about 15 minutes in class)</h3>
+<ol type="1">
+<li>Download <code>S09-evidence-pack.txt</code>,
+<code>S09-control-test-worksheet.csv</code> and
+<code>S09-finding-template.txt</code> from this lesson's resources.</li>
+<li>Read <strong>Sections 1 and 2 only</strong>. Do not read Section 3
+yet: an auditor plans the test before seeing the results.</li>
+<li>For each of the five controls, write one <strong>test of
+design</strong> step and the <strong>test of operating
+effectiveness</strong> (Lesson S09-L03).</li>
+<li>Record the <strong>population</strong>, its <strong>source</strong>
+and its <strong>size</strong>.</li>
+<li>Choose the <strong>sample size</strong> using the course convention
+and its rules in Lesson S09-L04. If you depart from the table, say which
+rule you applied.</li>
+<li>Choose the <strong>selection method</strong> and the <strong>test
+methods</strong> (inquiry, observation, inspection, re-performance), and
+describe the <strong>evidence</strong> you expect to see if the control
+works.</li>
+</ol>
+<h3 id="part-b-evaluate-the-evidence-about-15-minutes">Part B: evaluate
+the evidence (about 15 minutes)</h3>
+<ol type="1">
+<li>Now read <strong>Section 3</strong> (E1 to E5).</li>
+<li>For each evidence item, decide the outcome:
+<strong>finding</strong>, <strong>no finding</strong>,
+<strong>opportunity for improvement</strong>, <strong>more evidence
+needed</strong> or <strong>scope limitation</strong> (Lesson
+S09-L05).</li>
+<li>In the worksheet, justify each decision in two or three sentences
+using the five questions: valid criteria; verified condition; sufficient
+evidence; any other explanation (for example an approved exception);
+significance. Comment on the reliability of the evidence where it
+matters.</li>
+<li>Some items contain more than one issue, and some apparent problems
+are not problems at all. Read carefully.</li>
+</ol>
+<h3 id="part-c-write-three-findings-about-35-minutes">Part C: write
+three findings (about 35 minutes)</h3>
+<ol type="1">
+<li>Choose the <strong>three</strong> evidence items that support a
+finding.</li>
+<li>For each, write a finding using
+<code>S09-finding-template.txt</code>: title, condition, criteria,
+cause, effect, recommendation, significance rating (course scale: High,
+Medium, Low) and a proposed management action with an owner (a role) and
+a due date.</li>
+<li>Use only facts from the evidence pack. State numbers, dates, the
+period and the sample. Cite criteria by document, version and section.
+Link the effect to the risk register IDs in Section 1. Make each
+recommendation address the root cause.</li>
+<li>Keep each finding to about 150–250 words.</li>
+</ol>
+<h3 id="peer-review-in-class-about-5-minutes">Peer review (in class,
+about 5 minutes)</h3>
+<p>Swap one finding with a neighbour. Each of you marks the weakest
+element (often the cause or the recommendation) and suggests a rewrite
+in one sentence.</p>
+<h2 id="deliverable-checklist">Deliverable checklist</h2>
+<p>Submit everything as text in the <strong>Lab 09 deliverable</strong>
+practical.</p>
+<ul>
+<li>A test plan for all five controls: design step,
+operating-effectiveness test, population and source, population size,
+sample size (with the rule used), selection method, test methods and
+expected evidence.</li>
+<li>An outcome for each of the five evidence items (E1 to E5), with a
+two- or three-sentence justification that addresses evidence
+reliability, sufficiency and any other explanation.</li>
+<li>Three findings, each with title, condition, criteria, cause, effect,
+recommendation, significance rating and proposed management action
+(owner role and due date).</li>
+<li>Conditions state facts with numbers, dates, period and sample; no
+adjectives in place of facts.</li>
+<li>Criteria cite the document, version and section from the evidence
+pack.</li>
+<li>Causes explain <em>why</em>, not <em>what</em>; recommendations
+remove the cause and do not just say "ensure compliance".</li>
+<li>Effects are realistic and cite risk register IDs; no overstated
+claims such as calling an exposure an incident.</li>
+<li>Only the fictional organisation and the facts in the evidence pack;
+no real employer names or documents.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li><em>Global Internal Audit Standards</em>, 2024 (effective 9 January
+2025), Standards 13.4, 13.6, 14.1, 14.2, 14.3 and 14.4, The Institute of
+Internal Auditors: <a
+href="https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/">https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/</a></li>
+<li>ISO 19011:2026 <em>Guidelines for auditing management systems</em>,
+ISO: <a
+href="https://committee.iso.org/standard/88984.html">https://committee.iso.org/standard/88984.html</a></li>
+<li>NIST SP 800-53A Rev. 5, <em>Assessing Security and Privacy Controls
+in Information Systems and Organizations</em>, January 2022, NIST: <a
+href="https://csrc.nist.gov/pubs/sp/800/53/a/r5/final">https://csrc.nist.gov/pubs/sp/800/53/a/r5/final</a></li>
+<li>Lessons S09-L03 (design and operating effectiveness), S09-L04
+(evidence and sampling) and S09-L05 (findings and judging evidence) in
+this session; Session 03 (policy exceptions) and Session 06 (the control
+library).</li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S09-L05.html">← S09-L05 — Writing audit findings and judging the evidence</a><a href="S10-L01.html">S10-L01 — Running GRC as a programme →</a></nav></main></body></html>

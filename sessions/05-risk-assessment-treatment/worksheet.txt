@@ -1,0 +1,35 @@
+Lab 05 deliverable — Information security risk register for Gulf Meridian Bank
+
+Complete Lab 05 (see the lab lesson in this session) using S05-gmb-risk-scenarios.csv, S05-rating-criteria.csv and S05-risk-register-template.csv, then copy this structure into your answer and fill in every part. Use only the fictional bank in the scenario; do not include real employer names, systems or data.
+
+1. Risk register (Parts A-D)
+Paste your completed register: rows R-01 to R-08, all 32 columns of the template, as CSV text or as a table. Leave a cell blank only where the lab says it is not needed (for example, treatment_actions for a Low or Medium risk you retain).
+
+For each row check that you have:
+- A risk statement in the course template: "Because <cause>, <event> could happen, leading to <consequence for an objective>."
+- A named risk owner (a role, not a team, committee or second-line function)
+- Existing controls, and evidence of whether each one operates
+- Inherent and residual likelihood, impact, score and level (bank matrix and the Severe-impact rule)
+- A rating rationale starting "because"
+- Within appetite: Yes or No
+- Treatment option (Modify / Avoid / Share / Retain, or a combination) and justification
+- For High or Critical residual risks: actions, action owner, due date and target rating
+- For retained risks: accepted by (role) and until (date)
+
+2. Key risk indicators (Part D)
+For each of your three KRIs:
+- Risk ID:
+- KRI (what is measured):
+- Leading or lagging, and why:
+- Thresholds (green / amber / red):
+- Source and frequency:
+- Action at amber and at red:
+
+3. Cover note to the CRO (Part E, no more than 150 words)
+- Top three risks by residual level:
+- Any risk where the current register is wrong, and why:
+- Decisions the risk committee must take:
+- One KRI the committee should watch:
+
+4. Peer check (in class)
+- One improvement you received, and what you changed:

@@ -1,0 +1,383 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S08-L02 — Tiering suppliers and running due diligence | GRC 101</title><meta name="description" content="Session 08: Third-Party Risk &amp; Resilience"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/08-third-party-risk-resilience/S08-L02-tiering-suppliers-and-running-due-diligence.md">View on GitHub</a></div></div><main><p class="ses">Session 08: Third-Party Risk &amp; Resilience</p><h1>S08-L02 — Tiering suppliers and running due diligence</h1><h2 id="overview">Overview</h2>
+<p>A bank may have hundreds of suppliers and a hospital group even more.
+Sending every one of them a 300-question security questionnaire wastes
+everyone's time and buries the critical suppliers in paperwork. This
+lesson shows how to tier suppliers by inherent risk, how to match the
+depth of due diligence to the tier, and how to read a supplier's answers
+and evidence so that the result is a decision, not a filing
+exercise.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S08-O2</strong> Apply a tiered vendor due-diligence
+questionnaire</li>
+<li><strong>GRC101-S08-O1</strong> Describe the third-party risk
+management lifecycle</li>
+</ul>
+<h2 id="1-tiering-proportionate-effort">1. Tiering: proportionate
+effort</h2>
+<p>NIST CSF 2.0 expects that "Suppliers are known and prioritized by
+criticality" (GV.SC-04). NIST SP 800-161 Rev. 1 explains why: exposure
+"depends largely on the relationship between the products and services
+provided and the criticality of the missions, business processes, and
+systems that they support".</p>
+<p>A <strong>supplier tier</strong> is a category, set from a supplier's
+inherent risk and criticality, that decides how much due diligence,
+contract protection and monitoring the supplier receives. Session 04
+defined <strong>inherent risk</strong> as the level of a risk before
+taking account of existing controls. For a supplier, inherent risk is
+judged before you know anything about its controls: it describes what
+the relationship could do to you, not how well the supplier behaves.</p>
+<p>This course rates four factors as High, Medium or Low:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>High</th>
+<th>Medium</th>
+<th>Low</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Criticality of the service</td>
+<td>A failure would stop or seriously disrupt a critical service or harm
+customers or patients</td>
+<td>A failure would disrupt an internal or non-critical service</td>
+<td>A failure would be an inconvenience</td>
+</tr>
+<tr class="even">
+<td>Data</td>
+<td>Stores or processes sensitive personal, health, payment or
+confidential data in volume</td>
+<td>Limited or pseudonymised personal data, or internal business
+data</td>
+<td>No organisational data, or public data only</td>
+</tr>
+<tr class="odd">
+<td>Access</td>
+<td>Logical access to production systems or networks, or unescorted
+access to secure areas</td>
+<td>Limited, monitored or escorted access</td>
+<td>No access</td>
+</tr>
+<tr class="even">
+<td>Substitutability</td>
+<td>Hard to replace in under six months</td>
+<td>Replaceable in weeks</td>
+<td>Many alternatives, replaceable in days</td>
+</tr>
+</tbody>
+</table></div>
+<p>The course's tiering rule:</p>
+<ul>
+<li><strong>Tier 1 (critical):</strong> criticality is High,
+<strong>or</strong> both data and access are High.</li>
+<li><strong>Tier 2 (significant):</strong> not Tier 1, but at least one
+factor is Medium or High.</li>
+<li><strong>Tier 3 (low):</strong> all four factors are Low.</li>
+</ul>
+<p>Organisations use different factors and thresholds. What matters is
+that the rule is written down, approved and applied the same way every
+time, just like the risk criteria in Session 04. Substitutability rarely
+changes the tier on its own, but it matters later: a Tier 1 supplier
+that is also hard to replace needs a stronger exit plan (Lesson
+S08-L05).</p>
+<h2 id="2-matching-due-diligence-to-the-tier">2. Matching due diligence
+to the tier</h2>
+<p>A <strong>due diligence questionnaire</strong> is a structured set of
+questions, with evidence requests, that a third party completes so that
+the organisation can assess its controls; its depth depends on the
+supplier's tier. NIST SP 800-161 Rev. 1 mentions "due diligence
+questionnaires for the initial screening and collection of evidence from
+potential suppliers", and warns that organisations "should not treat the
+initial C-SCRM due diligence risk assessment as exhaustive".</p>
+<p>A tiered programme might look like this:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Tier 1 (critical)</th>
+<th>Tier 2 (significant)</th>
+<th>Tier 3 (low)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Questionnaire</td>
+<td>Full: all domains</td>
+<td>Core domains only</td>
+<td>None; basic screening (company registration, sanctions, contract
+terms)</td>
+</tr>
+<tr class="even">
+<td>Evidence</td>
+<td>Required for every answer; independent reports where available</td>
+<td>Required for key answers</td>
+<td>Not required</td>
+</tr>
+<tr class="odd">
+<td>Assessor review</td>
+<td>Security and resilience specialists; possibly a remote or on-site
+assessment</td>
+<td>Analyst review</td>
+<td>Procurement check</td>
+</tr>
+<tr class="even">
+<td>Approval</td>
+<td>Risk owner, with second-line review</td>
+<td>Risk owner</td>
+<td>Procurement</td>
+</tr>
+<tr class="odd">
+<td>Reassessment</td>
+<td>Annually and on any major change</td>
+<td>Every two years and on major change</td>
+<td>At contract renewal</td>
+</tr>
+</tbody>
+</table></div>
+<p>The questionnaire's <strong>domains</strong> usually include:</p>
+<ol type="1">
+<li><strong>Governance</strong>: a named security lead, approved
+policies, staff screening and training.</li>
+<li><strong>Assurance</strong>: certifications and independent test
+reports, and what they cover.</li>
+<li><strong>Data protection</strong>: where data is stored and
+processed, encryption, retention and deletion.</li>
+<li><strong>Access control</strong>: multi-factor authentication,
+privileged access, joiners and leavers.</li>
+<li><strong>Subcontractors</strong>: who else stores or processes your
+data, and how the supplier controls them (Lesson S08-L05).</li>
+<li><strong>Incident management</strong>: how fast the supplier tells
+you about an incident affecting you.</li>
+<li><strong>Resilience</strong>: recovery time and recovery point
+objectives for the service, backups and tested recovery (Lessons S08-L03
+and S08-L04).</li>
+<li><strong>Rights and exit</strong>: the right to audit, data return
+and transition support.</li>
+</ol>
+<p>Tier 2 suppliers might answer domains 1, 3, 4 and 6 only. Tier 3
+suppliers get no questionnaire at all.</p>
+<h2 id="3-reading-answers-and-evidence">3. Reading answers and
+evidence</h2>
+<p>A questionnaire is only as good as its evidence. Train yourself to
+rate each answer against what was <strong>shown</strong>, not what was
+<strong>claimed</strong>. This course uses four ratings:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Rating</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Satisfactory</td>
+<td>The answer meets the requirement and the evidence supports it</td>
+</tr>
+<tr class="even">
+<td>Partially satisfactory</td>
+<td>The answer is relevant but incomplete, out of date, or the evidence
+covers only part of the service</td>
+</tr>
+<tr class="odd">
+<td>Unsatisfactory</td>
+<td>The answer does not meet the requirement</td>
+</tr>
+<tr class="even">
+<td>Not evidenced</td>
+<td>The answer may be fine, but nothing supports it</td>
+</tr>
+</tbody>
+</table></div>
+<p>Patterns to watch for:</p>
+<ul>
+<li><strong>Certificate scope.</strong> An ISO/IEC 27001 certificate
+covers a defined scope. A certificate for "software development at the
+head office" says nothing about the hosting service you are buying.
+Always read the scope statement.</li>
+<li><strong>Old or summarised evidence.</strong> A one-page letter
+saying "a penetration test found no critical issues" 20 months ago is
+weak evidence for a service that changes every month.</li>
+<li><strong>Vague answers.</strong> "Data is stored in our secure cloud"
+does not say which country, which provider or which subcontractors.</li>
+<li><strong>Mismatched numbers.</strong> The supplier's recovery time
+objective may be longer than the time your own business can tolerate.
+You will compare the two in the exercise.</li>
+<li><strong>Refusals.</strong> "On-site audits are not permitted" may be
+a commercial position the contract can change, but for a Tier 1 supplier
+it is a red flag until resolved.</li>
+</ul>
+<p>The questionnaire is not an exam the supplier passes or fails. Its
+purpose is to find the gaps, so that the organisation can decide what to
+do about them.</p>
+<h2 id="4-from-findings-to-a-decision">4. From findings to a
+decision</h2>
+<p>Due diligence ends with a recommendation to the risk owner. There are
+three usual outcomes:</p>
+<ul>
+<li><strong>Approve</strong>: the residual risk is within appetite.</li>
+<li><strong>Approve with conditions</strong>: the supplier is acceptable
+only if specific gaps are closed, ideally <strong>before</strong>
+signature (for example a contractual 24-hour incident notification) or
+by a fixed date after it (for example an independent penetration test
+within three months).</li>
+<li><strong>Do not approve</strong>: the gaps cannot be closed, or the
+residual risk is outside appetite. Look for another supplier or keep the
+service in-house.</li>
+</ul>
+<p>Conditions usually become contract clauses. Common ones:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Gap found in due diligence</th>
+<th>Contract response</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Slow incident notification</td>
+<td>Notification within a fixed number of hours of detection</td>
+</tr>
+<tr class="even">
+<td>No visibility of subcontractors</td>
+<td>Disclosure of subcontractors; prior notice of changes;
+<strong>flow-down clauses</strong></td>
+</tr>
+<tr class="odd">
+<td>Recovery time too long</td>
+<td>Recovery time and recovery point commitments, with tested recovery
+reported each year</td>
+</tr>
+<tr class="even">
+<td>No audit access</td>
+<td><strong>Right to audit</strong> for the organisation, its auditors
+and its regulator</td>
+</tr>
+<tr class="odd">
+<td>Hard to leave</td>
+<td>Data return in a usable format, secure deletion, transition support
+and an <strong>exit plan</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>right to audit</strong> is a contract clause that allows
+the organisation, its auditors or its regulator to inspect a supplier's
+controls, records and premises relevant to the service. A
+<strong>flow-down clause</strong> is a contract clause requiring a
+supplier to impose the same security and other obligations on its own
+subcontractors. An <strong>exit plan</strong> is a documented, tested
+plan for ending a third-party relationship and moving the service back
+in-house or to another provider without unacceptable disruption or data
+loss.</p>
+<p>If some residual risk remains, the risk owner accepts it formally,
+within appetite, with a review date (Session 03's exception process
+works the same way). Accepted gaps then become items to monitor in stage
+5 of the lifecycle.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health, a fictional hospital group in Abu Dhabi, plans to use
+a fictional tele-radiology company, Basira Reporting Services, to report
+scans overnight. Basira's radiologists will log in remotely to Al Noor
+Health's image archive and see patient names, images and clinical
+history. If Basira is unavailable, scans taken at night wait until
+morning. Two other companies offer a similar service.</p>
+<p>Basira's questionnaire includes these answers:</p>
+<ul>
+<li>"ISO/IEC 27001 certified." The certificate's scope is "Head office
+finance and HR systems".</li>
+<li>"Our radiologists use multi-factor authentication." Evidence:
+none.</li>
+<li>"We notify customers of confirmed breaches within 10 working
+days."</li>
+<li>"Recovery time objective: 48 hours."</li>
+</ul>
+<ol type="1">
+<li>Rate the four factors and use the course's tiering rule to set
+Basira's tier.</li>
+<li>Rate each of the four answers (Satisfactory, Partially satisfactory,
+Unsatisfactory or Not evidenced) and explain why.</li>
+<li>Recommend approve, approve with conditions or do not approve, and
+list two conditions you would put in the contract.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Why does a tiering rule rate suppliers on inherent risk rather than
+on the quality of their controls?</li>
+</ol>
+<p>Answer: Tiering decides how much scrutiny a supplier gets before you
+know how good its controls are. Inherent risk describes what the
+relationship could do to the organisation: criticality, data, access and
+substitutability. Control quality is what due diligence then finds
+out.</p>
+<ol start="2" type="1">
+<li>A supplier sends an ISO/IEC 27001 certificate in answer to every
+security question. What should you check first?</li>
+</ol>
+<p>Answer: The certificate's scope statement: whether it covers the
+service, locations and teams you are buying from. A certificate outside
+the service's scope gives little assurance about it.</p>
+<ol start="3" type="1">
+<li>Name two contract responses to a supplier that will not tell you
+which subcontractors handle your data.</li>
+</ol>
+<p>Answer: Any two of: require disclosure of subcontractors that store
+or process your data; require prior notice of, or approval for, changes
+of subcontractor; include flow-down clauses so subcontractors meet the
+same obligations.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Due diligence questionnaire</strong> — A structured set of
+questions, with evidence requests, that a third party completes so that
+the organisation can assess its controls; its depth depends on the
+supplier's tier.</li>
+<li><strong>Exit plan</strong> — A documented, tested plan for ending a
+third-party relationship and moving the service back in-house or to
+another provider without unacceptable disruption or data loss.</li>
+<li><strong>Flow-down clause</strong> — A contract clause requiring a
+supplier to impose the same security and other obligations on its own
+subcontractors.</li>
+<li><strong>Inherent risk</strong> — The level of a risk before taking
+account of existing controls.</li>
+<li><strong>Right to audit</strong> — A contract clause that allows the
+organisation, its auditors or its regulator to inspect a supplier's
+controls, records and premises relevant to the service.</li>
+<li><strong>Supplier tier</strong> — A category, set from a supplier's
+inherent risk and criticality, that decides how much due diligence,
+contract protection and monitoring the supplier receives.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Tier suppliers by inherent risk: criticality, data, access and
+substitutability, using a written rule applied the same way every
+time.</li>
+<li>Match effort to the tier: a full questionnaire with evidence for
+Tier 1, core domains for Tier 2, basic screening for Tier 3.</li>
+<li>Rate answers on evidence, not claims; check certificate scope, the
+age of evidence, vague answers, mismatched recovery times and
+refusals.</li>
+<li>Due diligence ends in a decision (approve, approve with conditions,
+do not approve), and conditions become contract clauses such as incident
+notification, flow-down, right to audit and exit support.</li>
+<li><strong>Practical takeaway:</strong> for every Tier 1 supplier, make
+sure each gap you found is closed before signature, written into the
+contract, or formally accepted by the risk owner with a review
+date.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST SP 800-161 Rev. 1 <em>Cybersecurity Supply Chain Risk
+Management Practices for Systems and Organizations</em>, May 2022
+(updated November 2024), National Institute of Standards and Technology:
+<a
+href="https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final">https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final</a></li>
+<li>ISO/IEC 27036-2:2022 <em>Cybersecurity — Supplier relationships —
+Part 2: Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/82060.html">https://www.iso.org/standard/82060.html</a></li>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S08-L01.html">← S08-L01 — Third parties and the TPRM lifecycle</a><a href="S08-L03.html">S08-L03 — Business continuity management and ISO 22301 →</a></nav></main></body></html>

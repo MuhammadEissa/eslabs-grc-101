@@ -1,0 +1,131 @@
+GRC 101 - Lab 03 - Acceptable Use Policy template
+ESLabs Academy - for the fictional organisation Al Noor Health only
+
+How to use this template
+- Replace every line that starts with ">>" with your own text, then delete the ">>" lines.
+- Write every rule with "must", "must not" or "may". One rule per sentence.
+- Keep technical settings in the existing standards and refer to them by ID
+  (for example "in line with the Authentication Standard (ANH-STD-003)").
+- Write for every user, in plain English. Use "you" for the reader.
+- Target length: readable in about ten minutes (roughly 1,200-1,800 words).
+
+======================================================================
+0. DOCUMENT CONTROL
+======================================================================
+Document ID:
+Title:
+Version:
+Classification:
+Policy owner:
+Approved by:
+Approval date:
+Effective date:
+Next review:
+Related documents:
+
+Change history
+Version | Date | Author | Summary of change
+>> Record at least the first entry for this version.
+
+======================================================================
+1. PURPOSE
+======================================================================
+>> In two or three sentences: why does this policy exist? What does it protect,
+>> and for whom?
+
+======================================================================
+2. SCOPE
+======================================================================
+>> Who does this policy apply to? List every type of user who uses Al Noor
+>> Health's information or systems.
+>> What does it cover? Information, systems, devices (including personal devices
+>> used for work), services and locations.
+>> Is anything excluded? If so, say what and why.
+
+======================================================================
+3. ROLES AND RESPONSIBILITIES
+======================================================================
+>> What must each of these do under this policy?
+>> - All users
+>> - Line managers and supervisors (including those who supervise students and contractors)
+>> - Policy owner
+>> - IT
+>> - HR
+
+======================================================================
+4. GENERAL PRINCIPLES
+======================================================================
+>> Four to six short statements of principle that the rules in section 5 build on.
+>> Principles state intent; do not put detailed rules here.
+
+======================================================================
+5. ACCEPTABLE USE RULES
+======================================================================
+>> Group your rules by topic, with a heading for each topic.
+>> Your rules must address every problem described in the lab scenario.
+>> Consider topics such as: accounts and passwords; patient and other restricted
+>> information; messaging and email; removable media; generative AI tools;
+>> social media and photography; internet use; remote access; software
+>> installation; reporting suspicious messages.
+>> For each rule ask: can a user follow it with the tools they have, and
+>> could an auditor tell whether they did?
+
+5.1 [Topic]
+>>
+
+5.2 [Topic]
+>>
+
+5.3 [Topic]
+>>
+
+>> Add as many topics as you need.
+
+======================================================================
+6. PERSONAL USE
+======================================================================
+>> Is limited personal use of Al Noor Health systems allowed? Under what
+>> conditions? What is never allowed, even in personal time?
+
+======================================================================
+7. MONITORING AND PRIVACY
+======================================================================
+>> What does Al Noor Health monitor, for what purposes, and who can see the
+>> results? How are users informed? Avoid claiming unlimited rights.
+>> Mark this section for legal and HR review.
+
+======================================================================
+8. REPORTING
+======================================================================
+>> What must users report (incidents, suspicious messages, lost or stolen devices,
+>> suspected misuse)? How, to whom, and how quickly?
+
+======================================================================
+9. EXCEPTIONS
+======================================================================
+>> How does someone request an exception? Refer to the existing procedure.
+>> State that exceptions must be approved before the deviation starts and are
+>> time-limited.
+
+======================================================================
+10. COMPLIANCE AND CONSEQUENCES
+======================================================================
+>> How is compliance with this policy checked?
+>> What happens if someone breaks it? Refer to the existing HR procedure and
+>> keep the wording proportionate. What applies to contractors and students?
+>> Mark this section for legal and HR review.
+
+======================================================================
+11. RELATED DOCUMENTS AND DEFINITIONS
+======================================================================
+>> List the standards and procedures this policy relies on, by ID and title.
+>> Define any terms or acronyms a non-technical reader might not know.
+
+======================================================================
+12. ACKNOWLEDGEMENT
+======================================================================
+>> Write the statement each user confirms, and say when users are asked to
+>> confirm it (for example on joining, after major changes, yearly).
+
+----------------------------------------------------------------------
+End of template

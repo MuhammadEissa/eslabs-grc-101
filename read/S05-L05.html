@@ -1,0 +1,479 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S05-L05 — Key risk indicators and the risk register | GRC 101</title><meta name="description" content="Session 05: Risk Assessment &amp; Treatment"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/05-risk-assessment-treatment/S05-L05-key-risk-indicators-and-the-risk-register.md">View on GitHub</a></div></div><main><p class="ses">Session 05: Risk Assessment &amp; Treatment</p><h1>S05-L05 — Key risk indicators and the risk register</h1><h2 id="overview">Overview</h2>
+<p>A risk register that is updated once a year tells the board what the
+risks looked like last year. Key risk indicators are how a GRC team sees
+a risk moving before it turns into a loss, and the risk register is
+where statements, ratings, treatments and indicators come together so
+that someone can act on them. This lesson shows you how to design useful
+KRIs for your top risks and how to build a register entry that is
+complete, consistent and ready for the lab.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S05-O5</strong> Define key risk indicators for top
+risks</li>
+<li><strong>GRC101-S05-O6</strong> Build a risk register for a fictional
+GCC bank</li>
+</ul>
+<h2 id="1-what-a-kri-is-and-what-it-is-not">1. What a KRI is, and what
+it is not</h2>
+<p>Session 02 introduced the <strong>key risk indicator (KRI)</strong>:
+a measure that gives early warning that a risk is rising towards or
+beyond appetite. It also introduced the <strong>key performance
+indicator (KPI)</strong>: a measure of how well an activity or programme
+is achieving its objective. Session 04 showed that tolerances turn
+appetite into measurable limits; KRIs are how you watch those
+limits.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>KPI</th>
+<th>KRI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Question</td>
+<td>Are we doing what we planned, well?</td>
+<td>Is a risk getting bigger?</td>
+</tr>
+<tr class="even">
+<td>Example</td>
+<td>Percentage of staff who completed security training</td>
+<td>Number of staff who clicked a simulated phishing link this
+month</td>
+</tr>
+<tr class="odd">
+<td>Good news looks like</td>
+<td>The number rising towards a target</td>
+<td>The number staying in the green band</td>
+</tr>
+</tbody>
+</table></div>
+<p>The same data can serve both. NIST IR 8286r1 notes that measuring the
+performance of controls through KPIs, "especially metrics that represent
+key risk indicators (KRIs)", is how organisations oversee their risk
+tolerance. The difference is the question you ask of the number.</p>
+<p>NIST also says that "KRIs should be defined regarding the given risk
+exposures that have been identified", in other words, each KRI belongs
+to a specific risk in the register. A dashboard of interesting numbers
+that are not linked to any risk is not a set of KRIs.</p>
+<h2 id="2-leading-and-lagging-indicators">2. Leading and lagging
+indicators</h2>
+<p>A <strong>leading indicator</strong> is a measure that changes before
+a loss happens, so it can warn in time to act. A <strong>lagging
+indicator</strong> is a measure that records what has already happened,
+such as the number of incidents last quarter.</p>
+<p>NIST IR 8286r1 contrasts audit-based checks, which look backward,
+with KRIs that "provide a leading metric (e.g., detection of increasing
+external reconnaissance scanning activity)", and notes that leading
+indicators "are actionable because they provide leading metrics to
+proactively address risks in contrast to audit-based findings".</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Risk at Gulf Meridian Bank</th>
+<th>Lagging indicator</th>
+<th>Leading indicator</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ransomware on core systems</td>
+<td>Number of ransomware incidents this year</td>
+<td>Share of critical vulnerabilities on internet-facing systems
+unpatched after 14 days</td>
+</tr>
+<tr class="even">
+<td>Account takeover in mobile banking</td>
+<td>Fraud losses from account takeover this quarter</td>
+<td>Account takeover cases per 10,000 active users, by week</td>
+</tr>
+<tr class="odd">
+<td>Privileged access misuse</td>
+<td>Incidents involving administrator accounts</td>
+<td>Leavers' accounts still active more than one working day after
+departure</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lagging indicators still have a place: they show whether the leading
+ones are working. But a set of KRIs made only of lagging indicators
+tells the board about losses after they have happened.</p>
+<p>Notice the first leading indicator. In Session 04's exercise, Gulf
+Meridian Bank's metrics pack said that if more than 5% of critical
+vulnerabilities on internet-facing systems remain unpatched after 14
+days, the CISO escalates to the risk committee. That is a KRI with a
+threshold taken straight from a tolerance.</p>
+<h2 id="3-designing-a-kri-in-six-steps">3. Designing a KRI in six
+steps</h2>
+<p>Take the contact-centre risk rated in Lesson S05-L02: agents can open
+any customer's record without recording a reason, and one could copy
+data and sell it. Residual rating: High.</p>
+<ol type="1">
+<li><strong>Start from the risk statement.</strong> Look at the cause
+and the controls. Here the causes are unrestricted access and unreviewed
+logs.</li>
+<li><strong>Choose a measure that moves before the loss.</strong> For
+example, the number of agents whose daily record views are far above
+their normal pattern; or the share of access-log alerts reviewed within
+two working days.</li>
+<li><strong>Check the data exists and can be trusted.</strong> If no
+system produces the number reliably, the KRI will be estimated by hand,
+late and wrong. Prefer data that is already collected.</li>
+<li><strong>Set thresholds from the tolerance.</strong> A <strong>KRI
+threshold</strong> is a value of a key risk indicator, usually set from
+a risk tolerance, at which an agreed action such as review or escalation
+is triggered. Most organisations use three bands: green (within
+tolerance), amber (approaching the limit) and red (limit breached).</li>
+<li><strong>Name an owner, a frequency and a source.</strong> Someone
+must collect it, on a schedule, from a named system.</li>
+<li><strong>Agree the action for each band.</strong> Amber means the
+risk owner reviews; red means escalation, as the criteria require. A KRI
+with no action is decoration.</li>
+</ol>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Contact-centre example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Linked risk</td>
+<td>R-CC-03: contact-centre agent copies and sells customer data</td>
+</tr>
+<tr class="even">
+<td>KRI</td>
+<td>Share of access-log alerts (unusual record viewing) reviewed within
+two working days</td>
+</tr>
+<tr class="odd">
+<td>Type</td>
+<td>Leading (shows whether the detective control is working)</td>
+</tr>
+<tr class="even">
+<td>Thresholds</td>
+<td>Green 95% or more; amber 80–94%; red below 80%</td>
+</tr>
+<tr class="odd">
+<td>Source and frequency</td>
+<td>Security monitoring platform, weekly</td>
+</tr>
+<tr class="even">
+<td>Owner</td>
+<td>Head of Contact Centre (risk owner); collected by the information
+security team</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Amber: risk owner reviews staffing of the alert review; red:
+escalation to the Chief Risk Officer and report to the risk
+committee</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Thresholds are illustrative course values for the fictional
+bank.</em></p>
+<h3 id="common-kri-mistakes">Common KRI mistakes</h3>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mistake</th>
+<th>Example</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Not linked to a risk</td>
+<td>"Number of firewall rules"</td>
+<td>Ask which risk it warns about; if none, drop it</td>
+</tr>
+<tr class="even">
+<td>Lagging only</td>
+<td>"Number of data breaches"</td>
+<td>Add an indicator that moves before the loss</td>
+</tr>
+<tr class="odd">
+<td>No threshold</td>
+<td>A trend chart with no limits</td>
+<td>Set green, amber and red from the tolerance</td>
+</tr>
+<tr class="even">
+<td>No action</td>
+<td>Red for six months, nothing happens</td>
+<td>Write down who does what at amber and at red</td>
+</tr>
+<tr class="odd">
+<td>Too many</td>
+<td>80 KRIs reported to the board</td>
+<td>Keep a few per top risk; report only the top risks' KRIs
+upwards</td>
+</tr>
+<tr class="even">
+<td>Easy to game</td>
+<td>"Percentage of patches applied" when easy patches are applied
+first</td>
+<td>Measure what matters: critical vulnerabilities on exposed systems,
+by age</td>
+</tr>
+<tr class="odd">
+<td>Unreliable data</td>
+<td>Numbers typed in from memory each month</td>
+<td>Use system-generated data; check it periodically</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-the-risk-register-field-by-field">4. The risk register, field
+by field</h2>
+<p>Session 01 defined a <strong>risk register</strong> as a structured
+record of identified risks, each with a description, owner, rating,
+existing controls, treatment decision and status. NIST IR 8286r1 gives a
+notional template whose fields include an ID, priority, risk
+description, risk category, likelihood, impact, exposure rating, risk
+response type, response cost, response description, risk owner and
+status. NIST calls the combination of likelihood and impact "exposure"
+and notes that other frameworks call it "level of risk (e.g., ISO 31000,
+SP 800-30r1)".</p>
+<p>The course template for the lab
+(<code>S05-risk-register-template.csv</code>) uses these fields:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Fields</th>
+<th>Comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Identity</td>
+<td>Risk ID; risk statement; category; objective affected</td>
+<td>Session 04: well-formed risk statement</td>
+</tr>
+<tr class="even">
+<td>Ownership</td>
+<td>Risk owner</td>
+<td>Session 04: accountability and authority</td>
+</tr>
+<tr class="odd">
+<td>Controls</td>
+<td>Existing controls; evidence that they operate</td>
+<td>Lesson S05-L02, step 3</td>
+</tr>
+<tr class="even">
+<td>Inherent rating</td>
+<td>Likelihood, impact, score, level</td>
+<td>Lesson S05-L02</td>
+</tr>
+<tr class="odd">
+<td>Residual rating</td>
+<td>Likelihood, impact, score, level; rating rationale</td>
+<td>Lesson S05-L02</td>
+</tr>
+<tr class="even">
+<td>Evaluation</td>
+<td>Within appetite?</td>
+<td>Risk criteria</td>
+</tr>
+<tr class="odd">
+<td>Treatment</td>
+<td>Option; justification; actions; action owner; due date</td>
+<td>Lesson S05-L04</td>
+</tr>
+<tr class="even">
+<td>Target</td>
+<td>Target likelihood, impact and level</td>
+<td>Lesson S05-L04</td>
+</tr>
+<tr class="odd">
+<td>Monitoring</td>
+<td>KRI; thresholds; source and frequency</td>
+<td>This lesson</td>
+</tr>
+<tr class="even">
+<td>Decision and status</td>
+<td>Accepted by and until; status; last review date</td>
+<td>Lesson S05-L04 and Session 04</td>
+</tr>
+</tbody>
+</table></div>
+<p>A complete entry for the contact-centre risk might read like this
+(selected fields):</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Risk ID</td>
+<td>R-CC-03</td>
+</tr>
+<tr class="even">
+<td>Risk statement</td>
+<td>Because contact-centre agents can open any customer's full record
+without recording a reason, an agent could copy customer data and sell
+it to fraudsters, leading to fraud losses for customers, regulatory
+action and loss of trust</td>
+</tr>
+<tr class="odd">
+<td>Risk owner</td>
+<td>Head of Contact Centre</td>
+</tr>
+<tr class="even">
+<td>Existing controls (evidence)</td>
+<td>DLP blocking ID numbers in email and uploads (tested last quarter);
+record views logged (not reviewed); pre-employment vetting</td>
+</tr>
+<tr class="odd">
+<td>Inherent / residual</td>
+<td>4 × 4 = 16 High / 3 × 4 = 12 High</td>
+</tr>
+<tr class="even">
+<td>Within appetite?</td>
+<td>No: High customer data risk is outside appetite</td>
+</tr>
+<tr class="odd">
+<td>Treatment</td>
+<td>Modify: review access-log alerts every working day; require a reason
+code to open a record not linked to an active call; restrict bulk screen
+views</td>
+</tr>
+<tr class="even">
+<td>Target</td>
+<td>2 × 4 = 8 Medium</td>
+</tr>
+<tr class="odd">
+<td>KRI</td>
+<td>Share of access-log alerts reviewed within two working days (green
+95% or more, amber 80–94%, red below 80%)</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Treatment in progress; next review in one quarter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="5-keeping-the-register-alive">5. Keeping the register alive</h2>
+<ul>
+<li><strong>Review by level.</strong> Gulf Meridian Bank's course
+criteria set review frequencies: Critical monthly, High quarterly,
+Medium every six months, Low every year. Most organisations use
+something similar.</li>
+<li><strong>Review on triggers, not only on dates.</strong> A new
+threat, a serious incident, a failed control test or a red KRI should
+reopen the assessment. ISO/IEC 27005:2022 describes a longer strategic
+cycle and a shorter operational cycle for exactly this reason.</li>
+<li><strong>Monitor what you accepted.</strong> ISO/IEC 27005:2022 notes
+that "Accepted risks are subject to monitoring and review". When an
+acceptance reaches its expiry date, the owner must renew it, with
+authority, or treat the risk.</li>
+<li><strong>Report the top of the register, not the whole of
+it.</strong> The risk committee wants the top risks against appetite,
+the trend in their KRIs, the treatment plans that are late and the
+acceptances about to expire. A heat map of 200 risks answers none of
+these questions.</li>
+<li><strong>Close risks properly.</strong> A risk is closed when the
+activity has been avoided or the cause removed, with a note of why. Do
+not close a risk just because its treatment plan is complete: re-rate it
+and keep monitoring.</li>
+</ul>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health's pharmacy dispensing risk (single database server,
+untested backups, possible delay to inpatient medication) has been rated
+High. The IT department proposes three KRIs for the quarterly
+report:</p>
+<ol type="1">
+<li>"Number of servers in the data centre."</li>
+<li>"Backup jobs completed successfully: 100% last quarter."</li>
+<li>"Number of patient complaints about medication delays."</li>
+</ol>
+<p>The Director of Pharmacy, who owns the risk, says none of them would
+have warned her before the last outage.</p>
+<ol type="1">
+<li>For each proposed KRI, say whether it is linked to the risk, whether
+it is leading or lagging, and what is wrong with it.</li>
+<li>Propose two better KRIs, with green, amber and red thresholds, a
+source and a frequency.</li>
+<li>Who should own each KRI, and what should happen when one turns
+red?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>What is the difference between a KPI and a KRI?</li>
+</ol>
+<p>Answer: A KPI measures how well an activity or programme is achieving
+its objective; a KRI gives early warning that a risk is rising towards
+or beyond appetite. The same data can serve both; the question asked of
+it differs.</p>
+<ol start="2" type="1">
+<li>Why is "number of data breaches this year" a weak KRI for a data
+protection risk?</li>
+</ol>
+<p>Answer: It is a lagging indicator: it only moves after the loss has
+happened. A KRI should give early warning, for example unreviewed access
+alerts or unencrypted devices holding customer data.</p>
+<ol start="3" type="1">
+<li>A KRI has been red for three months and nothing has happened. What
+is missing?</li>
+</ol>
+<p>Answer: An agreed action for each threshold, with an owner. A red KRI
+should trigger review or escalation as the risk criteria require;
+otherwise it is decoration.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Key performance indicator (KPI)</strong> — A measure of how
+well an activity or programme is achieving its objective.</li>
+<li><strong>Key risk indicator (KRI)</strong> — A measure that gives
+early warning that a risk is rising towards or beyond appetite.</li>
+<li><strong>KRI threshold</strong> — A value of a key risk indicator,
+usually set from a risk tolerance, at which an agreed action such as
+review or escalation is triggered.</li>
+<li><strong>Lagging indicator</strong> — A measure that records what has
+already happened, such as the number of incidents last quarter.</li>
+<li><strong>Leading indicator</strong> — A measure that changes before a
+loss happens, so it can warn in time to act.</li>
+<li><strong>Risk register</strong> — A structured record of identified
+risks, each with a description, owner, rating, existing controls,
+treatment decision and status.</li>
+<li><strong>Risk tolerance</strong> — The acceptable variation around a
+specific objective or risk measure, usually set as a measurable limit
+within the risk appetite; some standards use the term for the readiness
+to bear risk after treatment.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A KRI gives early warning that a specific risk is rising towards or
+beyond appetite; a KPI measures performance. Every KRI belongs to a risk
+in the register.</li>
+<li>Prefer leading indicators, which move before the loss; use lagging
+indicators to check that the leading ones work.</li>
+<li>Design KRIs in six steps: start from the risk, choose a measure that
+moves early, check the data, set thresholds from the tolerance, name an
+owner and source, and agree the action for each band.</li>
+<li>A complete register entry links the statement, owner, controls and
+evidence, inherent and residual ratings with a rationale, evaluation,
+treatment, target, KRI and decision.</li>
+<li><strong>Practical takeaway:</strong> for each of your top risks, ask
+"What number would tell us next month that this risk is getting worse?"
+If nobody can answer, you have found your first KRI to build.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST IR 8286r1 <em>Integrating Cybersecurity and Enterprise Risk
+Management (ERM)</em>, December 2025 (Sec. 2.2 and 3.6.2), National
+Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.IR.8286r1">https://doi.org/10.6028/NIST.IR.8286r1</a></li>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>ISO 31000:2018 <em>Risk management — Guidelines</em>, International
+Organization for Standardization (ISO): <a
+href="https://www.iso.org/standard/65694.html">https://www.iso.org/standard/65694.html</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S05-L04.html">← S05-L04 — Choosing and justifying risk treatment</a><a href="S05-lab.html">Lab 05 — Risk register for Gulf Meridian Bank →</a></nav></main></body></html>

@@ -1,0 +1,44 @@
+Capstone deliverable — GRC programme pack for Al Noor Health Digital Care (ANDC)
+
+Complete the capstone (see the exercise lesson in this session) using S10-capstone-scenario.txt, S10-andc-metrics-data.csv and the templates S10-kpi-kri-template.csv, S10-maturity-assessment-template.csv, S10-traceability-template.csv and S10-board-report-template.txt. Copy this structure into your answer and fill in every part. Give every item an ID and reuse the IDs across parts. State any assumption in one line. Paste CSV content as text, one row per line. Use only the fictional organisation; do not include real employer names or documents. Foundation-level content only; not legal advice.
+
+1. Governance
+- Charter extract (at least six of the twelve elements, including structure, decision rights and escalation, and reporting):
+- RACI: risk acceptance outside appetite / new critical supplier / policy exception (one Accountable each):
+
+2. Policy
+- Remote clinical work policy (with document control, at most two pages):
+- Exception record (requirement, risk, compensating controls, approver role, expiry date):
+
+3. Risk register extract
+- Rating criteria (short table: likelihood 1-5, impact 1-5 with ANDC impact areas, levels Low / Medium / High / Critical, Severe-impact rule, appetite per level):
+- R-01 to R-05: statement; owner; existing controls and evidence; inherent L, I, score and level; residual L, I, score and level; within appetite (Yes/No); treatment option (Modify / Avoid / Share / Retain) and justification; accepted by and until (retained risks only); linked KRI IDs:
+
+4. Control mapping and SoA extract
+- Five controls: ID; description; owner; evidence; ISO/IEC 27001:2022 Annex A; NIST CSF 2.0; CIS Controls v8.1; strength for each; rationale:
+- Four SoA entries: Annex A control; applicable; justification with IDs; status; implementing controls; owner:
+
+5. Obligation map
+- Applicability triage (at least six instruments): instrument and version; obligation type (Law / Regulation / Regulator's standard / Contract / Voluntary framework); binding mechanism; applicability (Yes / Partly / No / Confirm with counsel); reason:
+- OB-01 to OB-05 (one compliance theme each): instruments that impose it (legal or voluntary); key requirement as taught; common control ID; control owner; evidence; notes or check source:
+
+6. Third parties and continuity
+- V1 to V6: criticality, data, access and substitutability (High / Medium / Low); tier (Tier 1 critical / Tier 2 significant / Tier 3 low); reason:
+- Due-diligence summary for one Tier 1 supplier: key domains; answers rated Satisfactory / Partially satisfactory / Unsatisfactory / Not evidenced; fourth-party risk; recommendation (Approve / Approve with conditions / Do not approve) and conditions:
+- BIA for S1 and one other service: impact at 1, 4, 8, 24 and 72 hours; catch-up time; dependencies; MTD; RTO; RPO; supplier gap:
+
+7. Audit finding (event E3)
+- Title; condition; criteria; cause; effect (with risk ID); recommendation; significance rating (High / Medium / Low) and reason; management action; owner (one role); due date:
+
+8. KPIs, KCIs and KRIs
+- Eight completed rows of S10-kpi-kri-template.csv:
+- One measure not reported to the board, and why:
+
+9. Maturity assessment
+- Seven completed rows of S10-maturity-assessment-template.csv, plus the overall CSF Tier row:
+
+10. One-page board report (at most 450 words, seven blocks)
+
+11. Traceability and integration
+- TC-01 to TC-03 (one through the audit finding):
+- Integration note (150-250 words):

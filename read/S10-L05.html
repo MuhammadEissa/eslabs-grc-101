@@ -1,0 +1,351 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S10-L05 — GRC tooling and continuous monitoring | GRC 101</title><meta name="description" content="Session 10: Running a GRC Program"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/10-running-a-grc-program/S10-L05-grc-tooling-and-continuous-monitoring.md">View on GitHub</a></div></div><main><p class="ses">Session 10: Running a GRC Program</p><h1>S10-L05 — GRC tooling and continuous monitoring</h1><h2 id="overview">Overview</h2>
+<p>As a programme grows, spreadsheets and email start to fail: versions
+multiply, evidence goes missing and nobody can see the whole picture.
+Tools can help, but a tool bought before the process is understood
+usually automates confusion. This lesson compares the main categories of
+GRC tooling, gives you vendor-neutral criteria for choosing between
+them, and explains how continuous monitoring changes the way controls
+and indicators are checked. No products are recommended.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S10-O4</strong> Compare GRC tooling and continuous
+monitoring approaches</li>
+</ul>
+<h2 id="1-what-tools-are-for">1. What tools are for</h2>
+<p>Whatever the tool, a GRC programme needs it to do five jobs:</p>
+<ol type="1">
+<li><strong>Hold the records</strong>: policies, risks, controls,
+obligations, suppliers, findings and indicators, each with an ID and
+owner.</li>
+<li><strong>Link them</strong>: keep the traceability chain from Lesson
+S10-L01 intact, so a failed control test shows up against the right
+risk, SoA entry and obligation.</li>
+<li><strong>Run the workflow</strong>: reminders, reviews, approvals,
+exception expiry, action follow-up.</li>
+<li><strong>Collect evidence</strong>: store or point to the evidence
+each control produces, with dates.</li>
+<li><strong>Report</strong>: produce the KPI and KRI pack and the inputs
+to the board report from the same data.</li>
+</ol>
+<p>If you cannot describe how your programme does these five jobs today,
+on paper or in spreadsheets, a new tool will not fix it.</p>
+<h2 id="2-categories-of-grc-tooling">2. Categories of GRC tooling</h2>
+<p>The market uses many names, and vendors change them often. The course
+groups tools by what they do.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>What it is</th>
+<th>Strengths</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spreadsheets and shared documents</td>
+<td>Registers in spreadsheets; policies in a document library</td>
+<td>Cheap, flexible, everyone can use them; good for learning and for
+small programmes</td>
+<td>Weak version control and access control; links between registers
+break; evidence scattered; reporting is manual</td>
+</tr>
+<tr class="even">
+<td>Workflow or ticketing tools adapted for GRC</td>
+<td>Existing service-management or project tools configured for risks,
+exceptions and actions</td>
+<td>Reuses tools staff know; good for workflow and reminders</td>
+<td>Not designed for many-to-many links (control ↔︎ framework ↔︎ risk);
+reporting needs work</td>
+</tr>
+<tr class="odd">
+<td><strong>GRC platform</strong></td>
+<td>Software that holds GRC records in linked modules (policy, risk,
+controls, compliance, third parties, audit) with workflow, evidence
+storage and reporting</td>
+<td>One source of records; traceability; workflow; framework content
+libraries; dashboards</td>
+<td>Cost and configuration effort; needs data ownership and process
+discipline; risk of over-engineering</td>
+</tr>
+<tr class="even">
+<td>Specialist tools</td>
+<td>Tools for one area: third-party risk exchanges, policy management,
+audit management, privacy management</td>
+<td>Deep features for that area</td>
+<td>Another silo unless integrated with the main records</td>
+</tr>
+<tr class="odd">
+<td>Monitoring and automation tools</td>
+<td>Security and IT tools that produce control data: vulnerability
+scanners, identity governance, configuration and cloud posture
+monitoring, the SIEM</td>
+<td>Objective, frequent, machine-generated evidence</td>
+<td>Produce data, not judgements; need mapping to controls and
+thresholds</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>GRC platform</strong> is software that holds an
+organisation's GRC records, such as policies, risks, controls,
+obligations, suppliers, audit findings and indicators, in linked modules
+with workflow, evidence storage and reporting. Some vendors call similar
+products "integrated risk management" platforms. The label matters less
+than what the tool does.</p>
+<p>Many organisations end up with a combination: a GRC platform for
+records and workflow, fed by monitoring tools for evidence, with
+spreadsheets still used for one-off analysis. That is normal.</p>
+<h2 id="3-choosing-a-tool-vendor-neutral-criteria">3. Choosing a tool:
+vendor-neutral criteria</h2>
+<p>Selection should follow the same governance as any other decision:
+requirements first, then options, then a decision by someone with
+authority. Criteria the course recommends:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Criterion</th>
+<th>Questions to ask</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fit to your process</td>
+<td>Does it support the way your risk method, SoA, exception process and
+audit follow-up already work, without forcing a different method?</td>
+</tr>
+<tr class="even">
+<td>Data model and traceability</td>
+<td>Can it link one control to many risks, obligations and framework
+items, and show the chain? Can you use your own IDs?</td>
+</tr>
+<tr class="odd">
+<td>Framework content</td>
+<td>Does it hold current versions (for example ISO/IEC 27001:2022, NIST
+CSF 2.0, CIS Controls v8.1)? Who updates them when frameworks
+change?</td>
+</tr>
+<tr class="even">
+<td>Integration and evidence</td>
+<td>Can it pull data from your identity, vulnerability, ticketing and
+cloud tools? Can it import and export in open formats?</td>
+</tr>
+<tr class="odd">
+<td>Security and data residency</td>
+<td>Where is the data hosted? Does hosting meet the organisation's own
+and its regulators' data residency and outsourcing rules? Is it covered
+by your third-party risk process?</td>
+</tr>
+<tr class="even">
+<td>Access control and audit trail</td>
+<td>Role-based access; segregation of duties between record owners,
+reviewers and auditors; a tamper-evident history of changes</td>
+</tr>
+<tr class="odd">
+<td>Reporting</td>
+<td>Can it produce your KPI and KRI pack and board inputs without manual
+rework?</td>
+</tr>
+<tr class="even">
+<td>Usability</td>
+<td>Will first-line owners actually use it?</td>
+</tr>
+<tr class="odd">
+<td>Total cost and effort</td>
+<td>Licences, configuration, integration, training, internal
+administration, and the cost of leaving: can you export everything if
+you change tools?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two warnings. First, a GRC platform is itself a third party holding
+some of your most sensitive information, such as known weaknesses and
+audit findings. Assess it with the third-party process from Session 08.
+Second, avoid <strong>lock-in</strong>: make sure your records, IDs and
+evidence can be exported in a usable format.</p>
+<p>NIST's <strong>Open Security Controls Assessment Language
+(OSCAL)</strong>, a NIST-led initiative developed with industry,
+provides standard machine-readable formats for control catalogues,
+system security plans and assessment results. Asking whether a tool can
+import or export OSCAL is one way to test openness. It is not a
+requirement for every organisation.</p>
+<h2 id="4-continuous-monitoring">4. Continuous monitoring</h2>
+<p>Traditional assurance checks controls at a point in time: a quarterly
+review, an annual audit sample. Between checks, a control can fail
+unnoticed. Continuous monitoring shortens that gap.</p>
+<p>NIST SP 800-137 (September 2011) defines <strong>information security
+continuous monitoring (ISCM)</strong> as maintaining ongoing awareness
+of information security, vulnerabilities and threats to support
+organisational risk management decisions. NIST notes that "continuous"
+and "ongoing" mean that controls and risks are assessed at a frequency
+sufficient to support risk-based decisions, not literally every second.
+NIST SP 800-137A (May 2020) describes how to assess an ISCM
+programme.</p>
+<p>Within that, <strong>continuous control monitoring (CCM)</strong> is
+the automated, frequent testing of specific controls against defined
+rules, using system data, so that control failures are flagged soon
+after they occur rather than at the next periodic review. Examples:</p>
+<ul>
+<li>every day, compare the HR leavers list with active accounts and flag
+any account still active one working day after the leaving date;</li>
+<li>every day, flag critical vulnerabilities on internet-facing systems
+that are older than 14 days;</li>
+<li>every hour, check cloud storage for publicly accessible buckets
+holding tagged sensitive data;</li>
+<li>every week, confirm that backups completed and that this quarter's
+restore test is recorded.</li>
+</ul>
+<p>Each rule is in effect a KCI with a threshold, and the flags become
+exceptions that an owner must resolve. NIST CSF 2.0 has a matching
+outcome category, Continuous Monitoring (DE.CM): "Assets are monitored
+to find anomalies, indicators of compromise, and other potentially
+adverse events."</p>
+<h2 id="5-point-in-time-continuous-or-both">5. Point-in-time,
+continuous, or both?</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Periodic (point-in-time) testing</th>
+<th>Continuous control monitoring</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>How</td>
+<td>People sample evidence on a schedule</td>
+<td>Automated rules run against system data</td>
+</tr>
+<tr class="even">
+<td>Best for</td>
+<td>Judgement-heavy controls: risk acceptance decisions, policy
+approval, supplier due diligence quality</td>
+<td>Rule-based, data-rich controls: access removal, patching,
+configuration, backup completion</td>
+</tr>
+<tr class="odd">
+<td>Strength</td>
+<td>Considers context and quality, not only presence</td>
+<td>Full population, fast detection, cheap per test once built</td>
+</tr>
+<tr class="even">
+<td>Weakness</td>
+<td>Samples can miss failures; failures found months later</td>
+<td>Only as good as the rule and the data; produces noise; cannot judge
+quality</td>
+</tr>
+<tr class="odd">
+<td>Who uses it</td>
+<td>All three lines; internal audit for independent assurance</td>
+<td>Mainly first and second line; internal audit may rely on it after
+testing the rules and data</td>
+</tr>
+</tbody>
+</table></div>
+<p>The practical answer is both. Automate what is rule-based and
+data-rich, keep human testing for judgement, and remember the reliance
+principle from Session 01: before internal audit relies on a monitoring
+rule, it checks that the rule and its data are complete and accurate. A
+monitoring dashboard is not assurance on its own.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank's GRC team of four manages 14 linked spreadsheets:
+risk register, control library, SoA, obligations register, exception
+register, supplier list and others. Last quarter, two different versions
+of the risk register went to the board risk committee, and an audit
+found that three controls marked "implemented" in the SoA had no
+evidence for six months. The CIO proposes buying "the market-leading GRC
+platform" that another bank uses and going live in eight weeks. The
+bank's data protection officer asks where the platform would store the
+bank's data.</p>
+<ol type="1">
+<li>Which of the five jobs in section 1 is the spreadsheet set failing
+at? Give evidence.</li>
+<li>List four selection criteria the bank should apply before choosing
+any platform, and explain why "another bank uses it" is not one of
+them.</li>
+<li>Which two of the bank's controls would you move to continuous
+control monitoring first, and which control would you keep under
+periodic human testing? Explain why.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>What does "continuous" mean in NIST's definition of information
+security continuous monitoring?</li>
+</ol>
+<p>Answer: Controls and risks are assessed at a frequency sufficient to
+support risk-based security decisions. It does not mean literally
+non-stop checking of every control.</p>
+<ol start="2" type="1">
+<li>Give one control better suited to continuous control monitoring and
+one better suited to periodic human testing.</li>
+</ol>
+<p>Answer: Continuous: removal of leavers' access, patch age or backup
+completion, because they are rule-based and data-rich. Periodic:
+approval of risk acceptances, quality of supplier due diligence or
+policy approval, because they need judgement.</p>
+<ol start="3" type="1">
+<li>Why should a GRC platform go through the third-party risk
+process?</li>
+</ol>
+<p>Answer: It is a supplier that will hold highly sensitive information,
+such as known weaknesses, audit findings and risk acceptances. Its
+hosting, security, data residency, access controls and exit terms must
+be assessed like any other critical supplier.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Continuous control monitoring (CCM)</strong> — The
+automated, frequent testing of specific controls against defined rules,
+using system data, so that control failures are flagged soon after they
+occur rather than at the next periodic review.</li>
+<li><strong>GRC platform</strong> — Software that holds an
+organisation's GRC records, such as policies, risks, controls,
+obligations, suppliers, audit findings and indicators, in linked modules
+with workflow, evidence storage and reporting.</li>
+<li><strong>Information security continuous monitoring (ISCM)</strong> —
+Maintaining ongoing awareness of information security, vulnerabilities
+and threats to support organisational risk management decisions (NIST SP
+800-137).</li>
+<li><strong>Lock-in</strong> — Dependence on one supplier's tool that
+makes it hard or costly to change, for example because records cannot be
+exported in a usable format.</li>
+<li><strong>Open Security Controls Assessment Language (OSCAL)</strong>
+— A NIST-led set of standard, machine-readable formats for control
+catalogues, system security plans and assessment results, used to
+exchange GRC data between tools.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Any GRC tooling must hold records, link them, run workflow, collect
+evidence and report; fix the process first, then choose the tool.</li>
+<li>Tool categories range from spreadsheets to GRC platforms, specialist
+tools and monitoring tools; most organisations combine them.</li>
+<li>Choose with vendor-neutral criteria: process fit, traceability,
+framework content, integration, security and data residency, audit
+trail, reporting, usability, total cost and exit.</li>
+<li>ISCM (NIST SP 800-137) means ongoing awareness at a frequency that
+supports decisions; continuous control monitoring automates rule-based
+control tests.</li>
+<li><strong>Practical takeaway:</strong> automate the rule-based,
+data-rich controls and keep human testing for judgement; check the rules
+and data before anyone relies on them.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST SP 800-137 <em>Information Security Continuous Monitoring
+(ISCM) for Federal Information Systems and Organizations</em>, September
+2011, National Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/137/final">https://csrc.nist.gov/pubs/sp/800/137/final</a></li>
+<li>NIST SP 800-137A <em>Assessing Information Security Continuous
+Monitoring (ISCM) Programs: Developing an ISCM Program Assessment</em>,
+May 2020, National Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/137/a/final">https://csrc.nist.gov/pubs/sp/800/137/a/final</a></li>
+<li>NIST Glossary, "information security continuous monitoring",
+National Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring">https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring</a></li>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>, 26
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>Open Security Controls Assessment Language (OSCAL), National
+Institute of Standards and Technology: <a
+href="https://pages.nist.gov/OSCAL/">https://pages.nist.gov/OSCAL/</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S10-L04.html">← S10-L04 — Evaluating programme maturity</a><a href="S10-L06.html">S10-L06 — Your certification roadmap →</a></nav></main></body></html>

@@ -1,0 +1,7 @@
+statement_id,source,statement
+A01,Draft risk appetite statement (board risk committee),The bank has a low appetite for risks that could lead to customers' personal data being disclosed without authorisation.
+A02,Payments operations standard,"No more than 3% of payment transactions may fail straight-through processing in any week; above 3%, the Head of Payments reports to the Chief Risk Officer within one business day."
+A03,Finance and treasury paper to the board,"The bank could keep operating without its payment systems for at most 48 hours before it could no longer settle customer payments, at which point it would expect regulatory intervention."
+A04,Information security risk metrics pack,"If more than 5% of critical vulnerabilities on internet-facing systems remain unpatched after 14 days, the CISO escalates to the risk committee."
+A05,Draft risk appetite statement (board risk committee),The bank is willing to accept a moderate level of risk in launching new digital channels in order to grow its retail customer base.
+A06,Information security policy,All staff must complete security awareness training every year.

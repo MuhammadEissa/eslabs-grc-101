@@ -1,0 +1,180 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab 05 — Risk register for Gulf Meridian Bank | GRC 101</title><meta name="description" content="Session 05: Risk Assessment &amp; Treatment"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/05-risk-assessment-treatment/lab.md">View on GitHub</a></div></div><main><p class="ses">Session 05: Risk Assessment &amp; Treatment</p><h1>Lab 05 — Risk register for Gulf Meridian Bank</h1><div class="files"><h2>Files for this practice</h2><ul><li><a href="../sessions/05-risk-assessment-treatment/files/S05-gmb-risk-scenarios.csv" download>Lab 05 Gulf Meridian Bank risk scenarios SC01-SC08 (CSV)</a></li><li><a href="../sessions/05-risk-assessment-treatment/files/S05-rating-criteria.csv" download>Lab 05 Gulf Meridian Bank rating criteria and appetite rules (CSV)</a></li><li><a href="../sessions/05-risk-assessment-treatment/files/S05-risk-register-template.csv" download>Lab 05 risk register template (CSV)</a></li><li><a href="../sessions/05-risk-assessment-treatment/worksheet.txt" download>Worksheet to fill in</a></li></ul></div><h2 id="objectives">Objectives</h2>
+<p>By the end of this lab you will be able to:</p>
+<ul>
+<li><strong>GRC101-S05-O6</strong> Build a risk register for a fictional
+GCC bank, with complete, consistent entries for eight risks.</li>
+<li><strong>GRC101-S05-O2</strong> Rate each risk's inherent and
+residual level with Gulf Meridian Bank's likelihood × impact matrix,
+with a rationale for each rating.</li>
+<li><strong>GRC101-S05-O4</strong> Choose and justify a treatment option
+for each risk, and plan the treatment of every risk outside
+appetite.</li>
+<li><strong>GRC101-S05-O5</strong> Define key risk indicators, with
+thresholds, for the top risks.</li>
+</ul>
+<p>Time: about 1.5 hours. In class you have 70 minutes (Part A 10, Part
+B 20, Part C 20, Part D 10, Part E 5, peer check 5); finish any
+remaining entries after class.</p>
+<h2 id="scenario">Scenario</h2>
+<p>Gulf Meridian Bank is a fictional UAE bank with retail, corporate and
+card businesses, about 80 branches and a mobile banking app used by
+about 600,000 customers. Its regulator is the Central Bank of the UAE
+(CBUAE). This lab does not test CBUAE rules; Session 07 covers the
+regulatory landscape, and nothing in this lab is legal advice.</p>
+<p>You are a new analyst in the bank's information security risk team,
+which is a second-line role reporting to the Chief Risk Officer (CRO).
+The CRO has asked you to prepare the first eight entries of a refreshed
+information security risk register for next month's board risk
+committee. The committee wants to see, for each risk: a clear statement,
+the owner, inherent and residual ratings with reasons, whether the risk
+is within appetite, the treatment decision, and how the bank will know
+whether the risk is getting worse.</p>
+<p>You have:</p>
+<ul>
+<li><strong><code>S05-gmb-risk-scenarios.csv</code></strong>: eight
+short scenario notes (SC01–SC08) gathered from interviews with business
+and IT managers, with the existing controls, the evidence that they
+operate, the data available for indicators and the manager accountable
+for each area.</li>
+<li><strong><code>S05-rating-criteria.csv</code></strong>: the bank's
+likelihood and impact scales, the level bands, the Severe-impact rule,
+the appetite rules for each level and the review frequencies. These are
+the same course criteria used in Lesson S05-L02.</li>
+<li><strong><code>S05-risk-register-template.csv</code></strong>: the
+register, with one row per scenario (R-01 for SC01, and so on) and the
+course fields from Lesson S05-L05.</li>
+</ul>
+<p>Two facts from earlier sessions also apply:</p>
+<ul>
+<li>The board has a <strong>low appetite for risks that could lead to
+customers' personal data being disclosed without
+authorisation</strong>.</li>
+<li>The bank's metrics pack sets a tolerance: if more than
+<strong>5%</strong> of critical vulnerabilities on internet-facing
+systems remain unpatched after <strong>14 days</strong>, the CISO
+escalates to the risk committee. Customer-facing digital channels must
+be available <strong>99.5%</strong> of the time each month; below
+<strong>99.0%</strong> is escalated to the risk committee.</li>
+</ul>
+<p>All figures in the scenarios are illustrative values for the
+fictional bank.</p>
+<h2 id="instructions">Instructions</h2>
+<p>Work in the register template, one row per risk. You can use a
+spreadsheet, but save and submit as text (CSV or a table pasted into the
+practical). Keep each cell short: one or two sentences.</p>
+<h3 id="part-a-statements-and-owners-about-10-minutes">Part A:
+statements and owners (about 10 minutes)</h3>
+<ol type="1">
+<li>For each scenario, write one well-formed risk statement in the
+course template: "Because <cause>, <event> could happen, leading to
+<consequence for an objective>." If a scenario contains more than one
+risk, write the most serious and note the others in
+<code>status</code>.</li>
+<li>Fill in <code>risk_category</code> (for example fraud, cyber attack,
+third party, availability, data protection, access control),
+<code>objective_affected</code> and <code>risk_owner</code>. The owner
+must be a named role with the accountability and authority to manage the
+risk, not a team, a committee or the second line.</li>
+<li>Fill in <code>existing_controls</code> and, in
+<code>control_evidence</code>, whether each control operates and how you
+know.</li>
+</ol>
+<h3 id="part-b-rate-the-risks-about-20-minutes">Part B: rate the risks
+(about 20 minutes)</h3>
+<ol type="1">
+<li>Rate <strong>inherent</strong> likelihood and impact (1–5) for each
+risk, imagining that the existing controls were absent. Calculate the
+score and look up the level, applying the Severe-impact rule.</li>
+<li>Rate <strong>residual</strong> likelihood and impact, counting only
+controls with evidence that they operate. Calculate the score and
+level.</li>
+<li>In <code>rating_rationale</code>, write one or two lines starting
+"because" that explain the residual ratings: which controls you counted,
+which you did not, and why.</li>
+<li>In <code>within_appetite</code>, write Yes or No using the appetite
+rules.</li>
+</ol>
+<h3 id="part-c-treatment-about-20-minutes">Part C: treatment (about 20
+minutes)</h3>
+<ol type="1">
+<li>For <strong>every</strong> risk, choose
+<code>treatment_option</code>: Modify, Avoid, Share or Retain, or a
+combination (for example "Modify + Share").</li>
+<li>In <code>treatment_justification</code>, use the Lesson S05-L04
+format in brief: why this option, why not the main alternative, and what
+residual remains.</li>
+<li>For every risk whose residual level is <strong>High or
+Critical</strong>, complete the treatment plan:
+<code>treatment_actions</code>, <code>action_owner</code>,
+<code>due_date</code> and the target rating
+(<code>target_likelihood</code>, <code>target_impact</code>,
+<code>target_level</code>).</li>
+<li>For every risk you retain, fill in <code>accepted_by_until</code>
+with the role entitled to accept it under the appetite rules and an
+expiry date. For a risk you avoid, explain in <code>status</code> what
+must stop or not start.</li>
+</ol>
+<h3 id="part-d-key-risk-indicators-about-10-minutes">Part D: key risk
+indicators (about 10 minutes)</h3>
+<p>For the <strong>three highest-rated residual risks that you are not
+avoiding</strong>, define one KRI each: <code>kri</code> (what is
+measured), <code>kri_thresholds</code> (green, amber and red), and
+<code>kri_source_frequency</code> (where the data comes from and how
+often). Prefer leading indicators, use the data the scenarios say is
+available, and set thresholds from a tolerance where one exists.</p>
+<h3 id="part-e-summary-for-the-risk-committee-about-5-minutes">Part E:
+summary for the risk committee (about 5 minutes)</h3>
+<p>Write a short cover note of no more than 150 words for the CRO: the
+top three risks by residual level, any risk where the current register
+is wrong (look carefully at SC05), the decisions the committee must take
+(acceptances it must approve, risks to avoid), and one KRI the committee
+should watch.</p>
+<h3 id="peer-check-in-class-about-5-minutes">Peer check (in class, about
+5 minutes)</h3>
+<p>Swap registers with a neighbour. Pick two risks and check: is the
+statement well formed, is the owner right, does the residual rating
+count only operating controls, and does the justification say why not
+the alternatives? Note one improvement for each other.</p>
+<h2 id="deliverable-checklist">Deliverable checklist</h2>
+<p>Submit everything as text in the <strong>Lab 05 deliverable</strong>
+practical.</p>
+<ul>
+<li>Eight register rows (R-01 to R-08), each with a well-formed risk
+statement, category, objective, a named risk owner and existing controls
+with evidence.</li>
+<li>Inherent and residual likelihood, impact, score and level for every
+risk, consistent with the bank's matrix and the Severe-impact rule.</li>
+<li>A rating rationale for every residual rating that names the controls
+counted and not counted.</li>
+<li>"Within appetite" answered for every risk according to the appetite
+rules.</li>
+<li>A treatment option and justification for every risk; a treatment
+plan with actions, owners, due dates and target rating for every High or
+Critical residual risk.</li>
+<li>An acceptance by the correct role, with an expiry date, for every
+retained risk.</li>
+<li>Three KRIs with green, amber and red thresholds, a source and a
+frequency.</li>
+<li>A cover note of no more than 150 words for the CRO.</li>
+<li>Only the fictional bank used; no real employer names, systems or
+data.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>NIST SP 800-30 Rev. 1 <em>Guide for Conducting Risk
+Assessments</em>, September 2012, National Institute of Standards and
+Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/30/r1/final">https://csrc.nist.gov/pubs/sp/800/30/r1/final</a></li>
+<li>NIST IR 8286r1 <em>Integrating Cybersecurity and Enterprise Risk
+Management (ERM)</em>, December 2025, National Institute of Standards
+and Technology: <a
+href="https://doi.org/10.6028/NIST.IR.8286r1">https://doi.org/10.6028/NIST.IR.8286r1</a></li>
+<li>Lessons S05-L02 (rating), S05-L04 (treatment) and S05-L05 (KRIs and
+the register) in this session, and Lesson S04-L05 (risk statements) in
+Session 04.</li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S05-L05.html">← S05-L05 — Key risk indicators and the risk register</a><a href="S06-L01.html">S06-L01 — What controls do: types and categories →</a></nav></main></body></html>

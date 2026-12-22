@@ -1,0 +1,40 @@
+Lab 03 deliverable — Acceptable Use Policy for Al Noor Health
+
+Complete Lab 03 (see the lab lesson in this session) using S03-aup-template.txt and S03-exception-request-form.txt, then copy this structure into your answer and fill in every part. Use only the fictional hospital group in the scenario; do not include real employer names or documents.
+
+1. Cover note (3-5 sentences)
+- What the AUP covers:
+- Existing documents it relies on (by ID):
+- Sections that need legal and HR review:
+
+2. Acceptable Use Policy
+Paste your completed AUP, sections 0-12, with every template prompt removed:
+0. Document control (including change history)
+1. Purpose
+2. Scope
+3. Roles and responsibilities
+4. General principles
+5. Acceptable use rules (grouped by topic; must address all six scenario problems)
+6. Personal use
+7. Monitoring and privacy
+8. Reporting
+9. Exceptions
+10. Compliance and consequences
+11. Related documents and definitions
+12. Acknowledgement
+
+3. Exception request (Part B)
+Paste your completed exception request form (Parts 1-3) for the on-call cardiologist's request.
+
+4. Self-review (Part C)
+For each check, write Met or Fixed; for each Fixed, one line on what you changed.
+1. Right level (settings and steps in standards and procedures):
+2. Scope covers all users, information, systems, devices and locations:
+3. Document control complete:
+4. Rules use must / must not / may; no vague words:
+5. Rules can be followed with existing tools:
+6. Readable in about ten minutes; terms defined:
+7. Nothing copied that does not apply:
+8. No conflicts; legal and HR review marked:
+9. Exception route and proportionate consequences:
+10. Communication, acknowledgement and next review planned:

@@ -1,0 +1,431 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S07-L05 — GCC sector rules: PCI DSS, CBUAE, ADHICS, UAE IA and NCA ECC | GRC 101</title><meta name="description" content="Session 07: Compliance &amp; Regulatory Landscape"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/07-compliance-regulatory-landscape/S07-L05-gcc-sector-rules-pci-dss-cbuae-adhics-uae-ia-and-nca-ecc.md">View on GitHub</a></div></div><main><p class="ses">Session 07: Compliance &amp; Regulatory Landscape</p><h1>S07-L05 — GCC sector rules: PCI DSS, CBUAE, ADHICS, UAE IA and NCA ECC</h1><h2 id="overview">Overview</h2>
+<p>Data protection law is only part of the picture. Banks, hospitals,
+government bodies and anyone who takes card payments in the Gulf also
+face sector rules, set by regulators or by industry. This lesson
+introduces five you will meet in GCC GRC work. For each one you learn
+what it is, who it applies to, what it broadly requires, and how it is
+enforced. You do not need requirement-level detail at this stage, but
+you do need to recognise each rule and know where to find it.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S07-O3</strong> Identify GCC sector rules: PCI DSS,
+CBUAE, ADHICS, UAE IA Regulation, NCA ECC</li>
+<li><strong>GRC101-S07-O5</strong> Distinguish a legal obligation from a
+voluntary framework</li>
+</ul>
+<h2 id="1-reading-a-sector-rule-in-five-questions">1. Reading a sector
+rule in five questions</h2>
+<p>Use the same five questions for every rule, and record the answers in
+the obligations register:</p>
+<ol type="1">
+<li><strong>What is it?</strong> Full title, version and date.</li>
+<li><strong>Who issued it?</strong> And under what power: a law, a
+regulator's mandate or an industry agreement (Lesson S07-L01).</li>
+<li><strong>Who does it apply to?</strong> Its stated scope, and any
+categories or tiers.</li>
+<li><strong>What does it broadly require?</strong> Its main areas or
+domains, not every requirement.</li>
+<li><strong>How is it enforced?</strong> Regulatory supervision and
+sanctions, contract terms, or assessment and certification.</li>
+</ol>
+<p>The table at the end of this lesson puts the five rules side by side
+using these questions.</p>
+<h2 id="2-pci-dss-v401-card-payments">2. PCI DSS v4.0.1 (card
+payments)</h2>
+<p><strong>What it is.</strong> The <strong>Payment Card Industry Data
+Security Standard (PCI DSS)</strong> is the card industry's security
+standard for protecting payment account data, published by the PCI
+Security Standards Council. The current version is v4.0.1, published in
+June 2024. It added no new requirements; it clarified v4.0, which was
+retired on 31 December 2024. Requirements that v4.0 had marked as
+future-dated became effective on 31 March 2025.</p>
+<p><strong>Who it applies to.</strong> In the Council's words, "Entities
+that store, process, or transmit cardholder data (CHD) and/or sensitive
+authentication data (SAD) or could impact the security of the cardholder
+data environment (CDE)", including merchants, processors, acquirers,
+issuers and service providers. The <strong>cardholder data environment
+(CDE)</strong> is the people, processes and technology that store,
+process or transmit card data, together with the systems that could
+affect their security. Reducing the size of the CDE, for example by
+segmenting networks or using a payment provider's hosted page, reduces
+how much of the organisation PCI DSS reaches.</p>
+<p><strong>What it broadly requires.</strong> In the Council's words,
+PCI DSS "provides a baseline of technical and operational requirements
+designed to protect payment account data". The requirements are grouped
+under a small number of goals; read the standard itself for its
+structure and detail.</p>
+<p><strong>How it is enforced.</strong> By contract, not by law. The
+Council says that whether an entity must comply or validate compliance
+"is at the discretion of organizations that manage compliance programs,
+such as a payment brand, acquirer, or other entity". A UAE hospital
+pharmacy that accepts cards meets PCI DSS because its merchant agreement
+requires it; Gulf Meridian Bank meets it as a card issuer under its
+agreements with the card schemes.</p>
+<h2 id="3-cbuae-regulations-uae-banks-and-financial-institutions">3.
+CBUAE regulations (UAE banks and financial institutions)</h2>
+<p><strong>What it is.</strong> The Central Bank of the UAE (CBUAE)
+regulates banks and other financial institutions. It issues regulations
+and accompanying standards, published in the CBUAE Rulebook, which shows
+each instrument's number, effective date and status (in force or
+repealed). The 2026 Operational Risk Management Regulation, for example,
+is issued under Federal Decree-Law No. (6) of 2025 regarding the Central
+Bank. A <strong>licensed financial institution (LFI)</strong> is a bank
+or other financial firm licensed and supervised by the CBUAE; many CBUAE
+regulations use this term to define their scope.</p>
+<p>Three CBUAE regulations matter most for this course:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Regulation</th>
+<th>Number and effective date</th>
+<th>Applies to</th>
+<th>What it broadly requires</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Outsourcing Regulation for Banks (with Standards)</td>
+<td>C 14/2021, effective 15 July 2021</td>
+<td>"all Banks operating in the UAE"</td>
+<td>Banks stay "fully responsible for the risks arising from any process
+or activity they outsource"; a board-approved materiality policy; an
+outsourcing register (a record of the bank's outsourcing arrangements
+with key details such as the service, provider, criticality, location
+and contract dates; Session 08); data protection terms and CBUAE access
+rights in contracts; customer confidential data kept in the UAE unless
+approved; prior non-objection from the CBUAE before outsourcing a
+material activity</td>
+</tr>
+<tr class="even">
+<td>Consumer Protection Regulation (with Standards)</td>
+<td>C 8/2020, effective 25 December 2020</td>
+<td>Licensed financial institutions</td>
+<td>Fair treatment of consumers; Article 6 on protection of consumer
+data and assets, including a data management and protection function and
+notifying the CBUAE of significant consumer data breaches</td>
+</tr>
+<tr class="odd">
+<td>Operational Risk Management Regulation</td>
+<td>C 1/2026, effective 14 September 2026</td>
+<td>"all Licensed Financial Institutions that are juridical
+persons"</td>
+<td>An operational risk and operational resilience framework, including
+ICT and cybersecurity management, incident management, business
+continuity and third-party risk management (managing the risks that come
+from using suppliers and other third parties; Session 08 covers both);
+notifying the CBUAE within 4 hours of events significantly affecting
+critical operations, a summary within 24 hours, and within 72 hours of
+any high-risk incident</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 2026 regulation replaces the 2018 Operational Risk Regulation
+(Circular 163/2018), which the Rulebook now shows as repealed. This is
+an example of why horizon scanning matters (Lesson S07-L02).</p>
+<p><strong>How it is enforced.</strong> These are legal obligations. The
+regulations provide for supervisory action and administrative and
+financial sanctions, which can include fines and action against senior
+management or board members.</p>
+<h2 id="4-adhics-v2-abu-dhabi-health-sector">4. ADHICS V2 (Abu Dhabi
+health sector)</h2>
+<p><strong>What it is.</strong> The <strong>Abu Dhabi Healthcare
+Information and Cyber Security Standard (ADHICS)</strong> is the
+Department of Health – Abu Dhabi's mandatory information and cyber
+security standard for entities in the emirate's health sector. Version 2
+(reference DOH/SD/ICSO/ADHICS/V2/2024) was published in May 2024 and
+took effect in August 2024. It replaced ADHICS V0.9 (2019) and two
+earlier DoH standards on medical device security and patient data
+privacy.</p>
+<p><strong>Who it applies to.</strong> "Any entity Including but not
+limited to, Healthcare Facility, Payer, Healthcare Technology and
+Service Provider in the Emirate of Abu Dhabi that generate, access,
+store, use, process and/or transmit health information."</p>
+<p><strong>What it broadly requires.</strong> Section A sets governance
+and programme requirements, including a compliance register of
+applicable laws and circulars and an annual audit programme. Section B
+sets controls in 11 domains:</p>
+<div class="t"><table>
+<tbody>
+<tr class="odd">
+<td>1 Human Resource Security</td>
+<td>5 Communications and Operations Management</td>
+<td>9 Information Systems Acquisition, Development, and Maintenance</td>
+</tr>
+<tr class="even">
+<td>2 Asset Management</td>
+<td>6 Data Privacy and Protection</td>
+<td>10 Information Security Incident Management</td>
+</tr>
+<tr class="odd">
+<td>3 Physical and Environmental Security</td>
+<td>7 Cloud Security</td>
+<td>11 Information Systems Continuity Management</td>
+</tr>
+<tr class="even">
+<td>4 Access Control</td>
+<td>8 Third Party Security</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Controls are graded <strong>Basic</strong> (always applicable),
+<strong>Transitional</strong> and <strong>Advanced</strong>, with the
+applicable grade depending on the type and size of entity, for example
+hospital bed capacity. A separate <strong>Service Provider</strong>
+category applies to healthcare technology and service providers such as
+EMR, medical device and app providers.</p>
+<p><strong>How it is enforced.</strong> By the health sector regulator.
+Entities submit compliance status to DoH as part of periodic compliance
+reporting. For an Abu Dhabi hospital group such as Al Noor Health,
+ADHICS is a mandatory requirement of its health sector regulator: a
+legal obligation. For a software company that sells an EMR to Al Noor,
+the Service Provider controls apply because the standard names such
+providers, and Al Noor will also put them in the contract.</p>
+<h2
+id="5-national-control-standards-uae-information-assurance-and-nca-ecc">5.
+National control standards: UAE Information Assurance and NCA ECC</h2>
+<p>The last two rules are national control sets for government bodies
+and critical infrastructure: one in the UAE, one in Saudi Arabia.</p>
+<h3
+id="uae-information-assurance-the-regulation-v11-and-the-standard-v21">UAE
+Information Assurance: the Regulation v1.1 and the Standard v2.1</h3>
+<p><strong>What it is.</strong> The <strong>UAE IA Regulation</strong>
+v1.1 (March 2020) was developed by the Telecommunications Regulatory
+Authority, now the Telecommunications and Digital Government Regulatory
+Authority (TDRA), "to provide requirements to raise the minimum level of
+protection of information assets and supporting systems across all
+entities in the UAE". It provides management and technical information
+security controls, a risk-based approach and phased implementation.</p>
+<p>The UAE Cyber Security Council has since revised it. The <strong>UAE
+Information Assurance Standard</strong>, Version 2.1, November 2025, is
+the Council's national control standard for government entities and
+critical information infrastructure. Its foreword says: "We have revised
+the UAE IA standard". It is organised into six management control
+families (M1 Strategy and Planning to M6 Performance Evaluation and
+Improvement, including M5 Compliance) and nine technical families (T1
+Information Asset Management to T9 Information Systems Continuity
+Management). Which version an organisation is assessed against is a
+question to confirm with its regulator or sector lead; the course refers
+to both.</p>
+<p><strong>Who it applies to.</strong> The Standard v2.1 applies to
+"Ministries &amp; Federal Authorities and Non-Government Critical
+Information Infrastructure (CII) Entities". <strong>Critical information
+infrastructure (CII)</strong> is the information and communication
+systems whose disruption would seriously affect national security, the
+economy, public health or safety, as designated by the national
+authorities. Where an emirate runs its own CII protection programme, the
+emirate's lead body handles applicability, enforcement and monitoring
+for emirate entities.</p>
+<p><strong>What it broadly requires.</strong> Controls are either
+"Always Applicable" or applicable based on the entity's risk assessment;
+any exclusion of a risk-based control must be justified and the risk
+accepted by accountable people. Controls carry priorities from P1 to P4
+to phase implementation.</p>
+<p><strong>How it is enforced.</strong> For entities in scope, by the
+national or emirate authority through compliance assessment. The UAE IA
+controls are also used as a reference by other regulators: ADHICS V2's
+control summary maps its controls to UAE IA Regulation references, and
+the CBUAE Outsourcing Regulation refers to "nationally recognised
+information assurance standards in the UAE" in outsourcing
+contracts.</p>
+<h3 id="nca-ecc-22024-saudi-arabia">NCA ECC-2:2024 (Saudi Arabia)</h3>
+<p><strong>What it is.</strong> The <strong>Essential Cybersecurity
+Controls (ECC)</strong> are Saudi Arabia's National Cybersecurity
+Authority's minimum cybersecurity controls for national entities. The
+current version, ECC-2:2024, updated ECC-1:2018. It consists of 4 main
+domains, 28 subdomains, 108 main controls and 92 subcontrols. The four
+main domains are:</p>
+<ol type="1">
+<li>Cybersecurity Governance</li>
+<li>Cybersecurity Defense</li>
+<li>Cybersecurity Resilience</li>
+<li>Third-Party and Cloud Computing Cybersecurity</li>
+</ol>
+<p>The 2018 edition's fifth domain, on industrial control systems, was
+removed and moved to the NCA's separate operational technology
+controls.</p>
+<p><strong>Who it applies to.</strong> "Government agencies in the
+Kingdom of Saudi Arabia (including ministries, authorities,
+establishments and others) and their affiliated companies and entities
+(inside and outside the kingdom), as well as all private sector entities
+owning, operating, or hosting Critical National Infrastructures (CNIs)".
+The NCA "strongly encourages" other entities to use them.</p>
+<p><strong>What it broadly requires.</strong> The four domains above,
+covering strategy, policies, roles, risk management, compliance and
+audit; asset, identity, network, data and cryptography controls, backup,
+vulnerability management, logging, incident and threat management, and
+physical and web application security; the cybersecurity aspects of
+business continuity; and third-party and cloud security.</p>
+<p><strong>How it is enforced.</strong> Entities in scope must comply
+under the NCA's statute; the NCA evaluates compliance through
+self-assessment, compliance tool reports and field audits. A supplier to
+a Saudi government agency usually meets ECC requirements through its
+contract: subdomain 4-1 requires covered entities to obligate third
+parties to apply their cybersecurity requirements, and requires that
+managed-service monitoring centres using remote access are fully located
+in the Kingdom.</p>
+<h2 id="6-the-five-rules-side-by-side">6. The five rules side by
+side</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th>Issued by</th>
+<th>Applies to</th>
+<th>Binding mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>PCI DSS v4.0.1</td>
+<td>PCI Security Standards Council (industry body)</td>
+<td>Anyone who stores, processes or transmits card data, or can affect
+its security</td>
+<td>Contract with card schemes or acquirer</td>
+</tr>
+<tr class="even">
+<td>CBUAE regulations</td>
+<td>Central Bank of the UAE</td>
+<td>UAE banks and licensed financial institutions (scope varies by
+regulation)</td>
+<td>Law and regulation</td>
+</tr>
+<tr class="odd">
+<td>ADHICS V2</td>
+<td>Department of Health – Abu Dhabi</td>
+<td>Health sector entities and healthcare technology providers in Abu
+Dhabi</td>
+<td>Health regulator's mandatory standard; also contract terms for
+suppliers</td>
+</tr>
+<tr class="even">
+<td>UAE IA Regulation v1.1 / Standard v2.1</td>
+<td>TDRA (v1.1); UAE Cyber Security Council (v2.1)</td>
+<td>Federal entities and designated CII (emirate programmes for emirate
+entities)</td>
+<td>National regulation or standard for entities in scope; used as a
+reference by other regulators</td>
+</tr>
+<tr class="odd">
+<td>NCA ECC-2:2024</td>
+<td>National Cybersecurity Authority, Saudi Arabia</td>
+<td>Saudi government agencies and affiliates; private owners and
+operators of CNI</td>
+<td>Law for entities in scope; contract for their third parties</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two patterns from Lesson S07-L01 appear again. First, the same rule
+can be a legal obligation for one organisation and a contractual one for
+another. Second, a rule that does not apply to you can still be a useful
+reference: many organisations outside the ECC's scope use it as a
+benchmark.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank plans to move its customer-complaints system to a
+software-as-a-service provider whose data centre is in Ireland. The
+system will hold customer names, account numbers, complaint details and,
+in some complaints, full card numbers typed in by customers. The project
+sponsor wants to sign next month and says: "It's only complaints, not
+core banking, so there's nothing to approve."</p>
+<ol type="1">
+<li>Which CBUAE regulations from this lesson are engaged by this plan?
+For each, name one point the compliance function should check.</li>
+<li>Why is PCI DSS relevant, and what design change could reduce how
+much of the new system it reaches?</li>
+<li>Is any of the obligations you identified voluntary? Explain using
+the binding mechanism of each.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Who enforces PCI DSS compliance, and how?</li>
+</ol>
+<p>Answer: Not the PCI Security Standards Council and not a government.
+Payment brands, acquirers and similar organisations that run compliance
+programmes require it through their contracts, so it is enforced by
+contract.</p>
+<ol start="2" type="1">
+<li>An Abu Dhabi company sells an EMR system to hospitals in the
+emirate. Does ADHICS V2 concern it, even though it is not a
+hospital?</li>
+</ol>
+<p>Answer: Yes. ADHICS applies to healthcare technology and service
+providers that handle health information in Abu Dhabi, and it has a
+Service Provider control category that names EMR providers. Its hospital
+customers are also likely to put the requirements in their
+contracts.</p>
+<ol start="3" type="1">
+<li>Name the four main domains of NCA ECC-2:2024.</li>
+</ol>
+<p>Answer: Cybersecurity Governance, Cybersecurity Defense,
+Cybersecurity Resilience, and Third-Party and Cloud Computing
+Cybersecurity.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Abu Dhabi Healthcare Information and Cyber Security Standard
+(ADHICS)</strong> — The Department of Health – Abu Dhabi's mandatory
+information and cyber security standard for entities in the emirate's
+health sector; the current version is V2 (2024).</li>
+<li><strong>Cardholder data environment (CDE)</strong> — The people,
+processes and technology that store, process or transmit card data,
+together with the systems that could affect their security.</li>
+<li><strong>Critical information infrastructure (CII)</strong> — The
+information and communication systems whose disruption would seriously
+affect national security, the economy, public health or safety, as
+designated by the national authorities.</li>
+<li><strong>Essential Cybersecurity Controls (ECC)</strong> — Saudi
+Arabia's National Cybersecurity Authority's minimum cybersecurity
+controls for national entities; the current version is ECC-2:2024.</li>
+<li><strong>Licensed financial institution (LFI)</strong> — A bank or
+other financial firm licensed and supervised by the Central Bank of the
+UAE.</li>
+<li><strong>Payment Card Industry Data Security Standard (PCI
+DSS)</strong> — The card industry's security standard for protecting
+payment account data, published by the PCI Security Standards Council;
+the current version is v4.0.1.</li>
+<li><strong>UAE Information Assurance Standard</strong> — The UAE Cyber
+Security Council's national control standard for government entities and
+critical information infrastructure; Version 2.1 (November 2025) revises
+the UAE IA Regulation v1.1 (2020).</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Read every sector rule with five questions: what it is, who issued
+it, who it applies to, what it broadly requires and how it is
+enforced.</li>
+<li>PCI DSS v4.0.1 binds by contract; CBUAE regulations, ADHICS V2, the
+UAE IA Regulation and Standard, and NCA ECC-2:2024 bind by law or
+regulation for the entities in their scope.</li>
+<li>The CBUAE Operational Risk Management Regulation (C 1/2026) took
+effect on 14 September 2026, with incident notification clocks of 4, 24
+and 72 hours.</li>
+<li>The same rule can be a legal obligation for one organisation and a
+contract term for its suppliers.</li>
+<li><strong>Practical takeaway:</strong> for each sector rule in your
+register, record its version and effective date, and check the official
+source for a newer one before each annual review.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>PCI DSS (overview and applicability), PCI Security Standards
+Council: <a
+href="https://www.pcisecuritystandards.org/standards/pci-dss/">https://www.pcisecuritystandards.org/standards/pci-dss/</a></li>
+<li>"Just Published: PCI DSS v4.0.1", PCI Security Standards Council
+blog, 11 June 2024: <a
+href="https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1">https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1</a></li>
+<li>Outsourcing Regulation for Banks, C 14/2021, CBUAE Rulebook: <a
+href="https://rulebook.centralbank.ae/en/rulebook/outsourcing-regulation-banks">https://rulebook.centralbank.ae/en/rulebook/outsourcing-regulation-banks</a></li>
+<li>Consumer Protection Regulation, C 8/2020, CBUAE Rulebook: <a
+href="https://rulebook.centralbank.ae/en/rulebook/consumer-protection-regulation">https://rulebook.centralbank.ae/en/rulebook/consumer-protection-regulation</a></li>
+<li>Operational Risk Management Regulation, C 1/2026, CBUAE Rulebook: <a
+href="https://rulebook.centralbank.ae/en/rulebook/operational-risk-management-regulation">https://rulebook.centralbank.ae/en/rulebook/operational-risk-management-regulation</a></li>
+<li>Abu Dhabi Healthcare Information and Cyber Security Standard
+(ADHICS), Version 2, May 2024, Department of Health – Abu Dhabi: <a
+href="https://www.doh.gov.ae/-/media/78A323607B4C4ACAA58D0C9ACCFB3D59.ashx">https://www.doh.gov.ae/-/media/78A323607B4C4ACAA58D0C9ACCFB3D59.ashx</a></li>
+<li>UAE Information Assurance Standard, Version 2.1, November 2025, UAE
+Cyber Security Council: <a
+href="https://csc.gov.ae/en/w/uae-information-assurance-standard">https://csc.gov.ae/en/w/uae-information-assurance-standard</a></li>
+<li>Essential Cybersecurity Controls (ECC-2:2024), National
+Cybersecurity Authority (Saudi Arabia): <a
+href="https://nca.gov.sa/en/regulatory-documents/controls-list/ecc">https://nca.gov.sa/en/regulatory-documents/controls-list/ecc</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S07-L04.html">← S07-L04 — The UAE Personal Data Protection Law (PDPL)</a><a href="S07-L06.html">S07-L06 — Building a cross-framework obligation map →</a></nav></main></body></html>

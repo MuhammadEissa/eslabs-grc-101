@@ -1,0 +1,483 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S05-L02 — Rating risk with a likelihood × impact matrix | GRC 101</title><meta name="description" content="Session 05: Risk Assessment &amp; Treatment"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/05-risk-assessment-treatment/S05-L02-rating-risk-with-a-likelihood-impact-matrix.md">View on GitHub</a></div></div><main><p class="ses">Session 05: Risk Assessment &amp; Treatment</p><h1>S05-L02 — Rating risk with a likelihood × impact matrix</h1><h2 id="overview">Overview</h2>
+<p>Most risk registers in the GCC, and around the world, rate risks on a
+grid of likelihood against impact. The grid looks simple, and that is
+the danger: without defined scales and clear rules, two people will rate
+the same risk differently and the colours on the heat map will mean
+nothing. This lesson shows you how a well-built matrix works, gives you
+the course's 5 × 5 scales for Gulf Meridian Bank, and walks through
+rating a risk from inherent to residual, with a rationale someone else
+could check.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S05-O2</strong> Rate risks qualitatively with a
+likelihood × impact matrix</li>
+</ul>
+<h2 id="1-scales-before-ratings">1. Scales before ratings</h2>
+<p>Session 04 taught that risk is rated by two judgements, likelihood
+and consequence, and that the <strong>risk criteria</strong> must be set
+before anything is rated. A rating matrix is the most common way of
+writing those criteria down.</p>
+<p>NIST SP 800-30 Rev. 1 describes the choices:</p>
+<ul>
+<li><strong>Qualitative risk analysis</strong> is rating risks with
+defined word categories, such as low, medium and high, rather than
+numbers. NIST notes that this kind of assessment "supports communicating
+risk results to decision makers", but warns that unless each value is
+clearly defined, "different experts relying on their individual
+experiences could produce significantly different assessment
+results".</li>
+<li><strong>Semi-quantitative risk analysis</strong> is rating risks
+with numbered scales or bins, such as 1–5, whose numbers rank risks but
+do not measure money or probability. NIST describes these as using
+"bins, scales, or representative numbers whose values and meanings are
+not maintained in other contexts".</li>
+<li><strong>Quantitative risk analysis</strong>, covered in Lesson
+S05-L03, estimates risk in numbers that keep their meaning outside the
+assessment, such as money per year.</li>
+</ul>
+<p>Most organisations use a 5 × 5 matrix with numbers (1–5) and words
+(Rare to Almost certain). Strictly, that is semi-quantitative, but it is
+usually called qualitative, because the numbers are labels for defined
+categories, not measurements.</p>
+<p>Whatever you call it, the rule is the same: <strong>each level must
+be defined well enough that two assessors would pick the same
+one</strong>.</p>
+<h2 id="2-the-course-scales-for-gulf-meridian-bank">2. The course scales
+for Gulf Meridian Bank</h2>
+<p>The scales below are this course's illustrative risk criteria for
+Gulf Meridian Bank, the fictional UAE bank used throughout. They are not
+taken from any standard or regulator. You will use them in the lab.</p>
+<h3 id="likelihood-over-the-next-12-months">Likelihood (over the next 12
+months)</h3>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Rating</th>
+<th>Label</th>
+<th>Description</th>
+<th>Frequency guide</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Rare</td>
+<td>Could happen only in exceptional circumstances</td>
+<td>Less than once in 10 years</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Unlikely</td>
+<td>Could happen, but not expected</td>
+<td>Once in 5 to 10 years</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Possible</td>
+<td>Might well happen</td>
+<td>Once in 1 to 5 years</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Likely</td>
+<td>Expected to happen</td>
+<td>About once a year</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Almost certain</td>
+<td>Expected to happen several times</td>
+<td>Several times a year</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="impact-use-the-highest-area-that-applies">Impact (use the
+highest area that applies)</h3>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Rating</th>
+<th>Label</th>
+<th>Financial loss</th>
+<th>Customers</th>
+<th>Regulatory and legal</th>
+<th>Operations</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Minimal</td>
+<td>Below AED 1 million</td>
+<td>No noticeable effect</td>
+<td>No reportable matter</td>
+<td>Disruption under 1 hour, no customer effect</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Minor</td>
+<td>AED 1–5 million</td>
+<td>A few customers affected, put right quickly</td>
+<td>Minor reportable matter, no regulatory action</td>
+<td>A key service down for 1–4 hours</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Moderate</td>
+<td>AED 5–25 million</td>
+<td>Hundreds of customers affected, or local media coverage</td>
+<td>Regulator asks for explanations or opens an inquiry</td>
+<td>A key service down for 4–12 hours</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Major</td>
+<td>AED 25–100 million</td>
+<td>Thousands of customers affected, or national media coverage</td>
+<td>Regulatory sanction or fine</td>
+<td>A key service down for 12–48 hours</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Severe</td>
+<td>Above AED 100 million</td>
+<td>Large-scale customer harm and sustained national coverage</td>
+<td>Severe sanction or action affecting the bank's licence</td>
+<td>A key service down for more than 48 hours</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two points about these scales:</p>
+<ul>
+<li><strong>Impact has several areas.</strong> A risk that costs little
+money but exposes thousands of customers' data is still a 4. Rate each
+area that applies and use the highest. This stops financial impact from
+hiding everything else.</li>
+<li><strong>The top of the scale links to capacity.</strong> In Session
+04's exercise, the bank's finance paper said it could run without its
+payment systems for at most 48 hours. "More than 48 hours" is therefore
+Severe: it is the edge of what the bank could bear.</li>
+</ul>
+<h2 id="3-the-matrix-and-its-rules">3. The matrix and its rules</h2>
+<p>The <strong>risk matrix</strong> is a grid that combines a likelihood
+rating and an impact rating into a level of risk, using rules set in the
+organisation's risk criteria. Gulf Meridian Bank's matrix multiplies the
+two ratings to give a <strong>risk score</strong>, the number produced
+by combining likelihood and impact ratings on numbered scales, used to
+sort and band risks, not as a measure of money.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Likelihood ↓ / Impact →</th>
+<th>1 Minimal</th>
+<th>2 Minor</th>
+<th>3 Moderate</th>
+<th>4 Major</th>
+<th>5 Severe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>5 Almost certain</strong></td>
+<td>5 Medium</td>
+<td>10 High</td>
+<td>15 High</td>
+<td>20 Critical</td>
+<td>25 Critical</td>
+</tr>
+<tr class="even">
+<td><strong>4 Likely</strong></td>
+<td>4 Low</td>
+<td>8 Medium</td>
+<td>12 High</td>
+<td>16 High</td>
+<td>20 Critical</td>
+</tr>
+<tr class="odd">
+<td><strong>3 Possible</strong></td>
+<td>3 Low</td>
+<td>6 Medium</td>
+<td>9 Medium</td>
+<td>12 High</td>
+<td>15 High</td>
+</tr>
+<tr class="even">
+<td><strong>2 Unlikely</strong></td>
+<td>2 Low</td>
+<td>4 Low</td>
+<td>6 Medium</td>
+<td>8 Medium</td>
+<td>10 High</td>
+</tr>
+<tr class="odd">
+<td><strong>1 Rare</strong></td>
+<td>1 Low</td>
+<td>2 Low</td>
+<td>3 Low</td>
+<td>4 Low</td>
+<td>5 High (rule)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The bands are: <strong>Low</strong> 1–4, <strong>Medium</strong> 5–9,
+<strong>High</strong> 10–16, <strong>Critical</strong> 20–25, with one
+override: <strong>an impact of 5 (Severe) is never rated below
+High</strong>. Without the override, a rare event that could end the
+bank would score 5 and sit in the same band as a frequent nuisance. The
+board would not accept that, so the criteria say so explicitly.</p>
+<p>The override illustrates a wider point: <strong>a matrix does not
+have to be a multiplication table</strong>. NIST SP 800-30's example
+table (Table I-2) is not symmetric. In it, a Very High likelihood with a
+Very Low impact gives a Very Low risk, while a Very Low likelihood with
+a Very High impact gives a Low risk. Each organisation decides how the
+two judgements combine, writes that down in its criteria, and applies it
+consistently.</p>
+<p>A <strong>heat map</strong> is a risk matrix with risks plotted on it
+and cells coloured by level of risk, used to show many risks at once.
+Plotting each risk twice, at its inherent and residual position with an
+arrow between them, shows the board what the controls are doing.</p>
+<h2 id="4-rating-a-risk-step-by-step">4. Rating a risk, step by
+step</h2>
+<p>Here is one risk from Gulf Meridian Bank's contact centre.</p>
+<blockquote>
+<p>Because contact-centre agents can open any customer's full record
+without recording a reason, an agent could copy customer data and sell
+it to fraudsters, leading to fraud losses for customers, regulatory
+action and loss of trust.</p>
+</blockquote>
+<p><strong>Step 1: check the statement.</strong> It has a cause, an
+uncertain event and consequences linked to objectives (Session 04's five
+tests). You can only rate a risk you can picture.</p>
+<p><strong>Step 2: rate inherent risk.</strong> Inherent risk is the
+level before taking account of existing controls. Imagine no logging, no
+data loss controls and no vetting.</p>
+<ul>
+<li>Likelihood 4 (Likely): about 300 agents with unrestricted access,
+and the bank's fraud team has seen agents at other banks sell customer
+data.</li>
+<li>Impact 4 (Major): thousands of customers' records could be exposed,
+followed by regulatory sanction. Financially it might be Moderate, but
+customers and regulatory are Major, and the highest area counts.</li>
+<li>Score 16: <strong>High</strong>.</li>
+</ul>
+<p><strong>Step 3: list the existing controls, and the evidence that
+they work.</strong></p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>Works?</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Data loss prevention (DLP) tool blocks emails and uploads containing
+customer ID numbers</td>
+<td>Yes: tested last quarter</td>
+<td>Reduces likelihood: the easy routes out are blocked</td>
+</tr>
+<tr class="even">
+<td>Every record view is logged</td>
+<td>Partly: logs exist but nobody reviews them</td>
+<td>Little effect today: nobody would notice</td>
+</tr>
+<tr class="odd">
+<td>Pre-employment vetting of agents</td>
+<td>Yes</td>
+<td>Small effect on likelihood</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step 4: rate residual risk</strong> using only the controls
+that operate. The data loss tool closes the easiest routes, but an agent
+could still photograph the screen.</p>
+<ul>
+<li>Likelihood 3 (Possible). Impact 4 (Major): the controls do not limit
+how much data one agent could take. Score 12:
+<strong>High</strong>.</li>
+</ul>
+<p><strong>Step 5: write the rationale.</strong> NIST SP 800-30 says
+that repeatability improves with "the annotation of assessed values
+(e.g., this value is high because of the following reasons)". For
+example:</p>
+<blockquote>
+<p>Residual likelihood 3: DLP tested and blocking electronic routes;
+screen photography still possible; access logs not reviewed, so misuse
+would go undetected. Impact 4: one agent can view thousands of records;
+regulatory sanction likely.</p>
+</blockquote>
+<p><strong>Step 6: evaluate.</strong> Analysis says "High". Evaluation
+compares this with the criteria: at Gulf Meridian Bank, High is outside
+appetite for customer data risks, so a treatment plan is needed (Lesson
+S05-L04). One obvious candidate is to start reviewing the logs, which
+would turn an existing but idle control into a working one.</p>
+<h2 id="5-common-rating-mistakes">5. Common rating mistakes</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Mistake</th>
+<th>What it looks like</th>
+<th>Better practice</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Undefined scales</td>
+<td>"Likely" means this year to one person and this decade to
+another</td>
+<td>Use the defined scales, with a time frame, every time</td>
+</tr>
+<tr class="even">
+<td>False precision</td>
+<td>"Risk A scores 12, risk B scores 6, so A is twice as bad"</td>
+<td>Scores are labels on ordinal scales; use them to sort and band, not
+to do arithmetic</td>
+</tr>
+<tr class="odd">
+<td>Rating the worst imaginable case</td>
+<td>Every risk becomes "the bank fails"</td>
+<td>Rate the realistic worst case of the scenario as written; if a
+catastrophic scenario is credible, write it as its own risk</td>
+</tr>
+<tr class="even">
+<td>Everything in the middle</td>
+<td>Most risks rated 3 × 3 to avoid argument</td>
+<td>Ask for the evidence behind each rating; challenge clusters when the
+register is reviewed</td>
+</tr>
+<tr class="odd">
+<td>Residual equals inherent minus hope</td>
+<td>Residual rated Low because a control "exists"</td>
+<td>Count only controls with evidence that they operate</td>
+</tr>
+<tr class="even">
+<td>Rating the control, not the risk</td>
+<td>"Firewall: High"</td>
+<td>Rate the scenario; controls change its likelihood or impact</td>
+</tr>
+<tr class="odd">
+<td>One person rates alone</td>
+<td>Ratings reflect one person's memory</td>
+<td>Rate in a short workshop with the risk owner and someone who knows
+the threats</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>calibration session</strong>, a short exercise in which
+assessors rate the same sample risks and discuss the differences until
+they apply the scales the same way, helps: before a big assessment, give
+five sample risks to every assessor, and compare. This is the practical
+meaning of ISO 31000's principle "structured and comprehensive".</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health, the fictional hospital group in Abu Dhabi, uses a 5 ×
+5 matrix similar to the bank's, with an extra impact area for patient
+safety. Two analysts rate the same risk independently:</p>
+<blockquote>
+<p>Because the pharmacy dispensing system runs on a single database
+server with backups that have never been test-restored, a server failure
+could stop dispensing for more than a day, leading to delayed medication
+for inpatients and possible patient harm.</p>
+</blockquote>
+<ul>
+<li>Analyst A rates likelihood 2 (Unlikely: "the server has never
+failed") and impact 5 (Severe: "patients could be harmed"). Residual: 2
+× 5.</li>
+<li>Analyst B rates likelihood 4 (Likely: "hardware fails, and the
+backups are untested") and impact 2 (Minor: "the wards can use paper for
+a while"). Residual: 4 × 2.</li>
+</ul>
+<ol type="1">
+<li>Both scores come to about 10. Does that mean the analysts agree?
+Explain.</li>
+<li>Which elements of each rating would you challenge, and what evidence
+would you ask for?</li>
+<li>What should Al Noor Health change in its process so that this
+disagreement is caught and resolved before the register is
+reported?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Using the Gulf Meridian Bank matrix, what level is a risk with
+likelihood 1 (Rare) and impact 5 (Severe), and why?</li>
+</ol>
+<p>Answer: High. The score is 5, which would normally be Medium, but the
+bank's criteria say an impact of 5 is never rated below High, because a
+rare event that could cause severe harm must be visible to senior
+management.</p>
+<ol start="2" type="1">
+<li>Why is it wrong to say a risk scoring 16 is "twice as risky" as one
+scoring 8?</li>
+</ol>
+<p>Answer: The numbers are labels on ordinal scales with defined
+categories, not measurements. They sort risks into bands; they do not
+show how much more loss one risk could cause than another.</p>
+<ol start="3" type="1">
+<li>A control is listed for a risk but there is no evidence that it has
+operated this year. Should it reduce the residual rating?</li>
+</ol>
+<p>Answer: No. Residual risk should reflect only controls with evidence
+that they operate. Until the control is shown to work, rate the residual
+risk as if it were absent, and record the gap.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Calibration session</strong> — A short exercise in which
+assessors rate the same sample risks and discuss the differences until
+they apply the scales the same way.</li>
+<li><strong>Heat map</strong> — A risk matrix with risks plotted on it
+and cells coloured by level of risk, used to show many risks at
+once.</li>
+<li><strong>Inherent risk</strong> — The level of a risk before taking
+account of existing controls.</li>
+<li><strong>Level of risk</strong> — The significance of a risk,
+expressed as the combination of its consequences and their
+likelihood.</li>
+<li><strong>Qualitative risk analysis</strong> — Rating risks with
+defined word categories, such as low, medium and high, rather than
+numbers.</li>
+<li><strong>Residual risk</strong> — The level of risk that remains
+after existing controls and treatment.</li>
+<li><strong>Risk criteria</strong> — The terms of reference against
+which the significance of a risk is evaluated, such as the rating scales
+and the level at which a risk needs treatment or escalation.</li>
+<li><strong>Risk matrix</strong> — A grid that combines a likelihood
+rating and an impact rating into a level of risk, using rules set in the
+organisation's risk criteria.</li>
+<li><strong>Risk score</strong> — The number produced by combining
+likelihood and impact ratings on numbered scales, used to sort and band
+risks, not as a measure of money.</li>
+<li><strong>Semi-quantitative risk analysis</strong> — Rating risks with
+numbered scales or bins, such as 1–5, whose numbers rank risks but do
+not measure money or probability.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A likelihood × impact matrix only works if every level is defined,
+with a time frame for likelihood and several areas for impact.</li>
+<li>The organisation's criteria decide how the two ratings combine; a
+matrix can include rules, such as "Severe impact is never below High",
+and need not be symmetric.</li>
+<li>Rate inherent risk first, then residual risk using only controls
+with evidence that they operate, and record a rationale for every
+rating.</li>
+<li>Scores sort and band risks; they are not measurements, so do not do
+arithmetic with them.</li>
+<li><strong>Practical takeaway:</strong> for every rating you give,
+write one line that starts "because…". If you cannot, the rating is a
+guess.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST SP 800-30 Rev. 1 <em>Guide for Conducting Risk
+Assessments</em>, September 2012 (Sec. 2.3.2 and Appendices G–I),
+National Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/30/r1/final">https://csrc.nist.gov/pubs/sp/800/30/r1/final</a></li>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>ISO 31000:2018 <em>Risk management — Guidelines</em>, International
+Organization for Standardization (ISO): <a
+href="https://www.iso.org/standard/65694.html">https://www.iso.org/standard/65694.html</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S05-L01.html">← S05-L01 — Two ways to assess risk: ISO/IEC 27005 and NIST SP 800-30</a><a href="S05-L03.html">S05-L03 — Quantitative analysis and FAIR: an introduction →</a></nav></main></body></html>

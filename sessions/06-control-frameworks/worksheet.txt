@@ -1,0 +1,25 @@
+Lab 06 deliverable — Control mapping and Statement of Applicability for Gulf Meridian Bank
+
+Complete Lab 06 (see the lab lesson in this session) using S06-control-mapping-template.csv, S06-soa-template.csv and S06-framework-extract.txt, then copy this structure into your answer and fill in every part. Use only the fictional bank in the scenario; do not include real employer names or documents, and copy every framework ID exactly from the extract or the official sources.
+
+1. Control mapping (Part A)
+For each control, give: type; category; ISO/IEC 27001:2022 Annex A primary (ID and title) and strength; NIST CSF 2.0 primary (ID) and strength; CIS v8.1 primary (ID and title) and strength; any secondary mappings; a one-line rationale.
+- C-031 Quarterly privileged access review:
+- C-052 MFA for remote and administrative access:
+- C-058 Monthly automated patching:
+- C-063 Daily backups with quarterly restore tests:
+- C-070 SOC monitoring and triage of SIEM alerts:
+- C-077 Security awareness training and phishing simulations:
+- C-083 Security schedule in IT service contracts:
+- C-090 Data centre badge and PIN entry:
+
+2. Statement of Applicability entries (Part B)
+For each entry, give: applicable (Yes / No); justification (risk and obligation IDs, or the fact behind an exclusion); implementation status; implementing controls; evidence or reference; owner (role).
+- 8.2 Privileged access rights:
+- 8.28 Secure coding:
+- 8.30 Outsourced development:
+- 5.23 Information security for use of cloud services:
+- 7.2 Physical entry:
+- 8.13 Information backup (new entry):
+
+3. Gap note (Part C, 60-120 words)

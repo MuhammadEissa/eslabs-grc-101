@@ -1,0 +1,9 @@
+indicator_id,name,type_kpi_kci_kri,leading_or_lagging,linked_to_objective_risk_or_control,purpose_decision_supported,formula_numerator_denominator_scope_period,unit_and_direction,data_source,frequency_measured_reported,owner_role,green_threshold,amber_threshold,red_threshold,basis_for_red_threshold,action_on_amber,action_on_red,q3_2026_value,q3_2026_rag,trend_since_q2
+KPI-01,,,,,,,,,,,,,,,,,,,
+KPI-02,,,,,,,,,,,,,,,,,,,
+KPI-03,,,,,,,,,,,,,,,,,,,
+KRI-01,,,,,,,,,,,,,,,,,,,
+KRI-02,,,,,,,,,,,,,,,,,,,
+KRI-03,,,,,,,,,,,,,,,,,,,
+KRI-04,,,,,,,,,,,,,,,,,,,
+KCI-01,,,,,,,,,,,,,,,,,,,

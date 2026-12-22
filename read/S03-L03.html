@@ -1,0 +1,334 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S03-L03 — Policy exceptions: risk acceptance and expiry | GRC 101</title><meta name="description" content="Session 03: Policy Framework"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/03-policy-framework/S03-L03-policy-exceptions-risk-acceptance-and-expiry.md">View on GitHub</a></div></div><main><p class="ses">Session 03: Policy Framework</p><h1>S03-L03 — Policy exceptions: risk acceptance and expiry</h1><h2 id="overview">Overview</h2>
+<p>No policy fits every system and every situation. A legacy application
+cannot support the password standard; a surgeon needs to share an image
+urgently; a supplier's tool only works one way. Organisations that have
+no exception process get exceptions anyway, silently and without anyone
+accepting the risk. This lesson shows how to run an exception process
+that keeps deviations visible, risk-assessed, approved by the right
+person and time-limited.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S03-O3</strong> Apply an exception process with risk
+acceptance and expiry</li>
+</ul>
+<h2 id="1-what-an-exception-is-and-what-it-is-not">1. What an exception
+is, and what it is not</h2>
+<p>A <strong>policy exception</strong> is a documented, approved and
+time-limited permission not to meet a specific policy or standard
+requirement, granted after the risk has been assessed and accepted; also
+called a waiver or dispensation.</p>
+<p>Four features make something an exception rather than a breach:</p>
+<ol type="1">
+<li><strong>Specific.</strong> It names the exact requirement (for
+example "Authentication Standard, requirement 3.2: minimum 14-character
+passwords"), the system or people affected, and nothing more.</li>
+<li><strong>Risk-assessed.</strong> Someone has assessed the risk of not
+meeting the requirement, including any compensating controls.</li>
+<li><strong>Approved and accepted.</strong> A person with the authority
+to do so has approved the deviation, and the <strong>risk owner</strong>
+(the person with the accountability and authority to manage a particular
+risk) has formally accepted the remaining risk.</li>
+<li><strong>Time-limited.</strong> It has an expiry date and a plan to
+return to compliance.</li>
+</ol>
+<p>It is useful to separate exceptions from four situations that look
+similar:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>What it is</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A requirement is not met and nobody approved it</td>
+<td>Non-compliance</td>
+<td>Report it, assess it, fix it or raise an exception</td>
+</tr>
+<tr class="even">
+<td>The same exception is requested by many teams for the same
+reason</td>
+<td>A sign that the requirement is wrong or unsupported</td>
+<td>Review the standard (Lesson S03-L02, triggered review)</td>
+</tr>
+<tr class="odd">
+<td>A deviation is wanted permanently</td>
+<td>A policy change, not an exception</td>
+<td>Change the policy or standard through the lifecycle</td>
+</tr>
+<tr class="even">
+<td>An emergency forces immediate action</td>
+<td>An emergency exception</td>
+<td>Allow it with short validity (days, not months), record it and
+complete the full process afterwards</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2-the-exception-process">2. The exception process</h2>
+<pre class="text"><code>1 REQUEST       requester states the requirement, scope, reason, period and plan
+      |
+2 ASSESS RISK   a second-line role assesses the risk, with the requester
+      |
+3 COMPENSATING  controls agreed and in place before approval
+  CONTROLS
+      |
+4 DECIDE        approver confirms the deviation; risk owner accepts the risk
+      |
+5 RECORD        entry in the exception register
+      |
+6 MONITOR       owner and a second-line role track controls and remediation
+      |
+7 EXPIRE        close, renew after a new assessment, or escalate</code></pre>
+<ol type="1">
+<li><strong>Request.</strong> The requester explains which requirement
+cannot be met, why, for which systems or people, for how long, and what
+the plan is to comply. "It is inconvenient" is not a justification; "the
+vendor does not support it until version 9, due in March" is.</li>
+<li><strong>Assess the risk.</strong> A second-line role (for example,
+the GRC or information-risk team) assesses the risk of the deviation
+using the organisation's normal risk method: what could happen, how
+likely, how bad.</li>
+<li><strong>Compensating controls.</strong> A <strong>compensating
+control</strong> is a control put in place to reduce a risk when the
+control normally required cannot be applied, so that the risk stays
+close to the level the requirement intended. Examples: extra monitoring,
+network isolation, restricting who can use the system. Compensating
+controls must actually be in place before approval, not promised.</li>
+<li><strong>Decide.</strong> Two decisions are needed, and they are
+often confused:
+<ul>
+<li><strong>Approval of the deviation</strong> by the policy owner,
+their delegate or the authority the approval matrix requires, who
+confirms that the deviation is justified and the compensating controls
+are adequate.</li>
+<li><strong>Risk acceptance</strong>: a documented decision, by someone
+with the authority to make it, to keep a risk without further treatment,
+usually within risk appetite and for a set period. Acceptance is given
+by the risk owner, at a level that matches the size of the residual
+risk.</li>
+</ul></li>
+<li><strong>Record.</strong> Every exception goes into the
+<strong>exception register</strong>: the record of every policy
+exception requested, with its reference, requirement, risk rating,
+compensating controls, approver, expiry date and status. Rejected
+requests are recorded too.</li>
+<li><strong>Monitor.</strong> The owner checks that compensating
+controls keep operating and the remediation plan is on track; a
+second-line role reports open and overdue exceptions.</li>
+<li><strong>Expire.</strong> At expiry, the exception is closed (because
+the system now complies), renewed only after a fresh risk assessment, or
+escalated. An expired exception that is still in use is
+non-compliance.</li>
+</ol>
+<p><strong>Who accepts the risk?</strong> The security team should not
+accept business risk on the business's behalf. Security assesses and
+advises; the risk owner, who benefits from keeping the system, accepts.
+This mirrors the Three Lines Model from Session 01: management (first
+line) owns risk, second-line roles provide expertise and challenge.
+ISO/IEC 27005:2022 gives guidance on risk acceptance as part of risk
+treatment.</p>
+<p><strong>Approval matrix.</strong> Authority should rise with residual
+risk. A typical matrix, linked to the organisation's risk appetite:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Residual risk after compensating controls</th>
+<th>Approves the deviation</th>
+<th>Accepts the risk</th>
+<th>Maximum term</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Low</td>
+<td>Policy owner's delegate (for example, security architect)</td>
+<td>Risk owner (head of department)</td>
+<td>12 months</td>
+</tr>
+<tr class="even">
+<td>Medium</td>
+<td>Policy owner (for example, CISO)</td>
+<td>Risk owner at senior management level</td>
+<td>6 months</td>
+</tr>
+<tr class="odd">
+<td>High</td>
+<td>Executive risk committee</td>
+<td>Chief executive or executive risk committee</td>
+<td>3 months, reported to the board risk committee</td>
+</tr>
+<tr class="even">
+<td>Critical or outside appetite</td>
+<td>Not normally approved</td>
+<td>Board only, by explicit decision</td>
+<td>Exceptional</td>
+</tr>
+</tbody>
+</table></div>
+<p>The figures above are course examples. Each organisation sets its
+own, but the principle (higher risk, more senior acceptance, shorter
+term) is universal.</p>
+<h2 id="3-expiry-why-every-exception-needs-an-end-date">3. Expiry: why
+every exception needs an end date</h2>
+<p>Exceptions without expiry dates become permanent, invisible
+weaknesses. Expiry forces three healthy things:</p>
+<ul>
+<li><strong>A remediation plan.</strong> If the requester knows the
+exception ends in six months, they plan the upgrade.</li>
+<li><strong>Re-assessment.</strong> Threats change. A deviation that was
+low risk last year may be high risk after a new attack technique
+appears.</li>
+<li><strong>Pressure on the policy.</strong> If the same exception is
+renewed again and again, the requirement may be unrealistic and should
+be reviewed.</li>
+</ul>
+<p>Good practice is a maximum term (often 12 months or less), no
+automatic renewal, reminders to the owner before expiry and a report of
+overdue exceptions to the risk committee. A renewal is a new request
+with a new assessment, not a date change in a spreadsheet.</p>
+<h2 id="4-worked-example-an-exception-request-at-gulf-meridian-bank">4.
+Worked example: an exception request at Gulf Meridian Bank</h2>
+<p>The bank's branch cash-management application cannot enforce the
+Authentication Standard's 14-character password rule. The vendor
+supports longer passwords and single sign-on (SSO) from version 9, due
+in the first quarter of 2027. The head of branch banking requests an
+exception.</p>
+<pre class="text"><code>EXCEPTION REQUEST                      Ref: EX-2026-031
+Requester:        Head of Branch Banking
+Requirement:      Authentication Standard (GMB-STD-011) req. 3.2:
+                  passwords of at least 14 characters
+System / scope:   Branch cash-management application, 46 branch users
+Reason:           Application supports a maximum of 10 characters;
+                  vendor fix in version 9 (expected Q1 2027)
+Risk if unmet:    Weaker passwords could be guessed or cracked, giving
+                  access to cash-position data and limit changes
+Compensating      1. Access only from branch network segment
+controls:         2. Account lockout after 5 failed attempts
+                  3. SOC alert on any login outside branch hours
+                  4. Limit changes need a second approver (four-eyes)
+Residual risk:    Medium (assessed by IS Risk, 12 Oct 2026)
+Approved by:      CISO (policy owner), 15 Oct 2026
+Risk accepted by: Chief Operating Officer (risk owner, senior level)
+Expiry:           15 Apr 2027 (6 months; matrix maximum for Medium)
+Remediation:      Upgrade to version 9 and enable SSO by 15 Mar 2027
+Status:           Open, register entry created 15 Oct 2026</code></pre>
+<p>Points to notice:</p>
+<ul>
+<li>The request names one requirement, one system and a known number of
+users.</li>
+<li>The compensating controls reduce the chance of misuse (network
+restriction, lockout) and the impact (four-eyes on limit changes), and
+add detection (SOC alert).</li>
+<li>The CISO approves the deviation; the risk is accepted by a senior
+manager in the business, not by security.</li>
+<li>The expiry date gives one month after the planned upgrade, not an
+open-ended margin.</li>
+</ul>
+<h2 id="5-running-the-exception-register">5. Running the exception
+register</h2>
+<p>The register is how the organisation sees its exceptions as a whole.
+Useful measures for the risk committee:</p>
+<ul>
+<li>number of open exceptions, by risk level and by policy;</li>
+<li>exceptions past their expiry date (each one is non-compliance);</li>
+<li>exceptions renewed more than once (a sign the remediation is not
+happening or the rule is wrong);</li>
+<li>average age of open exceptions.</li>
+</ul>
+<p>Auditors often sample the register: they check that each exception
+has an approver with the right authority, compensating controls that
+actually operate, and an expiry date that has not passed.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health, the fictional Abu Dhabi hospital group, runs a
+laboratory analyser whose embedded computer uses an operating system
+that no longer receives security updates. The manufacturer will not
+support an upgrade, and a replacement analyser is in the 2027 budget.
+The Patching Standard requires all systems to run supported, patched
+operating systems. The laboratory director emails the security team:
+"Please add this to your exception list, it is a medical device so it is
+exempt."</p>
+<ol type="1">
+<li>What is wrong with the laboratory director's request as
+written?</li>
+<li>Suggest three compensating controls suitable for a networked
+laboratory device.</li>
+<li>Who should accept the risk, and what expiry date would you propose?
+Justify both.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>A team asks for an exception "until further notice". Why should the
+security team refuse to process it in that form?</li>
+</ol>
+<p>Answer: Every exception must have an expiry date and a plan to
+comply. Without one, the deviation becomes a permanent, unmanaged
+weakness. If the team believes the requirement can never be met, that is
+a request to change the policy or standard, not an exception.</p>
+<ol start="2" type="1">
+<li>The CISO assesses an exception as medium risk and signs it as "risk
+accepted". What is the problem?</li>
+</ol>
+<p>Answer: The CISO can approve the deviation as policy owner, but risk
+acceptance belongs to the risk owner in the business, at a level that
+matches the residual risk. Security assesses and advises; it does not
+accept business risk on the business's behalf.</p>
+<ol start="3" type="1">
+<li>An exception expired two months ago and the system still does not
+comply. What is its status, and what should happen?</li>
+</ol>
+<p>Answer: It is now non-compliance, not an exception. It should be
+reported as overdue and escalated; the owner either fixes the system or
+submits a new request with a fresh risk assessment.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Compensating control</strong> — A control put in place to
+reduce a risk when the control normally required cannot be applied, so
+that the risk stays close to the level the requirement intended.</li>
+<li><strong>Exception register</strong> — The record of every policy
+exception requested, with its reference, requirement, risk rating,
+compensating controls, approver, expiry date and status.</li>
+<li><strong>Policy exception</strong> — A documented, approved and
+time-limited permission not to meet a specific policy or standard
+requirement, granted after the risk has been assessed and accepted; also
+called a waiver or dispensation.</li>
+<li><strong>Residual risk</strong> — The level of risk that remains
+after existing controls and treatment.</li>
+<li><strong>Risk acceptance</strong> — A documented decision, by someone
+with the authority to make it, to keep a risk without further treatment,
+usually within risk appetite and for a set period.</li>
+<li><strong>Risk owner</strong> — The person with the accountability and
+authority to manage a particular risk.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>An exception is specific, risk-assessed, approved and time-limited;
+anything else is non-compliance or a policy change.</li>
+<li>Seven steps: request, assess, compensating controls, decide, record,
+monitor, expire.</li>
+<li>Two decisions: the policy owner, or the authority the approval
+matrix requires, approves the deviation; the risk owner accepts the
+residual risk, at a level that matches it.</li>
+<li>Expiry forces remediation and re-assessment; repeated renewals
+signal a rule to review.</li>
+<li><strong>Practical takeaway:</strong> never sign an exception that
+lacks an expiry date, compensating controls already in place, and a
+named risk owner with the authority to accept the residual risk.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li><em>Assurance and Advice in Support of Effective Governance: Three
+Lines Model</em>, Statement of Position, 8 July 2026, The Institute of
+Internal Auditors: <a
+href="https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf">https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S03-L02.html">← S03-L02 — The policy lifecycle</a><a href="S03-L04.html">S03-L04 — Anatomy of an Acceptable Use Policy →</a></nav></main></body></html>

@@ -1,0 +1,382 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S09-L03 — Testing controls: design and operating effectiveness | GRC 101</title><meta name="description" content="Session 09: Audit &amp; Assurance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/09-audit-assurance/S09-L03-testing-controls-design-and-operating-effectiveness.md">View on GitHub</a></div></div><main><p class="ses">Session 09: Audit &amp; Assurance</p><h1>S09-L03 — Testing controls: design and operating effectiveness</h1><h2 id="overview">Overview</h2>
+<p>"Do we have a control?" and "Does the control work?" are different
+questions, and auditors answer them with different tests. A control can
+look perfect on paper and never run; it can also run every day exactly
+as written and still miss the risk. This lesson separates the test of
+design from the test of operating effectiveness, shows the methods
+auditors use for each, and applies them to controls from Gulf Meridian
+Bank's control library that you mapped in Session 06.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S09-O3</strong> Distinguish test of design from test
+of operating effectiveness</li>
+</ul>
+<h2 id="1-two-questions-about-every-control">1. Two questions about
+every control</h2>
+<p>Session 06 described a control by what it achieves, with an owner, a
+frequency and evidence. Testing a control asks two questions, in this
+order:</p>
+<ol type="1">
+<li><strong>Is it designed well?</strong> If the control is performed
+exactly as described, by the right person, would it address the risk and
+meet its objective?</li>
+<li><strong>Did it operate as designed?</strong> Was it actually
+performed, as described, consistently, throughout the period under
+review?</li>
+</ol>
+<p>A <strong>test of design</strong> is a test of whether a control, as
+described and put in place, is capable of meeting its objective and
+addressing the risk if it operates as intended. A <strong>test of
+operating effectiveness</strong> is a test of whether a control operated
+as designed, consistently and by the right people, throughout a defined
+test period.</p>
+<p>GIAS 2024 describes the same sequence for internal audit planning:
+"For the most significant risks, assessing the adequacy of the design of
+the controls helps internal auditors determine which controls to
+continue testing for operating effectiveness." Design comes first
+because testing the operation of a badly designed control wastes time:
+even a perfect sample would not show that the risk is managed.</p>
+<p>When a test fails, the result is a <strong>control
+deficiency</strong>: a shortfall in a control's design or operation that
+means a risk is not managed as intended. It is useful to say which
+kind:</p>
+<ul>
+<li>A <strong>design deficiency</strong> exists when a control needed to
+meet an objective is missing, or is designed so that it would not meet
+the objective even if it operated as described.</li>
+<li>An <strong>operating deficiency</strong> exists when a well-designed
+control did not operate as designed, was performed late or
+inconsistently, or was performed by someone without the authority or
+competence to do it.</li>
+</ul>
+<h2 id="2-testing-design">2. Testing design</h2>
+<p>A test of design starts from the control description in the control
+library and asks whether it is fit for the risk. Useful questions:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Example of a design weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Does the control address the risk it is linked to?</td>
+<td>A firewall rule review that checks only rule <em>documentation</em>,
+not whether rules are still needed</td>
+</tr>
+<tr class="even">
+<td>Does it cover the full scope?</td>
+<td>Patching applies only to servers registered in the patch tool, not
+all servers in the asset inventory</td>
+</tr>
+<tr class="odd">
+<td>Is the right person doing it, with authority and independence?</td>
+<td>A system administrator reviews his own privileged access</td>
+</tr>
+<tr class="even">
+<td>Is the frequency and timing right for the risk?</td>
+<td>A leaver's access removed at the monthly review instead of on the
+leaving date</td>
+</tr>
+<tr class="odd">
+<td>Is it precise enough to catch the problem?</td>
+<td>A reviewer is asked to "confirm the list looks reasonable" without
+criteria for what to remove</td>
+</tr>
+<tr class="even">
+<td>Does it produce evidence?</td>
+<td>Reviews are done on screen with nothing recorded</td>
+</tr>
+<tr class="odd">
+<td>What happens to exceptions?</td>
+<td>Failed backup jobs raise an alert, but no one is assigned to act on
+it</td>
+</tr>
+</tbody>
+</table></div>
+<p>The usual technique is a <strong>walkthrough</strong>: tracing one
+occurrence of a process or control from start to finish, through
+documents and systems and by talking to the people involved, to confirm
+how it really works. GIAS calls directly observing a process "also known
+as performing a walk-through". A walkthrough tests design and confirms
+that the control has been put in place at least once. It does
+<strong>not</strong> show that the control worked all year.</p>
+<h2 id="3-testing-operating-effectiveness">3. Testing operating
+effectiveness</h2>
+<p>A test of operating effectiveness looks at a defined <strong>test
+period</strong>, the span of time over which the auditor wants to
+conclude that a control operated, such as 1 January to 30 September
+2026. It asks, for each occurrence tested:</p>
+<ul>
+<li><strong>Did it happen?</strong> Is there evidence the control was
+performed?</li>
+<li><strong>On time?</strong> At the frequency and within the deadlines
+in the description?</li>
+<li><strong>By the right person?</strong> Someone with the authority and
+independence the design requires?</li>
+<li><strong>As described?</strong> Every step, including follow-up of
+exceptions?</li>
+<li><strong>Consistently?</strong> Across the whole period, not just the
+month before the audit?</li>
+</ul>
+<p>Because a control may run hundreds of times in a period, auditors
+usually test a <strong>sample</strong> of occurrences (Lesson S09-L04).
+A control that is designed well but missed two of nine monthly runs has
+an operating deficiency.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Test of design</th>
+<th>Test of operating effectiveness</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Question</td>
+<td>Would it work if performed as described?</td>
+<td>Did it work, as described, throughout the period?</td>
+</tr>
+<tr class="even">
+<td>When</td>
+<td>First, usually during planning</td>
+<td>After design is confirmed adequate</td>
+</tr>
+<tr class="odd">
+<td>Typical evidence</td>
+<td>Control description, process walkthrough, one occurrence,
+configuration</td>
+<td>Records of a sample of occurrences across the test period</td>
+</tr>
+<tr class="even">
+<td>Typical failure</td>
+<td>Design deficiency: missing, wrong scope, wrong person, no
+evidence</td>
+<td>Operating deficiency: missed, late, incomplete, wrong person</td>
+</tr>
+<tr class="odd">
+<td>Effect of failure</td>
+<td>Do not test operation; report the design issue</td>
+<td>Report how often and how badly it failed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-test-methods">4. Test methods</h2>
+<p>Auditors combine four methods. NIST SP 800-53A Rev. 5 groups the same
+ideas into three assessment methods: examine, interview and test.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>What the auditor does</th>
+<th>Strength of the evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Inquiry</strong> (interview)</td>
+<td>Asks the control owner or performer how the control works</td>
+<td>Weakest on its own: it shows what people <em>say</em> happens. Use
+it to understand and to corroborate, never as the only evidence</td>
+</tr>
+<tr class="even">
+<td><strong>Observation</strong></td>
+<td>Watches the control being performed</td>
+<td>Good for that moment, but people may behave differently when
+watched</td>
+</tr>
+<tr class="odd">
+<td><strong>Inspection</strong> (examine)</td>
+<td>Examines records, logs, configurations, signed reviews, tickets</td>
+<td>Strong when the records are complete and come from a reliable
+source</td>
+</tr>
+<tr class="even">
+<td><strong>Re-performance</strong> (test)</td>
+<td>Performs the control again independently, such as re-running a
+report or restoring a backup, and compares the result</td>
+<td>Strongest: the auditor sees the result directly</td>
+</tr>
+</tbody>
+</table></div>
+<p>ISO 19011:2026 notes that objective evidence "can be obtained through
+observation, measurement, test or by other means". A common rule in
+audit practice is that <strong>inquiry alone is never enough</strong> to
+conclude that a control works: back it up with inspection, observation
+or re-performance.</p>
+<p><strong>Manual and automated controls.</strong> A <strong>manual
+control</strong> is performed by a person, such as a signed review. An
+<strong>automated control</strong> is performed by a system without
+human action once configured, such as MFA enforced by an identity
+provider. Manual controls vary from day to day, so they need samples
+across the period. An automated control does the same thing every time
+unless its configuration changes, so auditors often test one occurrence
+plus evidence that the configuration did not change during the period.
+That second part depends on <strong>IT general controls</strong>: the
+controls over the IT environment, such as change management and
+administrator access, that keep automated controls working as
+configured.</p>
+<h2 id="5-worked-example-c-063-backups-at-gulf-meridian-bank">5. Worked
+example: C-063 backups at Gulf Meridian Bank</h2>
+<p>Control C-063 in the bank's library: <em>Core banking and card
+platform databases are backed up daily to an isolated, immutable store;
+a sample of backups is restored and checked each quarter.</em> Owner:
+Head of IT Infrastructure. Test period: 1 January to 30 September
+2026.</p>
+<p><strong>Test of design</strong></p>
+<ul>
+<li>Inspect the control description and the backup standard: are both
+databases in scope? Is the store isolated and immutable? (Ransomware
+risk R-031 depends on it.)</li>
+<li>Walk through one day: the backup job, its log, the alert on failure
+and who receives it.</li>
+<li>Ask what happens when a job fails. If the description says nothing,
+check how failures are handled in practice; a design with no failure
+handling is a weakness.</li>
+<li>Inspect one quarterly restore test record: was the restore checked
+for completeness and integrity, and signed?</li>
+</ul>
+<p><strong>Test of operating effectiveness</strong></p>
+<ul>
+<li>From the backup system (not from a spreadsheet kept by the team),
+extract the list of daily jobs for the period and select a sample of
+days. For each, inspect the job log: completed, both databases, written
+to the isolated store.</li>
+<li>Inspect all three quarterly restore test records in the period
+(Q1–Q3): performed on time, results checked, issues followed up.</li>
+<li>Optionally re-perform: ask to observe, or re-perform with the team,
+a restore of one sampled backup into a test environment.</li>
+</ul>
+<p>If the walkthrough had shown that the card platform database was not
+in the backup job at all, the auditor would stop there and report a
+design deficiency. There would be no point sampling 20 days of a job
+that cannot protect the card platform.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank's control C-058 reads: <em>Operating system and
+application security patches are deployed through automated patch
+management every month; critical patches on internet-facing systems
+within 14 days.</em> An auditor walks through the September cycle with
+the Head of IT Operations:</p>
+<ul>
+<li>The patch tool deploys monthly to every server registered in it. The
+asset inventory lists 412 servers; the patch tool lists 371. Operations
+says the other 41 are "legacy or special" and are patched "when the team
+has time".</li>
+<li>The 14-day deadline for critical patches is measured from the date
+the vendor releases the patch, but the tool's report only shows the
+deployment date.</li>
+<li>The monthly patch compliance report is produced by an engineer and
+emailed to the Head of IT Operations, who replies "noted".</li>
+<li>The Head of IT Operations says: "It works every month; you can see
+the September report."</li>
+</ul>
+<p>Questions:</p>
+<ol type="1">
+<li>Which of these points are design weaknesses, and which would only
+show up in a test of operating effectiveness?</li>
+<li>Is the September report enough to conclude that C-058 operated
+effectively from January to September? What would you test, and with
+which methods?</li>
+<li>Which method would give the strongest evidence that critical patches
+on internet-facing systems were deployed within 14 days?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>An auditor walks through the January privileged access review and
+finds it was done correctly. What can she conclude?</li>
+</ol>
+<p>Answer: That the review is designed adequately and was put in place
+at least once. She cannot conclude it operated effectively for the whole
+year; that needs a test of operating effectiveness across the
+period.</p>
+<ol start="2" type="1">
+<li>The leaver process says accounts are disabled "at the next monthly
+access review". Is this a design or an operating issue?</li>
+</ol>
+<p>Answer: A design deficiency. Even if performed perfectly, a former
+employee could keep access for up to a month, which does not address the
+risk of unauthorised access by leavers.</p>
+<ol start="3" type="1">
+<li>Why is inquiry alone not enough to conclude a control operates
+effectively?</li>
+</ol>
+<p>Answer: Inquiry shows only what people say happens. It must be
+corroborated by inspection, observation or re-performance before it can
+support a conclusion.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Automated control</strong> — A control performed by a
+system, without human action once configured, such as MFA enforced by an
+identity provider.</li>
+<li><strong>Control deficiency</strong> — A shortfall in a control's
+design or operation that means a risk is not managed as intended.</li>
+<li><strong>Design deficiency</strong> — A control deficiency in which a
+needed control is missing, or is designed so that it would not meet its
+objective even if it operated as described.</li>
+<li><strong>Inquiry</strong> — A test method in which the auditor asks
+people how a control works; it must be corroborated by other
+evidence.</li>
+<li><strong>Inspection</strong> — A test method in which the auditor
+examines records, logs, configurations or documents for evidence that a
+control operated.</li>
+<li><strong>IT general controls (ITGCs)</strong> — Controls over the IT
+environment, such as change management and administrator access, that
+keep automated controls and system data working as intended.</li>
+<li><strong>Manual control</strong> — A control performed by a person,
+such as a signed review or an approval.</li>
+<li><strong>Observation</strong> — A test method in which the auditor
+watches a control being performed.</li>
+<li><strong>Operating deficiency</strong> — A control deficiency in
+which a well-designed control did not operate as designed, was performed
+late or inconsistently, or was performed by someone without the
+authority or competence to do it.</li>
+<li><strong>Re-performance</strong> — A test method in which the auditor
+independently performs a control again and compares the result with the
+original.</li>
+<li><strong>Test of design</strong> — A test of whether a control, as
+described and put in place, is capable of meeting its objective and
+addressing the risk if it operates as intended.</li>
+<li><strong>Test of operating effectiveness</strong> — A test of whether
+a control operated as designed, consistently and by the right people,
+throughout a defined test period.</li>
+<li><strong>Test period</strong> — The span of time over which an
+auditor wants to conclude whether a control operated, such as the nine
+months covered by an audit.</li>
+<li><strong>Walkthrough</strong> — Tracing one occurrence of a process
+or control from start to finish, through documents, systems and
+interviews, to confirm how it really works.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Test design first: would the control address the risk if performed
+as described? Then test operation: was it performed as described,
+consistently, throughout the period?</li>
+<li>A failed design test is a design deficiency; stop and report it
+rather than sampling a control that cannot work.</li>
+<li>A walkthrough tests design and implementation at one point in time;
+operating effectiveness needs a sample across the test period.</li>
+<li>Inquiry is the weakest method; inspection and re-performance are
+stronger. Automated controls are tested once, plus evidence that their
+configuration did not change.</li>
+<li><strong>Practical takeaway:</strong> for any control you own, write
+down the one walkthrough and the sample an auditor would ask for. If you
+cannot produce them, fix the evidence before the audit, not during
+it.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li><em>Global Internal Audit Standards</em>, 2024 (effective 9 January
+2025), Standards 13.2 and 14.1, The Institute of Internal Auditors: <a
+href="https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/">https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/</a></li>
+<li>NIST SP 800-53A Rev. 5, <em>Assessing Security and Privacy Controls
+in Information Systems and Organizations</em>, January 2022, NIST: <a
+href="https://csrc.nist.gov/pubs/sp/800/53/a/r5/final">https://csrc.nist.gov/pubs/sp/800/53/a/r5/final</a></li>
+<li>NIST Computer Security Resource Center glossary, "assessment
+method": <a
+href="https://csrc.nist.gov/glossary/term/assessment_method">https://csrc.nist.gov/glossary/term/assessment_method</a></li>
+<li>ISO 19011:2026 <em>Guidelines for auditing management systems</em>,
+ISO: <a
+href="https://committee.iso.org/standard/88984.html">https://committee.iso.org/standard/88984.html</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S09-L02.html">← S09-L02 — The audit process: plan, conduct, report, follow up</a><a href="S09-L04.html">S09-L04 — Choosing evidence and sample sizes →</a></nav></main></body></html>

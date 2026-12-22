@@ -1,0 +1,383 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S07-L06 — Building a cross-framework obligation map | GRC 101</title><meta name="description" content="Session 07: Compliance &amp; Regulatory Landscape"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/07-compliance-regulatory-landscape/S07-L06-building-a-cross-framework-obligation-map.md">View on GitHub</a></div></div><main><p class="ses">Session 07: Compliance &amp; Regulatory Landscape</p><h1>S07-L06 — Building a cross-framework obligation map</h1><h2 id="overview">Overview</h2>
+<p>An organisation in the Gulf can easily face a data protection law,
+two or three sector regulations, a card industry contract and a
+voluntary certification at the same time. If each one gets its own
+project, its own controls and its own evidence, the result is duplicated
+work and gaps where they disagree. This lesson shows how to build a
+cross-framework obligation map: one table that links every applicable
+obligation to the organisation's own common controls. The session
+exercise asks you to build one.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S07-O4</strong> Build a cross-framework obligation
+map for a sample organisation</li>
+<li><strong>GRC101-S07-O5</strong> Distinguish a legal obligation from a
+voluntary framework</li>
+</ul>
+<h2 id="1-what-an-obligation-map-is">1. What an obligation map is</h2>
+<p>A <strong>cross-framework obligation map</strong> is a table that
+links each applicable obligation, across laws, regulations, contracts
+and voluntary frameworks, to the organisation's common controls that
+meet it, with an owner and the evidence for each. It is often just
+called an obligation map.</p>
+<p>It connects three records you already know:</p>
+<ul>
+<li>the <strong>compliance obligations register</strong> (Session 01):
+which instruments apply and what they require;</li>
+<li>the <strong>control library</strong> (Session 01): the
+organisation's own controls, owners and evidence;</li>
+<li><strong>control mapping</strong> (Session 06): how the
+organisation's controls relate to framework items such as ISO/IEC 27001
+Annex A or NIST CSF 2.0.</li>
+</ul>
+<p>The map is many-to-many. One obligation may need several controls,
+and one control usually serves several obligations. That second
+direction is the reason to build the map: it shows where one
+well-designed common control can satisfy a law, a regulation and a
+contract at once, and where a single control failure would breach
+several obligations together.</p>
+<h2 id="2-five-steps-to-build-the-map">2. Five steps to build the
+map</h2>
+<p>The steps below are the course method. They follow the compliance
+programme lifecycle from Lesson S07-L02, applied to one organisation at
+one point in time.</p>
+<ol type="1">
+<li><strong>Profile the organisation.</strong> Record the facts that
+decide applicability: sector and licences, locations and branches, data
+held (personal, health, card, government), customers and where they are,
+major suppliers and contracts, certifications held.</li>
+<li><strong>List the candidate instruments and decide
+applicability.</strong> For each law, regulation, contract and framework
+that might apply, record its type and binding mechanism (Lesson S07-L01)
+and an applicability decision: <strong>Yes</strong>,
+<strong>Partly</strong> (to some activities or data only),
+<strong>No</strong>, or <strong>Confirm with counsel</strong>. Write the
+reason, citing the scope article where you have read it.</li>
+<li><strong>Break applicable instruments into obligation
+themes.</strong> A <strong>compliance theme</strong> is a group of
+related obligations from different instruments that can be met by the
+same controls, such as breach notification, third-party contracts,
+records of processing or impact assessment. Themes keep the map
+readable.</li>
+<li><strong>Map each theme to common controls.</strong> For each theme,
+list which instruments impose it and at what level (for example "within
+72 hours where feasible"), then name the common control, its owner and
+the evidence it produces.</li>
+<li><strong>Set the design target and maintain the map.</strong> Where
+instruments differ, design the common control to meet the strictest
+requirement, and note any instrument-specific steps that remain, such as
+a different regulator or form. Review the map when an instrument, the
+organisation or a contract changes.</li>
+</ol>
+<p>Do not map requirement detail you have not read. If a cell needs a
+figure from a document you do not have, write "check source" and log it,
+rather than filling it from memory.</p>
+<h2
+id="3-worked-example-gulf-meridian-bank-breach-and-incident-notification">3.
+Worked example: Gulf Meridian Bank, breach and incident
+notification</h2>
+<p>Gulf Meridian Bank is a fictional UAE bank with a branch in Paris
+(Lesson S07-L03), card issuing, and outsourced core banking. Its
+applicability step concluded:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Instrument</th>
+<th>Type</th>
+<th>Applicability</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CBUAE Operational Risk Management Regulation, C 1/2026</td>
+<td>Regulation</td>
+<td>Yes</td>
+<td>The bank is a licensed financial institution</td>
+</tr>
+<tr class="even">
+<td>CBUAE Consumer Protection Regulation, C 8/2020</td>
+<td>Regulation</td>
+<td>Yes</td>
+<td>The bank is a licensed financial institution</td>
+</tr>
+<tr class="odd">
+<td>CBUAE Outsourcing Regulation for Banks, C 14/2021</td>
+<td>Regulation</td>
+<td>Yes</td>
+<td>The bank is a bank operating in the UAE</td>
+</tr>
+<tr class="even">
+<td>GDPR</td>
+<td>Law (EU)</td>
+<td>Partly</td>
+<td>The Paris branch's processing (Article 3(1)); counsel confirmed</td>
+</tr>
+<tr class="odd">
+<td>UAE PDPL</td>
+<td>Law</td>
+<td>Partly; confirm with counsel</td>
+<td>Banking and credit data with its own legislation excluded (Article
+2(2)(f)); other personal data needs a decision</td>
+</tr>
+<tr class="even">
+<td>PCI DSS v4.0.1</td>
+<td>Contract</td>
+<td>Yes</td>
+<td>Card scheme agreements as issuer</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27001:2022</td>
+<td>Voluntary, adopted</td>
+<td>Yes, for the certified scope</td>
+<td>Board decision to certify; certification body audits</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the theme <strong>incident and breach notification</strong>, the
+map row looks like this:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Instrument</th>
+<th>What it requires (as read)</th>
+<th>Common control</th>
+<th>Owner</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CBUAE ORM C 1/2026, Art 15.2–15.3</td>
+<td>Notify the CBUAE within 4 hours of events significantly affecting
+critical operations; summary within 24 hours; within 72 hours of any
+high-risk incident</td>
+<td>GMB-IR-01 Incident classification and regulatory notification
+procedure</td>
+<td>Chief Operating Officer</td>
+<td>Incident register; notification log with timestamps; annual
+rehearsal report</td>
+</tr>
+<tr class="even">
+<td>CBUAE Consumer Protection C 8/2020, Art 6.1.2.4</td>
+<td>Notify the CBUAE of significant consumer data breaches; notify
+consumers without undue delay where a breach may pose a risk to
+them</td>
+<td>GMB-IR-01</td>
+<td>Chief Operating Officer</td>
+<td>As above, plus customer notification records</td>
+</tr>
+<tr class="odd">
+<td>GDPR Art 33–34 (Paris branch)</td>
+<td>Notify the supervisory authority without undue delay and, where
+feasible, within 72 hours of awareness; tell data subjects if high
+risk</td>
+<td>GMB-IR-01, with an EU notification step</td>
+<td>Data protection officer</td>
+<td>Breach log (Art 33(5)); notification copies</td>
+</tr>
+<tr class="even">
+<td>CBUAE Outsourcing C 14/2021, Art 5.8</td>
+<td>Contracts require providers to notify the bank of data breaches
+without undue delay</td>
+<td>GMB-TP-03 Supplier contract security clauses</td>
+<td>Head of Procurement</td>
+<td>Contract clause checklist for each material outsourcing</td>
+</tr>
+<tr class="odd">
+<td>PCI DSS v4.0.1 and card scheme agreements</td>
+<td>Card data incident reporting as set by the card schemes and
+agreements</td>
+<td>GMB-IR-01, card-incident step</td>
+<td>CISO</td>
+<td>Check source: scheme rules and agreement clauses</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 27001:2022 Annex A 5.24 and 5.26 (voluntary, certified)</td>
+<td>Incident management planning and preparation; response to
+incidents</td>
+<td>GMB-IR-01</td>
+<td>CISO</td>
+<td>Certification audit results</td>
+</tr>
+</tbody>
+</table></div>
+<p>What the map shows:</p>
+<ul>
+<li><strong>One procedure, many clocks.</strong> GMB-IR-01 must classify
+every incident fast enough to meet the <strong>strictest</strong> clock,
+the CBUAE's 4 hours, and then follow each instrument's next step.</li>
+<li><strong>Different owners for different parts.</strong> The COO owns
+regulatory notification to the CBUAE, the DPO owns the EU notification,
+procurement owns the supplier clause.</li>
+<li><strong>A gap.</strong> The PCI DSS row says "check source": nobody
+has read the scheme rules. That becomes an action, not a guess.</li>
+<li><strong>Legal versus voluntary is visible.</strong> The ISO/IEC
+27001 row supports the same control but carries different consequences
+if it fails (certificate, not sanctions).</li>
+</ul>
+<h2 id="4-handling-uncertainty-and-voluntary-frameworks">4. Handling
+uncertainty and voluntary frameworks</h2>
+<p><strong>"Confirm with counsel" is a valid answer.</strong> Where
+applicability turns on a legal question, such as whether a free-zone
+entity has its own data protection law or whether a type of data falls
+under a PDPL exclusion, record the facts, mark the row "Confirm with
+counsel", and give it an owner and a date. Do not leave it blank and do
+not guess.</p>
+<p><strong>Voluntary frameworks belong in the map, labelled as
+voluntary.</strong> Include ISO/IEC 27001, NIST CSF 2.0 or CIS Controls
+where the organisation has adopted them, because they share controls
+with the legal obligations and the same evidence often serves both.
+Label them so that readers can see the difference (Lesson S07-L01).</p>
+<p><strong>Record versions and dates.</strong> "CBUAE ORM C 1/2026,
+effective 14 September 2026" ages well; "CBUAE operational risk rules"
+does not.</p>
+<h2 id="5-common-mistakes">5. Common mistakes</h2>
+<ul>
+<li><strong>Mapping instruments that do not apply.</strong> A map that
+lists every law in the region looks thorough but hides the real
+obligations. Run applicability first.</li>
+<li><strong>One control per instrument.</strong> Three separate breach
+procedures for three regulators will contradict each other on the day
+they are needed.</li>
+<li><strong>Mapping to frameworks instead of your own controls.</strong>
+The map's right-hand side must be the organisation's control IDs, owners
+and evidence, not another framework's clause numbers.</li>
+<li><strong>Forgetting contracts.</strong> Card scheme agreements,
+supplier contracts and customer contracts are often the source of the
+tightest deadlines.</li>
+<li><strong>Copying detail you have not read.</strong> Quote or cite
+only what you have checked in the official text.</li>
+<li><strong>No owner.</strong> An unowned row is an obligation nobody
+will meet.</li>
+</ul>
+<h2 id="gcc-case">GCC case</h2>
+<p>The Emirates Digital Services Authority (EDSA) is a fictional federal
+authority. Its compliance analyst has drafted part of an obligation map
+for the theme <strong>third-party security</strong>:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Instrument</th>
+<th>Type</th>
+<th>Applicability</th>
+<th>Common control</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>UAE Information Assurance Standard v2.1, T6 Third-Party
+Security</td>
+<td>National standard</td>
+<td>Yes</td>
+<td>EDSA-TP-01 Supplier security requirements and review</td>
+<td>Head of Procurement</td>
+</tr>
+<tr class="even">
+<td>UAE PDPL, Article 7(5) processors with sufficient guarantees</td>
+<td>Law</td>
+<td>Yes</td>
+<td>EDSA-TP-01</td>
+<td>Head of Procurement</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27001:2022 Annex A 5.19–5.20</td>
+<td>Voluntary, certified</td>
+<td>Yes, for the certified scope</td>
+<td>EDSA-TP-01</td>
+<td>Head of Procurement</td>
+</tr>
+<tr class="even">
+<td>PCI DSS v4.0.1</td>
+<td>Contract</td>
+<td>Yes</td>
+<td>EDSA-TP-02 Payment provider oversight</td>
+<td>Head of Finance</td>
+</tr>
+</tbody>
+</table></div>
+<ol type="1">
+<li>Which row has an applicability decision that is probably wrong, and
+why? (Hint: Lesson S07-L04, Article 2(2).)</li>
+<li>Which rows are legal obligations, which contractual and which
+voluntary?</li>
+<li>EDSA-TP-01 serves three rows. What is the advantage, and what is the
+risk if EDSA-TP-01 fails a test?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>What is a compliance theme, and why does an obligation map use
+them?</li>
+</ol>
+<p>Answer: A group of related obligations from different instruments
+that can be met by the same controls, such as breach notification.
+Themes keep the map readable and make it easy to design one common
+control per theme.</p>
+<ol start="2" type="1">
+<li>When instruments set different deadlines for the same kind of event,
+what should the common control be designed to meet?</li>
+</ol>
+<p>Answer: The strictest requirement, with any instrument-specific
+steps, such as a different regulator or form, added as extra steps.</p>
+<ol start="3" type="1">
+<li>A row's applicability depends on whether a type of data falls under
+a legal exclusion. What should the analyst write?</li>
+</ol>
+<p>Answer: "Confirm with counsel", with the facts, an owner and a target
+date. The analyst should not guess or leave the row blank.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Compliance theme</strong> — A group of related obligations
+from different instruments that can be met by the same controls, such as
+breach notification, third-party contracts or records of
+processing.</li>
+<li><strong>Control mapping</strong> — A documented link between a
+control in one set, such as an organisation's control library, and the
+related controls or outcomes in other frameworks, with a note of how
+closely they match; also called a crosswalk.</li>
+<li><strong>Cross-framework obligation map</strong> — A table that links
+each applicable obligation, across laws, regulations, contracts and
+voluntary frameworks, to the organisation's common controls that meet
+it, with an owner and the evidence for each.</li>
+<li><strong>Common control</strong> — A single control in the
+organisation's control library designed to meet requirements from
+several obligations or frameworks at once.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>An obligation map links applicable obligations from laws,
+regulations, contracts and voluntary frameworks to the organisation's
+own common controls, owners and evidence.</li>
+<li>Build it in five steps: profile, applicability, themes, map to
+common controls, design to the strictest requirement and maintain.</li>
+<li>"Partly" and "Confirm with counsel" are legitimate applicability
+answers; record the reason and an owner.</li>
+<li>Label voluntary frameworks as voluntary, record versions and dates,
+and never fill cells from memory.</li>
+<li><strong>Practical takeaway:</strong> start your map with one theme
+that has hard deadlines, such as incident and breach notification, and
+make sure one procedure meets the strictest clock.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>Operational Risk Management Regulation, C 1/2026, CBUAE Rulebook: <a
+href="https://rulebook.centralbank.ae/en/rulebook/operational-risk-management-regulation">https://rulebook.centralbank.ae/en/rulebook/operational-risk-management-regulation</a></li>
+<li>Consumer Protection Regulation, C 8/2020, CBUAE Rulebook: <a
+href="https://rulebook.centralbank.ae/en/rulebook/consumer-protection-regulation">https://rulebook.centralbank.ae/en/rulebook/consumer-protection-regulation</a></li>
+<li>Outsourcing Regulation for Banks, C 14/2021, CBUAE Rulebook: <a
+href="https://rulebook.centralbank.ae/en/rulebook/outsourcing-regulation-banks">https://rulebook.centralbank.ae/en/rulebook/outsourcing-regulation-banks</a></li>
+<li>Regulation (EU) 2016/679 (General Data Protection Regulation),
+EUR-Lex: <a
+href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">https://eur-lex.europa.eu/eli/reg/2016/679/oj</a></li>
+<li>Federal Decree by Law No. (45) of 2021 Concerning the Protection of
+Personal Data, UAE Legislation portal: <a
+href="https://uaelegislation.gov.ae/en/legislations/1972">https://uaelegislation.gov.ae/en/legislations/1972</a></li>
+<li>UAE Information Assurance Standard, Version 2.1, November 2025, UAE
+Cyber Security Council: <a
+href="https://csc.gov.ae/en/w/uae-information-assurance-standard">https://csc.gov.ae/en/w/uae-information-assurance-standard</a></li>
+<li>ISO 37301:2021 <em>Compliance management systems — Requirements with
+guidance for use</em>, ISO: <a
+href="https://www.iso.org/standard/75080.html">https://www.iso.org/standard/75080.html</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S07-L05.html">← S07-L05 — GCC sector rules: PCI DSS, CBUAE, ADHICS, UAE IA and NCA ECC</a><a href="S07-exercise.html">Exercise 07 — Applicability triage and obligation map →</a></nav></main></body></html>

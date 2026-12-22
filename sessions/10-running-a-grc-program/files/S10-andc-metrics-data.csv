@@ -1,0 +1,19 @@
+data_id,measure,unit,q1_2026,q2_2026,q3_2026,data_source,notes
+D01,Registered patients at quarter end,count,6200,12800,20000,App database,Growth plan: 60000 by end of 2027
+D02,Lowest monthly telehealth availability in service hours,%,99.9,99.7,99.1,V1 monthly service report,August 2026 outage of 3 hours (E1)
+D03,Telehealth consultations completed,count,9100,21400,33800,Telehealth platform,
+D04,Clinicians enrolled in multi-factor authentication for web login,%,40,58,70,Identity system,Admin console MFA is 100% enforced; clinician web login MFA is optional
+D05,Leavers whose telehealth platform access was removed by the end of the leaving day,%,not measured,not measured,not measured,None yet,Internal audit sample Sept 2026: 19 of 25 removed within 30 days (E3)
+D06,Critical vulnerabilities on internet-facing systems open longer than 14 days (quarter end),count,2,11,7,Vulnerability scanner,Tolerance set June 2026: fix within 14 days
+D07,Phishing simulation click rate,%,not run,14,9,Phishing simulation tool,Two campaigns per quarter from Q2
+D08,Security awareness training completion (all staff),%,35,62,81,Learning platform,
+D09,Policy exceptions open past their expiry date,count,0,1,2,Exception register,4 open exceptions at Q3 end
+D10,Critical suppliers with a current security due-diligence review,count,1,2,2,Supplier list,Number of critical suppliers not yet decided (you decide in Part 6)
+D11,Internal audit actions past their due date,count,0,0,0,Audit action tracker,Internal audit access review (E3) report issued Oct 2026; actions not yet agreed
+D12,Restore tests completed for the integration layer this quarter,count,0,0,0,Backup records,Backups run daily (E4)
+D13,Patient privacy complaints,count,0,0,2,Complaints system,Both linked to home working (E2)
+D14,Medicine deliveries not delivered within the promised window,%,6,4,5,V5 delivery report,
+D15,Security alerts from the integration layer triaged within 1 hour (07:00-23:00),%,72,80,77,Ticketing tool,No overnight monitoring
+D16,Remote monitoring alerts reviewed by a nurse within 30 minutes (service hours),%,91,94,88,Monitoring platform,Nurse staffing unchanged while patients grew
+D17,Firewall connections blocked,count,1200000,2600000,4100000,Firewall,
+D18,Policies adopted by reference from the group,count,18,18,18,Policy library,No ANDC-specific remote clinical work policy

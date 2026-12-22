@@ -1,0 +1,357 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S09-L04 — Choosing evidence and sample sizes | GRC 101</title><meta name="description" content="Session 09: Audit &amp; Assurance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/09-audit-assurance/S09-L04-choosing-evidence-and-sample-sizes.md">View on GitHub</a></div></div><main><p class="ses">Session 09: Audit &amp; Assurance</p><h1>S09-L04 — Choosing evidence and sample sizes</h1><h2 id="overview">Overview</h2>
+<p>An audit conclusion is only as good as the evidence behind it.
+Auditors cannot look at everything, so they choose which evidence to
+collect, where to get it and how many items to test. Those choices
+decide whether a conclusion would survive a challenge from management,
+the audit committee or a regulator. This lesson shows how to judge
+evidence quality, define a complete population, select a sample and
+decide how many items to test, using a course convention for sample
+sizes.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S09-O4</strong> Select evidence and sample sizes for
+a control test</li>
+</ul>
+<h2 id="1-what-good-evidence-looks-like">1. What good evidence looks
+like</h2>
+<p>ISO 19011:2026 defines <strong>audit evidence</strong> as "records,
+statements of fact or other information, which are relevant to the audit
+criteria and verifiable". Session 01 defined <strong>evidence</strong>
+as information that shows a control operated or a requirement was met,
+such as a log, a signed approval, a report or a system record. GIAS 2024
+Standard 14.1 gives three tests that every piece of evidence must
+pass:</p>
+<ul>
+<li><strong>Relevant</strong>: it relates to the audit objectives and
+criteria, for the right control, system and period. A March review
+report is not evidence for the June review.</li>
+<li><strong>Reliable</strong>: it is factual and current. GIAS says
+reliability is strengthened when information is obtained directly by an
+internal auditor or from an independent source, is corroborated, or
+comes from a system with effective controls.</li>
+<li><strong>Sufficient</strong>: there is enough of it for a "prudent,
+informed, and competent person" to repeat the work and reach the same
+conclusion (GIAS Standard 14.1).</li>
+</ul>
+<p>GIAS also requires <strong>professional scepticism</strong>:
+questioning and critically assessing the reliability of information.
+Scepticism is not distrust of people; it is refusing to accept a
+statement as evidence until it has been checked.</p>
+<h2 id="2-ranking-evidence-by-reliability">2. Ranking evidence by
+reliability</h2>
+<p>Not all evidence is equal. This ranking is common audit practice, not
+a table from one standard; use it to choose the strongest evidence you
+can reasonably obtain.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Reliability</th>
+<th>Source of evidence</th>
+<th>Gulf Meridian Bank example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Strongest</td>
+<td>Obtained directly by the auditor: re-performance, observation, data
+the auditor extracts from the system</td>
+<td>The auditor exports the MFA policy from the identity provider during
+a screen-share</td>
+</tr>
+<tr class="even">
+<td>Strong</td>
+<td>From an independent third party</td>
+<td>The cloud provider's independent assurance report; a bank
+confirmation</td>
+</tr>
+<tr class="odd">
+<td>Good</td>
+<td>System-generated records from a system with effective IT general
+controls</td>
+<td>Backup job logs; SIEM alert timestamps; ticket history</td>
+</tr>
+<tr class="even">
+<td>Moderate</td>
+<td>Documents prepared by the auditee, corroborated by other
+evidence</td>
+<td>A signed review report, checked against the account list it
+reviewed</td>
+</tr>
+<tr class="odd">
+<td>Weak</td>
+<td>Summaries prepared by the auditee, not corroborated</td>
+<td>A monthly KPI slide saying "98% within target"</td>
+</tr>
+<tr class="even">
+<td>Weakest</td>
+<td>Oral statements</td>
+<td>"We always do the review; it's just not written down"</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two practical rules follow. First, <strong>prefer source data to
+summaries</strong>: ask for the underlying alert list, not the
+dashboard. Second, <strong>corroborate</strong>: an interview plus a
+matching log is far stronger than either alone. If relevant evidence
+simply cannot be obtained, GIAS requires the auditor to decide whether
+that absence is itself a finding.</p>
+<h2 id="3-the-population-and-its-completeness">3. The population and its
+completeness</h2>
+<p>A <strong>population</strong> is the complete set of items from which
+a sample is drawn, such as every occurrence of a control during the test
+period. Each item is a <strong>sampling unit</strong>: one review, one
+alert, one day's backup, one leaver.</p>
+<p>Three checks protect the population:</p>
+<ul>
+<li><strong>Right source.</strong> Take the population from the system
+of record, ideally extracted by or in front of the auditor, not from a
+list kept by the person who performs the control. A team's own
+spreadsheet of "alerts we handled" will not contain the alerts they
+missed.</li>
+<li><strong>Complete.</strong> Reconcile the count with another source:
+number of days in the period, total alerts in the SIEM, leavers in the
+HR system. If the counts differ, find out why before sampling.</li>
+<li><strong>Right direction.</strong> Sample from the population where a
+failure would appear. To test that every leaver lost access, sample from
+the <strong>HR leaver list</strong> and trace each person to the system.
+If you sample from the list of disabled accounts, you will only ever see
+leavers whose access <em>was</em> removed.</li>
+</ul>
+<p>GIAS adds a documentation rule: when sampling is used, the work
+programme should include "the sampling methodology, population, sample
+size, and whether the results can be projected to the population"
+(Standard 13.6, considerations).</p>
+<h2 id="4-selecting-the-sample">4. Selecting the sample</h2>
+<p><strong>Sampling</strong> is testing some items from a population to
+reach a conclusion about the whole population. A <strong>sample</strong>
+is the set of items selected. The way you select matters as much as the
+size:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>How it works</th>
+<th>When to use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Random</td>
+<td>Every item has an equal chance; use a random number generator</td>
+<td>Default for most control tests; easy to defend</td>
+</tr>
+<tr class="even">
+<td>Systematic</td>
+<td>Pick a random start, then every nth item</td>
+<td>Long lists in date order; spreads the sample across the period</td>
+</tr>
+<tr class="odd">
+<td>Judgemental (targeted)</td>
+<td>The auditor picks items on purpose, such as weekends, month-ends or
+high-value items</td>
+<td>To probe a known risk; results cannot be projected to the whole
+population</td>
+</tr>
+<tr class="even">
+<td>Whole population</td>
+<td>Test every item, often with data analytics</td>
+<td>Small populations, or data that can be tested by a script, such as
+all sign-ins or all alerts</td>
+</tr>
+</tbody>
+</table></div>
+<p>GIAS encourages auditors to "consider whether to test a complete data
+population or a representative sample", and notes that data analysis
+software makes whole-population testing practical. If a script can check
+every one of 1,146 alerts against a 15-minute target, that is stronger
+evidence than any sample.</p>
+<p><strong>Statistical and non-statistical sampling.</strong>
+Statistical sampling uses probability theory to set the sample size and
+measure how confident you can be when projecting the result to the
+population. Non-statistical sampling relies on the auditor's judgement
+and a methodology's convention. Most control testing at foundation level
+is non-statistical, which is why the selection must still be unbiased
+and spread across the period.</p>
+<h2 id="5-how-many-items-an-illustrative-course-convention">5. How many
+items? An illustrative course convention</h2>
+<p>There is no single official sample-size table for control testing.
+Audit firms, internal audit functions and regulators each set their own
+in their methodology. <strong>The table below is this course's
+illustrative convention</strong>, similar in shape to many
+organisations' tables, for use in the lab. It is not taken from any
+standard; in real work, use your organisation's methodology.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>How often the control operates</th>
+<th>Occurrences in a year</th>
+<th>Course sample size</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Annually</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Quarterly</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>Monthly</td>
+<td>12</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Weekly</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td>Daily</td>
+<td>about 250–365</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>Many times a day (per event or transaction)</td>
+<td>hundreds or more</td>
+<td>25</td>
+</tr>
+<tr class="odd">
+<td>Automated (system-enforced)</td>
+<td>continuous</td>
+<td>1 occurrence, plus evidence the configuration did not change in the
+period</td>
+</tr>
+</tbody>
+</table></div>
+<p>Course rules for using the table:</p>
+<ol type="1">
+<li><strong>Small populations: test them all.</strong> If the population
+is not much bigger than the sample (for example three quarterly
+reviews), test every item.</li>
+<li><strong>Higher risk: test more.</strong> For a key control on a high
+risk, or a control with a previous audit finding, test more items or the
+whole population.</li>
+<li><strong>Spread the sample</strong> across the whole test
+period.</li>
+<li><strong>Exceptions.</strong> An <strong>exception</strong> (in
+control testing) is an item in the sample where the control did not
+operate as designed (also called a deviation). Find out why for every
+exception. Under this course's convention, one exception that is clearly
+isolated and explained may be followed by testing a further sample of
+the same size; any further exception, or two or more in the first
+sample, means the control did not operate effectively.</li>
+<li><strong>Units performed separately count separately.</strong> If
+four system owners each perform the quarterly review, the population is
+all reviews by all owners in the period.</li>
+</ol>
+<p><strong>Matching evidence to the test.</strong> For each control,
+write down the population, its source, the sample size, the selection
+method, the test method (Lesson S09-L03) and the evidence you expect to
+see. Example for C-070, <em>the SOC triages every high-severity SIEM
+alert within 15 minutes</em>: population = all high-severity alerts from
+1 January to 30 September, extracted from the SIEM by the auditor;
+per-event control, so 25 alerts, selected at random; test = inspect the
+SIEM alert time and the first triage action time in the ticket; expected
+evidence = timestamps showing triage within 15 minutes.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health's control library includes: <em>EMR accounts of
+leavers are disabled within one working day of the leaving date,
+triggered by the HR system feed.</em> The audit covers 1 January to 30
+September. The IT service desk sends the auditor a spreadsheet titled
+"EMR accounts disabled 2026" with 85 rows, each with a name and a
+disable date. The HR system shows 112 leavers in the same period. The IT
+manager says: "Pick any ten rows; you'll see we disable them the same
+day."</p>
+<p>Questions:</p>
+<ol type="1">
+<li>What is wrong with using the service desk spreadsheet as the
+population? Which population should the auditor use, and why does the
+direction of testing matter here?</li>
+<li>Using the course convention, how many items would you test, how
+would you select them, and would you change the number given that this
+control protects patient records?</li>
+<li>For each sampled leaver, what evidence would you inspect, and from
+which system, to decide whether the control operated?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Rank these from most to least reliable: the SOC manager's KPI slide;
+SIEM alert timestamps extracted by the auditor; an analyst's statement
+that alerts are "always triaged quickly".</li>
+</ol>
+<p>Answer: SIEM timestamps extracted by the auditor (obtained directly
+from the system), then the KPI slide (an auditee summary), then the
+analyst's statement (oral evidence, weakest).</p>
+<ol start="2" type="1">
+<li>A control runs daily. Using the course convention, how many items
+would you test, and how would you spread them?</li>
+</ol>
+<p>Answer: 20 items, selected at random or systematically across the
+whole test period, not all from the same month.</p>
+<ol start="3" type="1">
+<li>In a sample of 20 daily backups you find one failed job that was not
+rerun. What should you do under the course convention?</li>
+</ol>
+<p>Answer: Investigate the cause. If it is clearly isolated and
+explained, you may test a further 20; if any further exception appears,
+conclude the control did not operate effectively. Either way, the
+exception is documented.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Audit evidence</strong> — Records, statements of fact or
+other information that are relevant to the audit criteria and can be
+verified.</li>
+<li><strong>Evidence</strong> — Information that shows a control
+operated or a requirement was met, such as a log, a signed approval, a
+report or a system record.</li>
+<li><strong>Exception (control testing)</strong> — An item in a sample
+where the control did not operate as designed; also called a
+deviation.</li>
+<li><strong>Population</strong> — The complete set of items from which a
+sample is drawn, such as every occurrence of a control during the test
+period.</li>
+<li><strong>Professional scepticism</strong> — Questioning and
+critically assessing the reliability of information before accepting it
+as evidence.</li>
+<li><strong>Sample</strong> — The set of items selected from a
+population for testing.</li>
+<li><strong>Sampling</strong> — Testing some items from a population to
+reach a conclusion about the whole population.</li>
+<li><strong>Sampling unit</strong> — One item in a population, such as
+one review, one alert, one day's backup or one leaver.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Evidence must be relevant, reliable and sufficient; prefer evidence
+you obtain directly or from the system of record over summaries and
+statements.</li>
+<li>Define the population from the right source, check it is complete,
+and sample in the direction where failures would appear.</li>
+<li>Select without bias (random or systematic), use judgemental
+selection only to probe a known risk, and test whole populations with
+data analytics when you can.</li>
+<li>Sample sizes come from your methodology; this course uses an
+illustrative frequency-based convention. Test small populations in full
+and test more when the risk is higher.</li>
+<li><strong>Practical takeaway:</strong> before you test, write one line
+per control: population and source, size, sample size, selection method,
+test method and expected evidence. If you cannot write it, you are not
+ready to test.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li><em>Global Internal Audit Standards</em>, 2024 (effective 9 January
+2025), Standards 13.6 and 14.1, The Institute of Internal Auditors: <a
+href="https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/">https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/</a></li>
+<li>ISO 19011:2026 <em>Guidelines for auditing management systems</em>,
+ISO: <a
+href="https://committee.iso.org/standard/88984.html">https://committee.iso.org/standard/88984.html</a></li>
+<li>NIST SP 800-53A Rev. 5, <em>Assessing Security and Privacy Controls
+in Information Systems and Organizations</em>, January 2022, NIST: <a
+href="https://csrc.nist.gov/pubs/sp/800/53/a/r5/final">https://csrc.nist.gov/pubs/sp/800/53/a/r5/final</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S09-L03.html">← S09-L03 — Testing controls: design and operating effectiveness</a><a href="S09-L05.html">S09-L05 — Writing audit findings and judging the evidence →</a></nav></main></body></html>

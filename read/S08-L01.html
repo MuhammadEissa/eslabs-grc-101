@@ -1,0 +1,401 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S08-L01 — Third parties and the TPRM lifecycle | GRC 101</title><meta name="description" content="Session 08: Third-Party Risk &amp; Resilience"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/08-third-party-risk-resilience/S08-L01-third-parties-and-the-tprm-lifecycle.md">View on GitHub</a></div></div><main><p class="ses">Session 08: Third-Party Risk &amp; Resilience</p><h1>S08-L01 — Third parties and the TPRM lifecycle</h1><h2 id="overview">Overview</h2>
+<p>Few organisations run every service themselves. Banks rent cloud
+platforms, hospitals buy clinical software as a service, and government
+entities hire contractors to build and run their portals. Each of these
+suppliers can cause a breach or an outage that lands on your customers,
+your regulator and your board. This lesson explains what third-party
+risk is, why accountability does not move when work is outsourced, and
+the lifecycle that a third-party risk management programme follows from
+the first idea to the end of the relationship.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S08-O1</strong> Describe the third-party risk
+management lifecycle</li>
+</ul>
+<h2 id="1-third-parties-suppliers-and-the-supply-chain">1. Third
+parties, suppliers and the supply chain</h2>
+<p>A <strong>third party</strong> is any organisation or person outside
+the organisation that it has a business relationship with, such as a
+supplier, outsourcing provider, partner or contractor. Most third
+parties are suppliers. A <strong>supplier</strong> is a third party that
+provides products or services to the organisation: software, cloud
+hosting, card printing, cleaning, legal advice or data centre
+cooling.</p>
+<p>Some supplier relationships are <strong>outsourcing</strong>: an
+arrangement in which a third party performs an activity that the
+organisation would otherwise perform itself. When Gulf Meridian Bank, a
+fictional UAE bank, hands its call-centre overflow to an external
+contact centre, that is outsourcing. When it buys printer paper, it is a
+purchase, not outsourcing. Regulators often have their own, more precise
+definition of outsourcing, so always check the one that applies to
+you.</p>
+<p>Every supplier has its own suppliers. The <strong>supply
+chain</strong> is the linked set of organisations, people, processes and
+resources involved in providing a product or service, from the original
+source to the organisation that uses it. NIST CSF 2.0 describes
+technology supply chains as "complex, globally distributed" with
+"multiple levels of outsourcing". Lesson S08-L05 deals with the
+suppliers of your suppliers; this lesson stays with the third parties
+you contract with directly.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Relationship</th>
+<th>Example at Gulf Meridian Bank</th>
+<th>Outsourcing?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cloud hosting of the mobile banking platform</td>
+<td>A cloud provider runs the servers and databases</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Card personalisation and posting</td>
+<td>A bureau prints and mails new debit cards</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Office stationery</td>
+<td>A supplier delivers paper and pens</td>
+<td>No: a purchase</td>
+</tr>
+<tr class="even">
+<td>External legal counsel</td>
+<td>A law firm advises on a contract dispute</td>
+<td>Usually no: specialist advice</td>
+</tr>
+<tr class="odd">
+<td>Data centre cooling maintenance</td>
+<td>Engineers service the chillers twice a year</td>
+<td>Yes, and often critical even though it is not IT</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row matters. A supplier does not need to touch data to be
+critical. If the chillers fail, every system in the data centre
+stops.</p>
+<h2 id="2-why-third-party-risk-is-your-risk">2. Why third-party risk is
+your risk</h2>
+<p>NIST SP 800-161 Rev. 1 describes cybersecurity risk in the supply
+chain as "the potential for harm or compromise that may arise from
+suppliers, their supply chains, their products, or their services". In
+practice, third parties bring risk in four ways:</p>
+<ul>
+<li><strong>Access</strong>: the supplier connects to your network or
+holds administrator accounts on your systems.</li>
+<li><strong>Data</strong>: the supplier stores or processes your
+customers' or patients' information.</li>
+<li><strong>Dependency</strong>: your service stops if the supplier's
+service stops.</li>
+<li><strong>Conduct and compliance</strong>: the supplier's behaviour,
+or its failure to meet a law, becomes your problem with a regulator or
+the public.</li>
+</ul>
+<p>Session 01 introduced <strong>accountability</strong>: being
+answerable for an outcome, including for work delegated or outsourced to
+others; it stays with the person or body that holds it. Outsourcing
+moves the work, not the accountability. If a cloud provider loses Gulf
+Meridian Bank's customer data, customers and the regulator will hold the
+bank to account. The supplier is responsible for running the controls it
+has agreed to operate; the bank remains accountable for choosing the
+supplier, setting its requirements and checking that they are met.</p>
+<p>The same applies to risk ownership (Session 04). The <strong>risk
+owner</strong> for "mobile banking unavailable because the hosting
+provider fails" is the bank manager whose objective is affected,
+typically the Head of Retail Banking, not the supplier and not the
+procurement team.</p>
+<p><strong>Third-party risk management (TPRM)</strong> is the process of
+identifying, assessing, treating and monitoring the risks that arise
+from an organisation's use of third parties, across the whole
+relationship from planning to exit. In cybersecurity frameworks you will
+also see the narrower term <strong>cybersecurity supply chain risk
+management (C-SCRM)</strong>: in NIST CSF 2.0's words, "a systematic
+process for managing exposure to cybersecurity risk throughout supply
+chains and developing appropriate response strategies, policies,
+processes, and procedures". TPRM is the broader programme; C-SCRM is its
+cybersecurity part.</p>
+<h2 id="3-the-tprm-lifecycle">3. The TPRM lifecycle</h2>
+<p>The <strong>TPRM lifecycle</strong> is the sequence of stages a
+third-party relationship passes through, from planning and due diligence
+to contracting, monitoring and exit, with risk activities at each stage.
+Organisations draw it with between five and eight boxes. This course
+uses six stages.</p>
+<pre class="text"><code>1. PLAN AND TIER  --&gt;  2. DUE DILIGENCE  --&gt;  3. CONTRACT  --&gt;  4. ONBOARD
+                                                                    |
+6. EXIT  &lt;--------------------  5. MONITOR AND REVIEW  &lt;-------------+</code></pre>
+<ol type="1">
+<li><strong>Plan and tier.</strong> Before talking to suppliers, the
+business owner defines the need, and the risk and security teams
+estimate the inherent risk: how critical is the service, what data and
+access will the supplier have, and how easily could it be replaced? The
+answer sets the supplier's tier (Lesson S08-L02).</li>
+<li><strong>Due diligence.</strong> <strong>Due diligence</strong> means
+the checks an organisation carries out on a proposed third party before
+entering a relationship, to understand the risks it brings and whether
+they can be managed. The depth depends on the tier: a short screening
+for low-risk suppliers, a full questionnaire with evidence for critical
+ones.</li>
+<li><strong>Contract.</strong> Requirements found in due diligence
+become contract clauses: security obligations, incident notification,
+service levels, recovery times, subcontracting rules, the right to
+audit, data return and exit support. If it is not in the contract, it is
+hard to enforce later.</li>
+<li><strong>Onboard.</strong> Access is granted on a least-privilege
+basis, the supplier is added to the supplier inventory, and the
+supplier's contacts are added to incident and continuity plans.</li>
+<li><strong>Monitor and review.</strong> Risk does not stand still. The
+organisation reviews performance and security on a schedule set by the
+tier, and also when something changes: a breach at the supplier, a new
+subcontractor, a merger, a move of data to another country.</li>
+<li><strong>Exit.</strong> Relationships end: by plan, by contract
+expiry or suddenly. Exit covers removing access, getting data back or
+securely deleted, and moving the service elsewhere without unacceptable
+disruption.</li>
+</ol>
+<p>Notice that two stages, due diligence and contract, happen
+<strong>before</strong> the organisation is committed. That is when its
+leverage is greatest. After signature, a supplier has little reason to
+accept new obligations.</p>
+<h2 id="4-the-lifecycle-in-nist-csf-20-and-other-frameworks">4. The
+lifecycle in NIST CSF 2.0 and other frameworks</h2>
+<p>You do not have to invent this lifecycle. NIST CSF 2.0's Govern
+function contains the category <strong>Cybersecurity Supply Chain Risk
+Management (GV.SC)</strong>, and its subcategories follow the same
+journey. Session 02 placed GV.SC in the Govern function; here are the
+outcomes that map most directly to the stages:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>NIST CSF 2.0 outcome (verbatim)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Plan and tier</td>
+<td>GV.SC-04 "Suppliers are known and prioritized by criticality"</td>
+</tr>
+<tr class="even">
+<td>Due diligence</td>
+<td>GV.SC-06 "Planning and due diligence are performed to reduce risks
+before entering into formal supplier or other third-party
+relationships"</td>
+</tr>
+<tr class="odd">
+<td>Contract</td>
+<td>GV.SC-05 Requirements to address supply chain risks are "integrated
+into contracts and other types of agreements"</td>
+</tr>
+<tr class="even">
+<td>Onboard</td>
+<td>GV.SC-08 "Relevant suppliers and other third parties are included in
+incident planning, response, and recovery activities"</td>
+</tr>
+<tr class="odd">
+<td>Monitor and review</td>
+<td>GV.SC-07 Risks are "understood, recorded, prioritized, assessed,
+responded to, and monitored over the course of the relationship"</td>
+</tr>
+<tr class="even">
+<td>Exit</td>
+<td>GV.SC-10 Plans "include provisions for activities that occur after
+the conclusion of a partnership or service agreement"</td>
+</tr>
+</tbody>
+</table></div>
+<p>The other GV.SC outcomes set up the programme around the lifecycle: a
+C-SCRM strategy and policy agreed by stakeholders (GV.SC-01), roles for
+suppliers and partners (GV.SC-02), and integration with enterprise risk
+management (GV.SC-03 and GV.SC-09).</p>
+<p>Other references you will meet:</p>
+<ul>
+<li><strong>ISO/IEC 27001:2022 Annex A</strong> (Session 06) has a group
+of supplier controls: 5.19 Information security in supplier
+relationships; 5.20 Addressing information security within supplier
+agreements; 5.21 Managing information security in the ICT supply chain;
+5.22 Monitoring, review and change management of supplier services; and
+5.23 Information security for use of cloud services.</li>
+<li><strong>ISO/IEC 27036</strong>, <em>Cybersecurity — Supplier
+relationships</em>, a multi-part series: Part 1 (2021) overview and
+concepts, Part 2 (2022) requirements, Part 3 (2023) guidelines for
+hardware, software and services supply chain security, and Part 4 (2016)
+guidelines for security of cloud services.</li>
+<li><strong>NIST SP 800-161 Rev. 1</strong> (May 2022, updated November
+2024), the in-depth NIST guide to C-SCRM that CSF 2.0 points to.</li>
+</ul>
+<h2 id="5-regulators-and-roles">5. Regulators and roles</h2>
+<p>In the GCC, regulators expect banks and other regulated firms to
+manage outsourcing formally. For example, the Central Bank of the UAE
+(CBUAE) issued the <strong>Outsourcing Regulation for Banks</strong>
+(Circular No. 14/2021), with accompanying Standards. Its introduction
+says that outsourcing arrangements "must be subject to appropriate due
+diligence, approval and ongoing monitoring, in order to identify and
+mitigate risks inherent in Outsourcing". Its articles cover topics such
+as governance and risk management, an outsourcing register, data
+protection and outsourcing agreements. Session 07 places rules like this
+in the wider regulatory landscape.</p>
+<p>This course explains legal and regulatory obligations at foundation
+level. It is not legal advice; how a regulation applies to a specific
+organisation is a question for its compliance function and qualified
+legal counsel.</p>
+<p>TPRM touches many roles. A typical split, using the Three Lines Model
+from Session 01:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Line</th>
+<th>Typical TPRM responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Business owner of the service (for example Head of Retail
+Banking)</td>
+<td>First</td>
+<td>Defines the need; owns the risk; approves or rejects the supplier
+within appetite</td>
+</tr>
+<tr class="even">
+<td>Procurement</td>
+<td>First</td>
+<td>Runs sourcing and contracting; keeps the supplier inventory</td>
+</tr>
+<tr class="odd">
+<td>IT and information security operations</td>
+<td>First</td>
+<td>Assesses technical controls; manages supplier access</td>
+</tr>
+<tr class="even">
+<td>Information security risk (CISO), third-party risk and
+compliance</td>
+<td>Second-line roles</td>
+<td>Set the TPRM policy and tiering method; review and challenge
+assessments; check regulatory requirements</td>
+</tr>
+<tr class="odd">
+<td>Internal audit</td>
+<td>Third</td>
+<td>Gives independent assurance that the TPRM programme works</td>
+</tr>
+</tbody>
+</table></div>
+<p>The NICE Framework (Session 01) has a work role for this area:
+<strong>Cybersecurity Supply Chain Risk Management</strong>
+(OG-WRL-017).</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank wants to launch a new card-dispute service within
+six weeks. The Head of Cards has already chosen a fictional
+software-as-a-service provider, Nizaa Dispute Cloud, because "the demo
+was excellent". Procurement has been told to "sign their standard
+contract by Friday". The contract has no security requirements, no
+incident notification period and no right to audit. Nobody has asked
+where customers' card data will be stored. The CISO's team hears about
+the project from the supplier's onboarding email asking for VPN
+accounts.</p>
+<ol type="1">
+<li>Which stages of the TPRM lifecycle have been skipped or compressed?
+Name them and say what should have happened in each.</li>
+<li>The Head of Cards says: "Once Nizaa runs the service, card data risk
+is their problem." Explain why this is wrong.</li>
+<li>Which NIST CSF 2.0 GV.SC outcomes would the bank fail to meet if it
+signs on Friday? Name two.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>A hospital buys printer toner from a supplier and separately pays an
+external company to run its patient-records archive. Which of these is
+outsourcing, and why does the difference matter for TPRM?</li>
+</ol>
+<p>Answer: The archive is outsourcing, because the company performs an
+activity the hospital would otherwise do itself and holds patient data.
+The toner is a simple purchase. Outsourcing of a sensitive activity
+needs deeper due diligence, stronger contract terms and closer
+monitoring.</p>
+<ol start="2" type="1">
+<li>Why are due diligence and contracting the stages where the
+organisation has the most leverage?</li>
+</ol>
+<p>Answer: Both happen before the organisation is committed. The
+supplier wants the contract, so it is willing to answer questions,
+provide evidence and accept obligations. After signature, new
+requirements need renegotiation.</p>
+<ol start="3" type="1">
+<li>Which stage of the lifecycle deals with removing a supplier's access
+and getting data back, and which CSF 2.0 subcategory supports it?</li>
+</ol>
+<p>Answer: Exit. GV.SC-10 says plans include provisions for activities
+after a partnership or service agreement ends.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Accountability</strong> — Being answerable for an outcome,
+including for work delegated or outsourced to others; it stays with the
+person or body that holds it.</li>
+<li><strong>Cybersecurity supply chain risk management (C-SCRM)</strong>
+— A systematic process for managing exposure to cybersecurity risk
+throughout supply chains and developing appropriate response strategies,
+policies, processes and procedures.</li>
+<li><strong>Due diligence</strong> — The checks an organisation carries
+out on a proposed third party before entering a relationship, to
+understand the risks it brings and whether they can be managed.</li>
+<li><strong>Outsourcing</strong> — An arrangement in which a third party
+performs an activity that the organisation would otherwise perform
+itself.</li>
+<li><strong>Supplier</strong> — A third party that provides products or
+services to the organisation.</li>
+<li><strong>Supply chain</strong> — The linked set of organisations,
+people, processes and resources involved in providing a product or
+service, from the original source to the organisation that uses it.</li>
+<li><strong>Third party</strong> — Any organisation or person outside
+the organisation that it has a business relationship with, such as a
+supplier, outsourcing provider, partner or contractor.</li>
+<li><strong>Third-party risk management (TPRM)</strong> — The process of
+identifying, assessing, treating and monitoring the risks that arise
+from an organisation's use of third parties, across the whole
+relationship from planning to exit.</li>
+<li><strong>TPRM lifecycle</strong> — The sequence of stages a
+third-party relationship passes through, from planning and due diligence
+to contracting, monitoring and exit, with risk activities at each
+stage.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Third parties bring risk through access, data, dependency and
+conduct; a supplier can be critical without touching any data.</li>
+<li>Outsourcing moves the work, not the accountability: the organisation
+stays answerable, and its own manager owns the risk.</li>
+<li>The course's TPRM lifecycle has six stages: plan and tier, due
+diligence, contract, onboard, monitor and review, exit.</li>
+<li>NIST CSF 2.0 GV.SC, ISO/IEC 27001:2022 Annex A 5.19–5.23, ISO/IEC
+27036 and NIST SP 800-161 Rev. 1 support each stage; regulators such as
+the CBUAE expect due diligence, approval and ongoing monitoring.</li>
+<li><strong>Practical takeaway:</strong> for any new supplier, ask two
+questions before anyone signs: "What tier is it?" and "Which of our
+requirements are in the contract?"</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST SP 800-161 Rev. 1 <em>Cybersecurity Supply Chain Risk
+Management Practices for Systems and Organizations</em>, May 2022
+(updated November 2024), National Institute of Standards and Technology:
+<a
+href="https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final">https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final</a></li>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO/IEC 27036-1:2021 <em>Cybersecurity — Supplier relationships —
+Part 1: Overview and concepts</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/82905.html">https://www.iso.org/standard/82905.html</a></li>
+<li>Central Bank of the UAE, <em>Outsourcing Regulation for Banks</em>,
+Circular No. 14/2021: <a
+href="https://www.centralbank.ae/media/vvcmsuph/2021-05-31-outsourcing-reg-final_1.pdf">https://www.centralbank.ae/media/vvcmsuph/2021-05-31-outsourcing-reg-final_1.pdf</a></li>
+<li>CBUAE Rulebook, Central Bank of the UAE: <a
+href="https://rulebook.centralbank.ae/en">https://rulebook.centralbank.ae/en</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S07-exercise.html">← Exercise 07 — Applicability triage and obligation map</a><a href="S08-L02.html">S08-L02 — Tiering suppliers and running due diligence →</a></nav></main></body></html>

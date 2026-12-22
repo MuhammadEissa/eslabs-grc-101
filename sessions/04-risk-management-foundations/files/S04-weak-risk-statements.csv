@@ -1,0 +1,11 @@
+statement_id,source,weak_statement,context
+W01,Digital services team,The patient portal.,The portal lets patients see test results and book appointments; about 120000 registered users
+W02,Biomedical engineering,Medical devices could be hacked.,Infusion pumps and patient monitors on the wards connect to the hospital network for central monitoring
+W03,Radiology IT support,Unsupported operating system on the radiology workstations.,Twelve workstations used to view and report scans run an operating system version the vendor no longer patches; the imaging software supplier has not certified a newer version
+W04,Quality department,Loss of accreditation.,The group's hospitals hold international healthcare accreditation; surveyors review patient-record security and incident handling
+W05,IT operations,The electronic medical record (EMR) system was unavailable for six hours on 3 September because a storage upgrade failed.,Clinicians used paper downtime forms; there is one storage array and upgrades are done during the day
+W06,Information security,Insider threat risk: medium.,Entry carried over from last year's register with no other description
+W07,Procurement,Third-party suppliers have too much access and some supplier contracts have expired and contractors' ID badges are often not returned.,Raised by procurement after an internal review of supplier onboarding
+W08,Chief Information Officer,Al Noor Health needs a 24/7 security operations centre.,The CIO wants funding approved in next year's budget
+W09,Human resources,"Because of phishing, there could be a breach.",HR staff receive many emails with attachments from job applicants and handle staff payroll and identity documents
+W10,Medical director's office,"Doctors may use personal messaging apps to send patient images to colleagues, which is bad.",Doctors on call share wound and scan photos to get quick second opinions; there is no approved secure messaging tool

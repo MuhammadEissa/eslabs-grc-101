@@ -1,0 +1,13 @@
+card_id,who,task,context
+C01,Board Risk Committee,Approves the updated information security risk appetite statement,The statement was proposed by the Chief Risk Officer after consultation with business heads
+C02,Head of IT Security Operations,Approves firewall rule changes after checking them against the firewall standard,Reports to the Chief Operating Officer and runs the firewall and SOC teams
+C03,Information security risk team,Reviews the cloud migration risk assessment prepared by IT and challenges two likelihood ratings,Reports to the Chief Risk Officer; does not run any IT systems
+C04,Compliance team,Reviews a new circular from the bank's regulator and adds its requirements to the compliance obligations register,Also briefs the business owners affected by the circular
+C05,Head of Cards,Signs a six-month acceptance of the residual risk on a legacy card system,The residual risk is within the board-approved risk appetite
+C06,IT service desk,Removes leavers' system access within one business day and keeps the tickets,The access management procedure sets the one-day target
+C07,Internal audit,Reviews the effectiveness of privileged access controls across the bank and gives an opinion,Reports the result to the audit committee
+C08,Internal audit,Gives written observations on the control design of a new customer onboarding app before go-live,The project team asked for the review; the project sponsor makes all design decisions
+C09,External IT audit firm,Performs the cybersecurity audit that is in internal audit's annual plan,Engaged and directed by the chief audit executive
+C10,Statutory external auditor,Tests IT general controls as part of the audit of the bank's financial statements,Gives its opinion to shareholders
+C11,The bank's regulator,Carries out an on-site inspection of the bank's outsourcing arrangements,Checks compliance with the regulator's outsourcing rules
+C12,Chief audit executive,Is asked to also supervise the compliance function for one year,The Head of Compliance has resigned; the audit committee proposed the arrangement

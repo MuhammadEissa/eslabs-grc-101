@@ -1,0 +1,9 @@
+risk_id,scenario_id,risk_statement,risk_category,objective_affected,risk_owner,existing_controls,control_evidence,inherent_likelihood,inherent_impact,inherent_score,inherent_level,residual_likelihood,residual_impact,residual_score,residual_level,rating_rationale,within_appetite,treatment_option,treatment_justification,treatment_actions,action_owner,due_date,target_likelihood,target_impact,target_level,kri,kri_thresholds,kri_source_frequency,accepted_by_until,status,last_review
+R-01,SC01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-02,SC02,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-03,SC03,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-04,SC04,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-05,SC05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-06,SC06,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-07,SC07,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+R-08,SC08,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

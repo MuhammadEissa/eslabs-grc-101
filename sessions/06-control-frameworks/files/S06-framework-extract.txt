@@ -1,0 +1,144 @@
+GRC 101 - Lab 06 - Framework extract for control mapping
+ESLabs Academy - for use with the fictional organisation Gulf Meridian Bank only
+
+This extract lists candidate framework items for Lab 06. It is NOT complete:
+each framework has many more items. Some items below fit the lab controls
+and some do not; choosing between them is part of the lab. Copy IDs exactly.
+
+Versions: ISO/IEC 27001:2022 Annex A | NIST CSF 2.0 (CSWP 29, 2024) |
+CIS Critical Security Controls v8.1
+
+======================================================================
+1. ISO/IEC 27001:2022 ANNEX A - control numbers and titles only
+   (the control text is in the licensed standard; ISO/IEC 27002:2022
+   gives guidance on the same controls)
+======================================================================
+Organizational controls (theme 5)
+5.1   Policies for information security
+5.15  Access control
+5.16  Identity management
+5.17  Authentication information
+5.18  Access rights
+5.19  Information security in supplier relationships
+5.20  Addressing information security within supplier agreements
+5.21  Managing information security in the ICT supply chain
+5.22  Monitoring, review and change management of supplier services
+5.23  Information security for use of cloud services
+5.24  Information security incident management planning and preparation
+5.25  Assessment and decision on information security events
+
+People controls (theme 6)
+6.3   Information security awareness, education and training
+6.5   Responsibilities after termination or change of employment
+
+Physical controls (theme 7)
+7.1   Physical security perimeters
+7.2   Physical entry
+7.3   Securing offices, rooms and facilities
+7.4   Physical security monitoring
+
+Technological controls (theme 8)
+8.2   Privileged access rights
+8.3   Information access restriction
+8.5   Secure authentication
+8.7   Protection against malware
+8.8   Management of technical vulnerabilities
+8.13  Information backup
+8.15  Logging
+8.16  Monitoring activities
+8.25  Secure development life cycle
+8.28  Secure coding
+8.30  Outsourced development
+
+======================================================================
+2. NIST CSF 2.0 - subcategory IDs and text (NIST CSWP 29, Appendix A)
+======================================================================
+GV.PO-01  Policy for managing cybersecurity risks is established based on
+          organizational context, cybersecurity strategy, and priorities
+          and is communicated and enforced
+GV.RR-04  Cybersecurity is included in human resources practices
+GV.SC-05  Requirements to address cybersecurity risks in supply chains are
+          established, prioritized, and integrated into contracts and other
+          types of agreements with suppliers and other relevant third parties
+GV.SC-07  The risks posed by a supplier, their products and services, and
+          other third parties are understood, recorded, prioritized,
+          assessed, responded to, and monitored over the course of the
+          relationship
+ID.AM-01  Inventories of hardware managed by the organization are maintained
+ID.RA-01  Vulnerabilities in assets are identified, validated, and recorded
+PR.AA-01  Identities and credentials for authorized users, services, and
+          hardware are managed by the organization
+PR.AA-03  Users, services, and hardware are authenticated
+PR.AA-05  Access permissions, entitlements, and authorizations are defined
+          in a policy, managed, enforced, and reviewed, and incorporate the
+          principles of least privilege and separation of duties
+PR.AA-06  Physical access to assets is managed, monitored, and enforced
+          commensurate with risk
+PR.AT-01  Personnel are provided with awareness and training so that they
+          possess the knowledge and skills to perform general tasks with
+          cybersecurity risks in mind
+PR.DS-01  The confidentiality, integrity, and availability of data-at-rest
+          are protected
+PR.DS-11  Backups of data are created, protected, maintained, and tested
+PR.PS-02  Software is maintained, replaced, and removed commensurate with risk
+PR.PS-04  Log records are generated and made available for continuous
+          monitoring
+DE.CM-01  Networks and network services are monitored to find potentially
+          adverse events
+DE.CM-02  The physical environment is monitored to find potentially adverse
+          events
+DE.CM-09  Computing hardware and software, runtime environments, and their
+          data are monitored to find potentially adverse events
+DE.AE-02  Potentially adverse events are analyzed to better understand
+          associated activities
+RS.MA-01  The incident response plan is executed in coordination with
+          relevant third parties once an incident is declared
+RC.RP-03  The integrity of backups and other restoration assets is verified
+          before using them for restoration
+
+======================================================================
+3. CIS CONTROLS v8.1 - Safeguard IDs and titles
+   (security function and Implementation Groups as given by CIS)
+======================================================================
+3.11  Encrypt Sensitive Data At Rest                          Protect   IG2, IG3
+5.1   Establish and Maintain an Inventory of Accounts         Identify  IG1, IG2, IG3
+5.3   Disable Dormant Accounts                                Protect   IG1, IG2, IG3
+5.4   Restrict Administrator Privileges to Dedicated
+      Administrator Accounts                                  Protect   IG1, IG2, IG3
+6.1   Establish an Access Granting Process                    Govern    IG1, IG2, IG3
+6.2   Establish an Access Revoking Process                    Govern    IG1, IG2, IG3
+6.4   Require MFA for Remote Network Access                   Protect   IG1, IG2, IG3
+6.5   Require MFA for Administrative Access                   Protect   IG1, IG2, IG3
+6.8   Define and Maintain Role-Based Access Control           Govern    IG3
+7.1   Establish and Maintain a Vulnerability Management
+      Process                                                 Govern    IG1, IG2, IG3
+7.3   Perform Automated Operating System Patch Management     Protect   IG1, IG2, IG3
+7.4   Perform Automated Application Patch Management          Protect   IG1, IG2, IG3
+8.2   Collect Audit Logs                                      Detect    IG1, IG2, IG3
+8.11  Conduct Audit Log Reviews                               Detect    IG2, IG3
+10.1  Deploy and Maintain Anti-Malware Software               Detect    IG1, IG2, IG3
+11.2  Perform Automated Backups                               Recover   IG1, IG2, IG3
+11.4  Establish and Maintain an Isolated Instance of
+      Recovery Data                                           Recover   IG1, IG2, IG3
+11.5  Test Data Recovery                                      Recover   IG2, IG3
+13.1  Centralize Security Event Alerting                      Detect    IG2, IG3
+14.1  Establish and Maintain a Security Awareness Program     Govern    IG1, IG2, IG3
+14.2  Train Workforce Members to Recognize Social
+      Engineering Attacks                                     Protect   IG1, IG2, IG3
+15.1  Establish and Maintain an Inventory of Service
+      Providers                                               Identify  IG1, IG2, IG3
+15.2  Establish and Maintain a Service Provider Management
+      Policy                                                  Govern    IG2, IG3
+15.4  Ensure Service Provider Contracts Include Security
+      Requirements                                            Govern    IG2, IG3
+16.1  Establish and Maintain a Secure Application
+      Development Process                                     Govern    IG2, IG3
+17.4  Establish and Maintain an Incident Response Process     Govern    IG2, IG3
+
+Note: CIS Controls v8.1 contains no Safeguard for physical entry to
+buildings or rooms. If a control has no match in a framework, write
+"None" and record it as a gap.
+
+Sources: ISO/IEC 27002:2022 contents (titles); NIST CSWP 29 Appendix A;
+CIS Controls Assessment Specification for Controls v8.1
+(https://cas.docs.cisecurity.org/en/latest/).

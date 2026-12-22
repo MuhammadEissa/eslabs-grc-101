@@ -1,0 +1,9 @@
+area,course_scale_current_level_1_to_5,evidence_from_fact_pack,rationale_why_not_one_level_higher,target_level,reason_for_target,roadmap_action_1,roadmap_action_2,action_owner_role,target_date
+Governance (charter; committees; decision rights; reporting),,,,,,,,,
+Policy (policy framework; lifecycle; exceptions),,,,,,,,,
+Risk management (method; register; treatment; KRIs),,,,,,,,,
+Controls (control library; mapping; SoA; testing),,,,,,,,,
+Compliance (obligations register; monitoring),,,,,,,,,
+Third parties and continuity (TPRM; supplier tiers; BIA; MTD, RTO and RPO),,,,,,,,,
+Assurance and improvement (audit; findings follow-up; indicators),,,,,,,,,
+Overall NIST CSF 2.0 Tier (1 Partial; 2 Risk Informed; 3 Repeatable; 4 Adaptive),,,,,,,,,

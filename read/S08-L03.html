@@ -1,0 +1,359 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S08-L03 — Business continuity management and ISO 22301 | GRC 101</title><meta name="description" content="Session 08: Third-Party Risk &amp; Resilience"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/08-third-party-risk-resilience/S08-L03-business-continuity-management-and-iso-22301.md">View on GitHub</a></div></div><main><p class="ses">Session 08: Third-Party Risk &amp; Resilience</p><h1>S08-L03 — Business continuity management and ISO 22301</h1><h2 id="overview">Overview</h2>
+<p>Risk management asks "what might go wrong, and how do we make it less
+likely or less harmful?". Business continuity asks a harder question:
+"when it does go wrong, how do we keep delivering what matters?".
+Floods, power cuts, ransomware and supplier failures all end up as the
+same problem: a service that customers, patients or citizens rely on has
+stopped. This lesson explains business continuity management, how it
+differs from disaster recovery and incident response, and the structure
+of ISO 22301, the international standard for business continuity
+management systems.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S08-O3</strong> Explain business continuity
+management and ISO 22301 basics</li>
+</ul>
+<h2 id="1-business-continuity-and-disruption">1. Business continuity and
+disruption</h2>
+<p>ISO 22301:2019 defines <strong>business continuity</strong> as the
+"capability of an organization to continue the delivery of products and
+services within acceptable time frames at predefined capacity during a
+disruption" (3.3). Three phrases in that definition do the work:</p>
+<ul>
+<li><strong>"Continue the delivery of products and services"</strong>:
+the focus is what the organisation delivers to others, not its IT
+systems as such.</li>
+<li><strong>"Within acceptable time frames"</strong>: continuity is not
+"never stop"; it is "stop for no longer than we can accept".</li>
+<li><strong>"At predefined capacity"</strong>: during a disruption, a
+reduced service may be enough. A hospital might run its pharmacy on
+paper at half its normal speed for a day.</li>
+</ul>
+<p>A <strong>disruption</strong> is an incident, anticipated or not,
+that causes an unplanned, negative deviation from the expected delivery
+of products and services according to the organisation's objectives (ISO
+22301:2019, 3.10). The cause does not matter to the definition. A fire,
+a cyber attack, a strike, a pandemic and a supplier collapse are all
+disruptions if they stop delivery.</p>
+<p><strong>Business continuity management (BCM)</strong> is the ongoing
+management of an organisation's ability to keep delivering its products
+and services during and after a disruption: understanding impacts,
+choosing strategies, writing plans, exercising them and improving. It
+complements risk management (Session 04). Risk treatment tries to reduce
+the likelihood and consequence of specific events; BCM prepares for the
+consequence (a stopped service) whatever the cause, including causes
+nobody predicted.</p>
+<h2
+id="2-continuity-disaster-recovery-incident-response-and-crisis-management">2.
+Continuity, disaster recovery, incident response and crisis
+management</h2>
+<p>These four terms are often mixed up. They overlap, but each answers a
+different question.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Discipline</th>
+<th>Question it answers</th>
+<th>Typical owner</th>
+<th>Example at Al Noor Health</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Incident response</td>
+<td>How do we detect, contain and eradicate this incident?</td>
+<td>Security operations</td>
+<td>Isolate infected servers during a ransomware attack</td>
+</tr>
+<tr class="even">
+<td>Disaster recovery (DR)</td>
+<td>How do we restore the technology?</td>
+<td>IT</td>
+<td>Rebuild the pharmacy system and restore its data from backup</td>
+</tr>
+<tr class="odd">
+<td>Business continuity</td>
+<td>How do we keep delivering the service until the technology is
+back?</td>
+<td>Business owners, coordinated by a BCM function</td>
+<td>Pharmacists dispense from printed medication lists using paper
+forms</td>
+</tr>
+<tr class="even">
+<td>Crisis management</td>
+<td>How do leaders steer the organisation, its decisions and its
+communications?</td>
+<td>Executive crisis team</td>
+<td>The CEO informs the regulator, patients and the media</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Disaster recovery (DR)</strong> is the technical part of
+continuity: restoring IT systems, data and infrastructure after a
+disruption, within the recovery time and recovery point objectives.
+Lesson S08-L04 defines those objectives.</p>
+<p>A common failure is to treat DR as the whole of continuity. IT may
+restore the pharmacy system in 30 hours, exactly as planned, but if
+nobody planned how to dispense medicines during those 30 hours, patients
+are still harmed.</p>
+<p>Frameworks reflect the same split. NIST CSF 2.0 has a Respond
+function for incidents and a Recover function for restoring operations.
+ISO/IEC 27001:2022 Annex A includes 5.29 Information security during
+disruption, 5.30 ICT readiness for business continuity, 8.13 Information
+backup and 8.14 Redundancy of information processing facilities.</p>
+<h2 id="3-iso-22301-at-a-glance">3. ISO 22301 at a glance</h2>
+<p><strong>ISO 22301</strong> is the international standard that
+specifies requirements for a business continuity management system; the
+current edition is ISO 22301:2019, amended in 2024, and a new edition is
+in development. Its full title is <em>Security and resilience — Business
+continuity management systems — Requirements</em>.</p>
+<p>A <strong>business continuity management system (BCMS)</strong> is a
+management system (policy, people, processes and documented information)
+for planning, operating, checking and improving an organisation's
+business continuity, as specified in ISO 22301. ISO 22301's introduction
+states that "The purpose of a BCMS is to prepare for, provide and
+maintain controls and capabilities" for managing the organisation's
+ability to continue to operate during disruptions.</p>
+<p>Key facts about the standard:</p>
+<ul>
+<li><strong>It contains requirements</strong>, written as "shall"
+statements, so an organisation can be <strong>certified</strong> against
+it by an external certification body. It can also self-declare
+conformity or ask customers to confirm it. This is different from ISO
+31000, which is a guideline and cannot be certified.</li>
+<li><strong>It uses the same high-level structure</strong> as other ISO
+management system standards, including ISO/IEC 27001 (Session 06).
+Clauses 4 to 10 follow the Plan-Do-Check-Act cycle, so an organisation
+can run its ISMS and BCMS together.</li>
+<li><strong>It is current, with change coming.</strong> ISO 22301:2019
+was amended in 2024 (Amendment 1, <em>Climate action changes</em>).
+ISO's systematic review decided in December 2025 that the standard
+should be revised, and a committee draft of a third edition (ISO/CD
+22301) is in development. Learn the 2019 edition; check for changes when
+the new edition is published.</li>
+<li><strong>It has companions.</strong> ISO 22313:2020 gives guidance on
+using ISO 22301, and ISO/TS 22317:2021 gives guidelines for business
+impact analysis.</li>
+</ul>
+<h2 id="4-the-structure-of-iso-223012019">4. The structure of ISO
+22301:2019</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Clause</th>
+<th>Title</th>
+<th>In plain words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4</td>
+<td>Context of the organization</td>
+<td>Understand the organisation, its interested parties, legal and
+regulatory requirements, and set the BCMS scope</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>Leadership</td>
+<td>Top management commitment, a business continuity policy, roles and
+authorities</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Planning</td>
+<td>Address risks and opportunities to the BCMS; set business continuity
+objectives</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>Support</td>
+<td>Resources, competence, awareness, communication, documented
+information</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>Operation</td>
+<td>The business continuity work itself (below)</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>Performance evaluation</td>
+<td>Monitoring and measurement, internal audit, management review</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>Improvement</td>
+<td>Nonconformity, corrective action and continual improvement</td>
+</tr>
+</tbody>
+</table></div>
+<p>ISO 22301's introduction says that "Clause 8 defines business
+continuity needs, determines how to address them and develops procedures
+to manage the organization during a disruption." Its subclauses form the
+core BCM cycle:</p>
+<pre class="text"><code>8.2 Business impact analysis    8.3 Business continuity      8.4 Business continuity
+    and risk assessment    --&gt;      strategies and      --&gt;      plans and procedures
+         ^                          solutions                          |
+         |                                                             v
+8.6 Evaluation of business continuity  &lt;------------------  8.5 Exercise programme
+    documentation and capabilities</code></pre>
+<ul>
+<li><strong>8.2 Business impact analysis and risk assessment</strong>:
+work out which activities matter most, how fast the impact of losing
+them grows, and which risks could disrupt them (Lesson S08-L04).</li>
+<li><strong>8.3 Strategies and solutions</strong>: choose how to keep or
+restore each priority activity: a second site, manual workarounds, a
+standby supplier, extra stock, cloud failover.</li>
+<li><strong>8.4 Plans and procedures</strong>: a response structure,
+warning and communication arrangements, business continuity plans and
+recovery procedures.</li>
+<li><strong>8.5 Exercise programme</strong>: test the plans and the
+people.</li>
+<li><strong>8.6 Evaluation</strong>: check that documentation and
+capabilities still work, and fix what does not.</li>
+</ul>
+<p>A <strong>business continuity plan (BCP)</strong> is documented
+information that guides an organisation to respond to a disruption and
+resume, recover and restore the delivery of products and services in
+line with its business continuity objectives (ISO 22301:2019, 3.4). A
+BCP is written for the people who will use it under pressure: short,
+role-based, with contact lists and checklists.</p>
+<p>An <strong>exercise</strong>, in business continuity, is a planned
+activity, such as a tabletop walk-through or a live failover test, that
+checks whether continuity plans and people work as intended. A plan that
+has never been exercised is an assumption, not a capability.</p>
+<h2 id="5-suppliers-in-business-continuity">5. Suppliers in business
+continuity</h2>
+<p>Suppliers appear throughout ISO 22301's operational cycle. The BIA
+identifies which suppliers each priority activity depends on. Strategies
+may include a second supplier or a supplier's own continuity
+arrangements. Plans include supplier contacts and escalation routes.
+NIST CSF 2.0 makes the same point in GV.SC-08: "Relevant suppliers and
+other third parties are included in incident planning, response, and
+recovery activities".</p>
+<p>In practice, for each critical supplier, the continuity team
+asks:</p>
+<ul>
+<li>Does the supplier have its own continuity and DR plans, and has it
+tested them?</li>
+<li>Are its recovery commitments in the contract, and do they meet our
+needs?</li>
+<li>Will it take part in our exercises?</li>
+<li>What do we do if it fails completely?</li>
+</ul>
+<p>The last question links continuity back to TPRM: it is the exit plan,
+used in an emergency.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>The Emirates Digital Services Authority (EDSA), a fictional UAE
+government entity, runs an online portal for business licence renewals.
+Last month a power failure in its primary data centre stopped the portal
+for 19 hours. The IT team restored the servers from backup, following
+its DR runbook. During the outage:</p>
+<ul>
+<li>the customer service centre had no script and told callers "the
+system is down, try tomorrow";</li>
+<li>nobody decided whether to extend licence deadlines, so some
+businesses were fined for late renewal;</li>
+<li>the communications team learned about the outage from social
+media.</li>
+</ul>
+<p>The Director-General now asks whether EDSA should "get ISO 22301
+certified".</p>
+<ol type="1">
+<li>Which parts of what went wrong are disaster recovery, and which are
+business continuity or crisis management?</li>
+<li>Using the ISO 22301 clause 8 cycle, name three things EDSA was
+missing.</li>
+<li>Would certification by itself have prevented these problems? Explain
+what certification shows and what it does not.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>In ISO 22301's definition of business continuity, what does "at
+predefined capacity" allow an organisation to do?</li>
+</ol>
+<p>Answer: Run a reduced but acceptable level of service during a
+disruption, for example a slower manual process, instead of promising
+full normal service.</p>
+<ol start="2" type="1">
+<li>Is ISO 22301 a guideline like ISO 31000? Explain.</li>
+</ol>
+<p>Answer: No. ISO 22301 contains requirements ("shall" statements) for
+a business continuity management system, so organisations can be
+certified against it. ISO 31000 is a guideline and cannot be
+certified.</p>
+<ol start="3" type="1">
+<li>IT restored a system within its target time, but patients still
+waited hours for medicines. Which discipline failed?</li>
+</ol>
+<p>Answer: Business continuity: there was no workable plan for
+delivering the service while the technology was down. Disaster recovery
+worked as designed.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Business continuity</strong> — The capability of an
+organisation to continue delivering products and services within
+acceptable time frames at predefined capacity during a disruption.</li>
+<li><strong>Business continuity management (BCM)</strong> — The ongoing
+management of an organisation's ability to keep delivering its products
+and services during and after a disruption: understanding impacts,
+choosing strategies, writing plans, exercising them and improving.</li>
+<li><strong>Business continuity management system (BCMS)</strong> — A
+management system (policy, people, processes and documented information)
+for planning, operating, checking and improving an organisation's
+business continuity, as specified in ISO 22301.</li>
+<li><strong>Business continuity plan (BCP)</strong> — Documented
+information that guides an organisation to respond to a disruption and
+resume, recover and restore the delivery of products and services in
+line with its business continuity objectives.</li>
+<li><strong>Disaster recovery (DR)</strong> — The technical part of
+continuity: restoring IT systems, data and infrastructure after a
+disruption, within the recovery time and recovery point objectives.</li>
+<li><strong>Disruption</strong> — An incident, anticipated or not, that
+causes an unplanned, negative deviation from the expected delivery of
+products and services according to the organisation's objectives.</li>
+<li><strong>Exercise (business continuity)</strong> — A planned
+activity, such as a tabletop walk-through or a live failover test, that
+checks whether continuity plans and people work as intended.</li>
+<li><strong>ISO 22301</strong> — The international standard that
+specifies requirements for a business continuity management system; the
+current edition is ISO 22301:2019, amended in 2024, and a new edition is
+in development.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Business continuity is the capability to keep delivering products
+and services within acceptable time frames, at a predefined capacity,
+during a disruption, whatever its cause.</li>
+<li>Incident response contains the incident, disaster recovery restores
+technology, business continuity keeps the service going, and crisis
+management steers leadership decisions and communication.</li>
+<li>ISO 22301:2019 (amended 2024; new edition in development) specifies
+certifiable requirements for a BCMS, in the same clause 4–10 structure
+as ISO/IEC 27001.</li>
+<li>Clause 8 is the core: BIA and risk assessment, strategies and
+solutions, plans and procedures, exercises and evaluation.</li>
+<li><strong>Practical takeaway:</strong> for any critical service, check
+that there is a plan for operating during the outage, not only a plan
+for restoring the system, and that both have been exercised.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO 22301:2019 <em>Security and resilience — Business continuity
+management systems — Requirements</em>, ISO: <a
+href="https://www.iso.org/standard/75106.html">https://www.iso.org/standard/75106.html</a></li>
+<li>ISO 22301:2019/Amd 1:2024 <em>Climate action changes</em>, ISO: <a
+href="https://www.iso.org/standard/88412.html">https://www.iso.org/standard/88412.html</a></li>
+<li>ISO/CD 22301 (third edition, under development), ISO/TC 292: <a
+href="https://www.iso.org/standard/93606.html">https://www.iso.org/standard/93606.html</a></li>
+<li>ISO 22313:2020 <em>Security and resilience — Business continuity
+management systems — Guidance on the use of ISO 22301</em>, ISO: <a
+href="https://www.iso.org/standard/75107.html">https://www.iso.org/standard/75107.html</a></li>
+<li>NIST CSWP 29 <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S08-L02.html">← S08-L02 — Tiering suppliers and running due diligence</a><a href="S08-L04.html">S08-L04 — Business impact analysis: setting RTO and RPO →</a></nav></main></body></html>

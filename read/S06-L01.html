@@ -1,0 +1,416 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S06-L01 — What controls do: types and categories | GRC 101</title><meta name="description" content="Session 06: Control Frameworks"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/06-control-frameworks/S06-L01-what-controls-do-types-and-categories.md">View on GitHub</a></div></div><main><p class="ses">Session 06: Control Frameworks</p><h1>S06-L01 — What controls do: types and categories</h1><h2 id="overview">Overview</h2>
+<p>Every framework in this session is, at heart, a list of controls.
+Before you can map controls between frameworks, you need to be able to
+say what a control <em>does</em> (prevent, detect, correct…) and what it
+is <em>made of</em> (people and process, technology, or physical
+barriers). This lesson gives you that vocabulary, shows how ISO/IEC
+27002:2022 expresses the same ideas, and practises it on controls from
+Gulf Meridian Bank's control library.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S06-O1</strong> Classify controls by type and
+category</li>
+</ul>
+<h2 id="1-what-a-control-is">1. What a control is</h2>
+<p>Session 01 defined a <strong>control</strong> as any action, process,
+device or practice that management, the board or others use to manage
+risk and make it more likely that objectives are achieved. ISO/IEC
+27002:2022 puts it more briefly: a control is a "measure that maintains
+and/or modifies risk".</p>
+<p>That short definition contains a useful idea. Some controls
+<strong>modify</strong> risk: they change how likely an event is or how
+bad its effect would be. Others <strong>maintain</strong> risk: they
+keep an existing level of protection in place. ISO/IEC 27002 gives an
+example: "An information security policy, for example, can only maintain
+risk, whereas compliance with the information security policy can modify
+risk." A policy on its own changes nothing; people and systems following
+it do.</p>
+<p>Three practical points follow:</p>
+<ul>
+<li><strong>A control is described by what it achieves, not by the
+product used.</strong> "Multi-factor authentication (MFA) for all remote
+access" is a control; "Product X" is a tool that may implement it.</li>
+<li><strong>A control has an owner, a frequency and evidence.</strong>
+These are the fields of the control library you met in Session 01
+(Lesson S01-L03).</li>
+<li><strong>Controls rarely work alone.</strong> A firewall rule
+(technical) depends on a change procedure (administrative) and on
+someone reviewing the rule set (detective). Layering controls so that
+one failure does not expose the asset is called <strong>defence in
+depth</strong>.</li>
+</ul>
+<p>A <strong>control framework</strong> is a published, structured set
+of controls or control outcomes that organisations use as a reference to
+design, assess and report on their own controls. ISO/IEC 27001 Annex A,
+the NIST Cybersecurity Framework (CSF) 2.0 and the CIS Controls, the
+three frameworks in this session, are all control frameworks, each built
+for a different purpose.</p>
+<h2 id="2-control-types-what-the-control-does">2. Control types: what
+the control does</h2>
+<p>A <strong>control type</strong> is a way of grouping controls by when
+and how they act on a risk: before, during or after an unwanted event.
+The types below are common professional vocabulary. Not every framework
+uses all of them.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>What it does</th>
+<th>When it acts</th>
+<th>Example at Gulf Meridian Bank</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Preventive</td>
+<td>Stops an unwanted event from happening</td>
+<td>Before</td>
+<td>MFA blocks a login with a stolen password</td>
+</tr>
+<tr class="even">
+<td>Detective</td>
+<td>Finds an event that is happening or has happened</td>
+<td>During or after</td>
+<td>The security operations centre (SOC) investigates an alert for
+unusual logins</td>
+</tr>
+<tr class="odd">
+<td>Corrective</td>
+<td>Limits the damage and fixes the cause after an event</td>
+<td>After</td>
+<td>Isolating an infected laptop and removing the malware</td>
+</tr>
+<tr class="even">
+<td>Deterrent</td>
+<td>Discourages someone from trying</td>
+<td>Before</td>
+<td>A login banner warning that activity is monitored and misuse is
+disciplined</td>
+</tr>
+<tr class="odd">
+<td>Directive</td>
+<td>Tells people what they must or must not do</td>
+<td>Before</td>
+<td>The acceptable use policy and its acknowledgement</td>
+</tr>
+<tr class="even">
+<td>Recovery</td>
+<td>Restores normal operations after a disruption</td>
+<td>After</td>
+<td>Restoring the core banking database from backup</td>
+</tr>
+<tr class="odd">
+<td>Compensating</td>
+<td>Reduces the risk when the normally required control cannot be
+applied</td>
+<td>Instead of another control</td>
+<td>Extra monitoring on a legacy system that cannot support MFA</td>
+</tr>
+</tbody>
+</table></div>
+<p>Definitions you will use:</p>
+<ul>
+<li>A <strong>preventive control</strong> stops an unwanted event from
+happening, for example by blocking unauthorised access.</li>
+<li>A <strong>detective control</strong> identifies and reports an
+unwanted event while it is happening or after it has happened.</li>
+<li>A <strong>corrective control</strong> limits the impact of an event
+that has happened and fixes its cause so that it does not recur.</li>
+<li>A <strong>deterrent control</strong> discourages people from
+attempting an unwanted action, usually by making the consequences
+visible.</li>
+<li>A <strong>directive control</strong> tells people what is required,
+allowed or forbidden, such as a policy, a standard or a signed
+rule.</li>
+<li>A <strong>recovery control</strong> restores systems, data and
+operations to normal after a disruption.</li>
+<li>A <strong>compensating control</strong> is a control put in place to
+reduce a risk when the control normally required cannot be applied, so
+that the risk stays close to the level the requirement intended. Session
+03 used it in the policy exception process.</li>
+</ul>
+<p>Recovery is often treated as a kind of corrective control, and
+deterrent controls often also prevent. When you classify, choose the
+<strong>primary</strong> type, the main way the control reduces risk,
+and mention a secondary type if it helps.</p>
+<h3 id="tips-for-classifying">Tips for classifying</h3>
+<ul>
+<li><strong>Ask "when does it act?"</strong> Before the event:
+preventive, deterrent or directive. While it happens or soon after:
+detective. After the event: corrective or recovery.</li>
+<li><strong>A review is usually detective.</strong> A quarterly access
+review does not stop anyone getting access; it <em>finds</em> access
+that should not exist. The removal that follows is corrective.</li>
+<li><strong>Logging alone is not detection.</strong> Collecting logs
+supports detection; someone or something must analyse them and raise an
+alert. An auditor will ask who looks at the logs and how often.</li>
+<li><strong>Compensating is about the reason, not the action.</strong>
+Extra monitoring is a detective control by type; it becomes
+<em>compensating</em> because it replaces a required control that cannot
+be applied.</li>
+</ul>
+<h2 id="3-control-categories-what-the-control-is-made-of">3. Control
+categories: what the control is made of</h2>
+<p>A <strong>control category</strong> is a way of grouping controls by
+how they are implemented: through people and process, through
+technology, or through physical means.</p>
+<ul>
+<li>An <strong>administrative control</strong> is implemented through
+management decisions, policies, procedures, training and people's
+actions; it is also called a managerial or organisational control.
+<em>Examples:</em> the information security policy, the
+joiner-mover-leaver process, background screening, security awareness
+training, supplier contract clauses.</li>
+<li>A <strong>technical control</strong> is implemented through
+technology such as software, hardware or system configuration; it is
+also called a logical control. <em>Examples:</em> MFA, encryption,
+firewall rules, endpoint protection, automated patching, SIEM alert
+rules.</li>
+<li>A <strong>physical control</strong> is implemented through physical
+means that protect facilities, equipment and people. <em>Examples:</em>
+badge readers on the data centre door, locked cabinets, CCTV, fire
+suppression, visitor escorts.</li>
+</ul>
+<p>Type and category are two separate questions, so every control has
+both. For example:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>Type</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CCTV covering the data centre entrance</td>
+<td>Detective (and deterrent)</td>
+<td>Physical</td>
+</tr>
+<tr class="even">
+<td>Quarterly privileged access review</td>
+<td>Detective</td>
+<td>Administrative</td>
+</tr>
+<tr class="odd">
+<td>MFA for remote access</td>
+<td>Preventive</td>
+<td>Technical</td>
+</tr>
+<tr class="even">
+<td>Annual incident response tabletop exercise</td>
+<td>Corrective (prepares the response)</td>
+<td>Administrative</td>
+</tr>
+<tr class="odd">
+<td>Badge reader on the server room</td>
+<td>Preventive</td>
+<td>Physical</td>
+</tr>
+</tbody>
+</table></div>
+<p>Some controls combine categories. Automated leaver removal is a
+technical control that depends on an administrative trigger from HR. In
+a control library, record the category of the control <em>as
+described</em>. If the description mixes two, consider splitting it into
+two controls with separate owners.</p>
+<h2 id="4-how-isoiec-270022022-expresses-the-same-ideas">4. How ISO/IEC
+27002:2022 expresses the same ideas</h2>
+<p><strong>ISO/IEC 27002</strong> is the ISO/IEC standard that gives
+guidance on a reference set of information security controls; its 2022
+edition contains the same 93 controls listed in ISO/IEC 27001:2022 Annex
+A. Lesson S06-L02 covers it in detail. Two features matter here.</p>
+<p><strong>Themes instead of categories.</strong> ISO/IEC 27002:2022
+groups its controls into four themes: organizational, people, physical
+and technological. They map loosely onto the three categories:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Common category</th>
+<th>ISO/IEC 27002:2022 theme(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Administrative</td>
+<td>Organizational controls and people controls</td>
+</tr>
+<tr class="even">
+<td>Technical</td>
+<td>Technological controls</td>
+</tr>
+<tr class="odd">
+<td>Physical</td>
+<td>Physical controls</td>
+</tr>
+</tbody>
+</table></div>
+<p>The match is not exact. For example, "Use of cryptography" sits in
+the technological theme, but the key management rules around it are
+administrative in practice.</p>
+<p><strong>Attributes, including control type.</strong> The 2022 edition
+presents its controls "using a simple taxonomy and associated
+attributes". A <strong>control attribute</strong> is a label that
+ISO/IEC 27002:2022 attaches to each control, such as its control type,
+so that controls can be sorted and viewed in different ways. The control
+type attribute uses three values: preventive, detective and corrective.
+Using the attributes is optional; organisations may ignore them or add
+their own. The longer list of types in section 2 is still useful,
+because auditors, the CIS Controls and many organisations use it.</p>
+<h2 id="5-why-classification-matters-in-practice">5. Why classification
+matters in practice</h2>
+<p>Classifying controls is not an academic exercise. It answers
+questions boards and auditors ask:</p>
+<ul>
+<li><strong>Balance.</strong> If almost every control on a critical risk
+is preventive, how would you know when one fails? A healthy set has
+preventive controls backed by detective and corrective ones.</li>
+<li><strong>Evidence.</strong> Each type leaves different evidence.
+Preventive technical controls leave configuration settings and
+blocked-event logs. Detective administrative controls leave signed
+review reports. Corrective controls leave tickets and post-incident
+reviews. Knowing the type tells you what evidence to ask for.</li>
+<li><strong>Testing.</strong> Technical controls can often be tested
+automatically or by inspecting configuration. Administrative controls
+are tested by sampling records and interviewing people. Physical
+controls are tested by observation. Session 09 builds on this.</li>
+<li><strong>Mapping.</strong> Frameworks cluster controls differently,
+and type and category help you find the right match. A detective review
+of accounts belongs in a different part of the NIST CSF from a
+preventive login control.</li>
+</ul>
+<h2 id="gcc-case">GCC case</h2>
+<p>Al Noor Health, a fictional Abu Dhabi hospital group, is preparing
+for an inspection. Its control library lists these controls for patient
+records in the electronic medical record (EMR) system:</p>
+<ol type="1">
+<li>Clinicians sign an acceptable use statement before receiving EMR
+access.</li>
+<li>The EMR locks a session after 10 minutes of inactivity.</li>
+<li>Each month, the privacy team runs a report of staff who opened
+records of patients outside their own ward, and investigates every
+match.</li>
+<li>A screen at each EMR login warns that all access to patient records
+is logged and that misuse leads to disciplinary action.</li>
+<li>After a confirmed privacy breach, the hospital follows its breach
+response procedure, notifies the affected parties as required and
+retrains the staff involved.</li>
+</ol>
+<p>Questions:</p>
+<ol type="1">
+<li>Give the primary type and the category of each control.</li>
+<li>Which control would tell the hospital that control 2 or control 4
+had failed to stop a curious employee?</li>
+<li>The inspection team notes that the EMR in one older clinic cannot
+lock sessions automatically. What compensating control could the
+hospital propose, and what type and category is it?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>A bank's daily reconciliation compares card transactions with the
+card scheme's settlement file and flags any mismatch for investigation.
+What is the control's primary type and category?</li>
+</ol>
+<p>Answer: Detective and administrative (a process run by people, even
+if supported by a report). It finds errors or fraud after the
+transactions have happened; it does not prevent them.</p>
+<ol start="2" type="1">
+<li>Why is "we have a SIEM" not a complete description of a detective
+control?</li>
+</ol>
+<p>Answer: A SIEM is a tool. The control is the activity that detects
+events, such as "the SOC reviews and triages high-severity SIEM alerts
+24/7 within 15 minutes", with an owner, a frequency and evidence.
+Without someone analysing the alerts, the tool only collects logs.</p>
+<ol start="3" type="1">
+<li>Which ISO/IEC 27002:2022 theme would usually hold a background
+screening control, and which common category is it?</li>
+</ol>
+<p>Answer: The people theme (screening is control 6.1 in ISO/IEC
+27002:2022). In the three-category scheme it is an administrative
+control.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Administrative control</strong> — A control implemented
+through management decisions, policies, procedures, training and
+people's actions; also called a managerial or organisational
+control.</li>
+<li><strong>Compensating control</strong> — A control put in place to
+reduce a risk when the control normally required cannot be applied, so
+that the risk stays close to the level the requirement intended.</li>
+<li><strong>Control</strong> — Any action, process, device or practice
+that management, the board or others use to manage risk and make it more
+likely that objectives are achieved.</li>
+<li><strong>Control attribute</strong> — A label that ISO/IEC 27002:2022
+attaches to each control, such as its control type, so that controls can
+be sorted and viewed in different ways.</li>
+<li><strong>Control category</strong> — A way of grouping controls by
+how they are implemented: through people and process (administrative),
+technology (technical) or physical means (physical).</li>
+<li><strong>Control framework</strong> — A published, structured set of
+controls or control outcomes that organisations use as a reference to
+design, assess and report on their own controls.</li>
+<li><strong>Control type</strong> — A way of grouping controls by when
+and how they act on a risk: before, during or after an unwanted event
+(for example preventive, detective or corrective).</li>
+<li><strong>Corrective control</strong> — A control that limits the
+impact of an event that has happened and fixes its cause so that it does
+not recur.</li>
+<li><strong>Defence in depth</strong> — Layering several independent
+controls so that the failure of one does not leave an asset
+unprotected.</li>
+<li><strong>Detective control</strong> — A control that identifies and
+reports an unwanted event while it is happening or after it has
+happened.</li>
+<li><strong>Deterrent control</strong> — A control that discourages
+people from attempting an unwanted action, usually by making the
+consequences visible.</li>
+<li><strong>Directive control</strong> — A control that tells people
+what is required, allowed or forbidden, such as a policy, a standard or
+a signed rule.</li>
+<li><strong>ISO/IEC 27002</strong> — The ISO/IEC standard that gives
+guidance on a reference set of information security controls; its 2022
+edition contains the same 93 controls listed in ISO/IEC 27001:2022 Annex
+A.</li>
+<li><strong>Physical control</strong> — A control implemented through
+physical means that protect facilities, equipment and people, such as
+locks, badge readers and CCTV.</li>
+<li><strong>Preventive control</strong> — A control that stops an
+unwanted event from happening, for example by blocking unauthorised
+access.</li>
+<li><strong>Recovery control</strong> — A control that restores systems,
+data and operations to normal after a disruption.</li>
+<li><strong>Technical control</strong> — A control implemented through
+technology such as software, hardware or system configuration; also
+called a logical control.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A control is a measure that maintains or modifies risk; describe it
+by what it achieves, with an owner, a frequency and evidence.</li>
+<li><strong>Type</strong> answers "what does it do and when?":
+preventive, detective, corrective, plus deterrent, directive, recovery
+and compensating.</li>
+<li><strong>Category</strong> answers "what is it made of?":
+administrative, technical or physical. Every control has both a type and
+a category.</li>
+<li>ISO/IEC 27002:2022 groups controls into four themes (organizational,
+people, physical, technological) and tags each with attributes,
+including a control type of preventive, detective or corrective.</li>
+<li><strong>Practical takeaway:</strong> for any critical risk, list its
+controls by type. If you find only preventive controls, ask how you
+would know they had failed, and add a detective control.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+<li>ISO/IEC 27001:2022 <em>Information security management systems —
+Requirements</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>NIST Computer Security Resource Center glossary, "compensating
+controls" (from SP 800-53 Rev. 5 and SP 800-53B), NIST: <a
+href="https://csrc.nist.gov/glossary/term/compensating_controls">https://csrc.nist.gov/glossary/term/compensating_controls</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S05-lab.html">← Lab 05 — Risk register for Gulf Meridian Bank</a><a href="S06-L02.html">S06-L02 — ISO/IEC 27001:2022 Annex A and ISO/IEC 27002 →</a></nav></main></body></html>

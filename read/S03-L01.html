@@ -1,0 +1,363 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S03-L01 — The policy hierarchy: policy, standard, procedure and guideline | GRC 101</title><meta name="description" content="Session 03: Policy Framework"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/03-policy-framework/S03-L01-the-policy-hierarchy-policy-standard-procedure-and-guideline.md">View on GitHub</a></div></div><main><p class="ses">Session 03: Policy Framework</p><h1>S03-L01 — The policy hierarchy: policy, standard, procedure and guideline</h1><h2 id="overview">Overview</h2>
+<p>Policies are how the board's direction reaches the person at the
+keyboard. They only work when each document does one job: a policy that
+is full of configuration settings goes out of date in months, and a
+procedure that tries to set direction confuses everyone who reads it.
+This lesson explains the four levels of the policy hierarchy, how to
+tell which level a sentence belongs to, and how the hierarchy connects
+to ISO/IEC 27001 and NIST CSF 2.0.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S03-O1</strong> Distinguish policy, standard,
+procedure and guideline</li>
+</ul>
+<h2 id="1-why-organisations-use-a-hierarchy">1. Why organisations use a
+hierarchy</h2>
+<p>In Session 01 you met the <strong>policy</strong> as one of the five
+core GRC artefacts: a short, formal statement of management's intent and
+rules on a topic, approved at a senior level, that everyone in scope
+must follow. One document cannot do everything, because different
+content changes at different speeds and needs different people to
+approve it.</p>
+<ul>
+<li><strong>Direction changes slowly.</strong> "Access to patient
+records is granted only on a need-to-know basis" can stay true for
+years.</li>
+<li><strong>Technical requirements change faster.</strong> The minimum
+password length or the approved encryption algorithm changes when
+technology and threats change.</li>
+<li><strong>Steps change fastest.</strong> The screens in the
+access-request tool change every time the tool is upgraded.</li>
+</ul>
+<p>If all three sit in one document, every screen change forces a
+board-level re-approval, or, more often, nobody updates the document and
+it drifts away from reality. A hierarchy solves this by putting each
+kind of content at the level where it belongs, with an approver who
+matches how important and how stable it is.</p>
+<p>The whole set is the organisation's <strong>policy
+framework</strong>: the organisation's complete, linked set of governed
+documents (policies, standards, procedures and guidelines), with rules
+for who writes, approves and maintains each level. "Governed" means each
+document has an owner, an approver and a review date, which Lesson
+S03-L02 covers.</p>
+<h2 id="2-the-four-levels">2. The four levels</h2>
+<pre class="text"><code>POLICY       WHY and WHAT    &quot;We protect customer data. Access is need-to-know.&quot;
+   |                          Mandatory. Approved by the board or executive committee.
+   v
+STANDARD     WHAT exactly    &quot;Passwords: at least 14 characters; multi-factor authentication (MFA) for remote access.&quot;
+   |                          Mandatory. Approved by the CISO or a policy committee.
+   v
+PROCEDURE    HOW, step by    &quot;1. Open the access-request form. 2. Select the system...&quot;
+   |         step             Mandatory for the people who perform the task. Approved by the process owner.
+   v
+GUIDELINE    HOW, advice     &quot;Tip: a passphrase of four random words is easy to remember.&quot;
+                              Recommended, not mandatory. Published by the owning team.</code></pre>
+<p><strong>Policy.</strong> States intent, principles and high-level
+rules, and who is responsible. It is short, readable by every employee
+and approved at a senior level. It rarely names products or numbers.</p>
+<p>A <strong>standard (internal)</strong> is a mandatory, specific
+requirement that supports a policy, for example a minimum password
+length. Standards turn policy statements into measurable requirements:
+settings, thresholds, approved technologies, minimum frequencies. Do not
+confuse an internal standard with an external standard such as ISO/IEC
+27001; the context usually makes the meaning clear, and in this course
+"standard" on its own means the internal kind.</p>
+<p>A <strong>procedure</strong> is step-by-step instructions for
+carrying out a task in line with the relevant policy and standards.
+Procedures are written for the people who do the task, such as the
+service desk or the SOC, and are mandatory for them.</p>
+<p>A <strong>guideline</strong> is a recommended, non-mandatory practice
+that helps people meet a policy or standard; people may use their
+judgement on whether and how to follow it. Guidelines are useful when
+there is more than one good way to meet a requirement.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Policy</th>
+<th>Standard</th>
+<th>Procedure</th>
+<th>Guideline</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Answers</td>
+<td>Why, and what in principle</td>
+<td>What exactly, and how much</td>
+<td>How, step by step</td>
+<td>How, as advice</td>
+</tr>
+<tr class="even">
+<td>Mandatory?</td>
+<td>Yes, for everyone in scope</td>
+<td>Yes, for the systems or people in scope</td>
+<td>Yes, for the people doing the task</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Typical approver</td>
+<td>Board or executive committee</td>
+<td>CISO or a policy committee</td>
+<td>Process or service owner</td>
+<td>Owning team</td>
+</tr>
+<tr class="even">
+<td>Typical change rate</td>
+<td>Every few years</td>
+<td>Yearly or when technology changes</td>
+<td>Whenever the process or tool changes</td>
+<td>Any time</td>
+</tr>
+<tr class="odd">
+<td>Typical length</td>
+<td>2–6 pages</td>
+<td>2–10 pages</td>
+<td>As long as the task needs</td>
+<td>Short</td>
+</tr>
+<tr class="even">
+<td>Audit use</td>
+<td>Criteria</td>
+<td>Criteria</td>
+<td>Criteria and evidence of operation</td>
+<td>Not criteria</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row matters for Session 09: auditors test against mandatory
+requirements (the <strong>criteria</strong> of an <strong>audit
+finding</strong>), so a guideline cannot normally be the basis of a
+finding. If something really must happen, it belongs in a standard or
+procedure, not a guideline.</p>
+<h2 id="3-information-security-policy-and-topic-specific-policies">3.
+Information security policy and topic-specific policies</h2>
+<p>ISO/IEC 27001:2022, the international standard for an information
+security management system (ISMS), sets requirements in its clauses and
+lists reference controls in its Annex A. Two parts shape the policy
+framework:</p>
+<ul>
+<li><strong>Clause 5.2, "Policy".</strong> Top management must establish
+an information security policy. This is the top of the pyramid.</li>
+<li><strong>Annex A control 5.1, "Policies for information
+security".</strong> As the plural title suggests, this control concerns
+the whole set of policies, not just one. In course practice that means
+the information security policy <em>and</em> a set of topic-specific
+policies, each managed through its lifecycle (Lesson S03-L02).</li>
+</ul>
+<p>An <strong>information security policy</strong> is the top-level
+policy, approved by top management, that states the organisation's
+direction and commitments for information security and sets the frame
+for all topic-specific policies. A <strong>topic-specific
+policy</strong> is a policy that applies the information security policy
+to one subject or audience, such as access control, acceptable use or
+backup. ISO/IEC 27002:2022, the companion guidance standard, uses the
+term "topic-specific policy" for these documents.</p>
+<p>A typical set for a mid-sized organisation might be:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Level 1</th>
+<th>Level 1a: topic-specific policies (examples)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Information security policy</td>
+<td>Acceptable use · Access control · Information classification and
+handling · Supplier security · Incident management · Backup ·
+Cryptography · Remote working</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two practical points. First, a small organisation may combine several
+topics into one document; what matters is that each topic is covered,
+owned and approved, not how many files exist. Second, Annex A also has a
+control specifically for acceptable use: <strong>A.5.10, "Acceptable use
+of information and other associated assets"</strong>. Lesson S03-L04
+builds on it, and the lab asks you to write one.</p>
+<p>NIST's Cybersecurity Framework (CSF) 2.0 makes the same point from a
+different angle. Policy sits in its Govern function, as the category
+<strong>GV.PO (Policy)</strong>: "Organizational cybersecurity policy is
+established, communicated, and enforced" (NIST CSWP 29, 2024). Note the
+three verbs: writing a policy is only the first of them.</p>
+<h2 id="4-which-level-does-this-sentence-belong-to">4. Which level does
+this sentence belong to?</h2>
+<p>When you review a draft, test each sentence with four questions.</p>
+<ol type="1">
+<li><strong>Does it state intent, a principle or a responsibility,
+without numbers or product names?</strong> It is policy.</li>
+<li><strong>Is it mandatory, specific and measurable (a value, a
+setting, a frequency, an approved technology)?</strong> It is a
+standard.</li>
+<li><strong>Is it a sequence of actions for a named role?</strong> It is
+a procedure.</li>
+<li><strong>Does it use "should", "consider" or "we recommend", with
+room for judgement?</strong> It is a guideline.</li>
+</ol>
+<p>Worked example at Gulf Meridian Bank (the fictional UAE bank from
+Session 01), tracing remote access through all four levels:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>Text</th>
+<th>Why it is at this level</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Policy (access control)</td>
+<td>"Remote access to bank systems is permitted only for approved users,
+through bank-managed methods, with strong authentication."</td>
+<td>Intent and principle; no numbers</td>
+</tr>
+<tr class="even">
+<td>Standard (remote access)</td>
+<td>"Remote access uses the bank virtual private network (VPN) with MFA.
+Sessions time out after 15 minutes of inactivity. Personal devices may
+connect only to the virtual desktop service."</td>
+<td>Specific, measurable, mandatory</td>
+</tr>
+<tr class="odd">
+<td>Procedure (VPN onboarding)</td>
+<td>"1. The line manager raises a remote-access request. 2. The service
+desk checks the user's role against the approved list. 3. The service
+desk enrols the user's MFA token…"</td>
+<td>Steps for named roles</td>
+</tr>
+<tr class="even">
+<td>Guideline (working from home)</td>
+<td>"Consider working where your screen cannot be seen by others, and
+lock your screen when you step away."</td>
+<td>Advice; judgement allowed</td>
+</tr>
+</tbody>
+</table></div>
+<p>A sentence at the wrong level is one of the most common
+policy-writing mistakes (Lesson S03-L05). "Passwords must be at least 14
+characters" in the board-approved policy means a board paper every time
+the security team wants to change the length.</p>
+<h2 id="5-how-the-hierarchy-connects-to-the-rest-of-grc">5. How the
+hierarchy connects to the rest of GRC</h2>
+<ul>
+<li><strong>Obligations feed policy.</strong> A <strong>compliance
+obligation</strong> (for example, a regulator's requirement to protect
+customer data) is usually met by writing it into a policy or standard
+and then implementing <strong>controls</strong>.</li>
+<li><strong>Controls implement standards.</strong> In the control
+library, each control should point to the policy statement or standard
+requirement it implements. "Which rule does this control serve?" should
+always have an answer.</li>
+<li><strong>Audit tests against the mandatory levels.</strong> Policies,
+standards and procedures are the criteria auditors use. Guidelines are
+not.</li>
+<li><strong>Exceptions are granted against a specific
+requirement</strong>, usually in a standard (Lesson S03-L03). A clear
+hierarchy makes it obvious which requirement is being set aside.</li>
+</ul>
+<p>The practical rule: put each sentence at the lowest level that can
+safely approve it, and make sure every mandatory requirement traces back
+to a policy statement.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>The Emirates Digital Services Authority (EDSA) is a fictional UAE
+government entity that runs online services for residents. Its new
+information security manager finds a 48-page document called "EDSA
+Information Security Policy", last approved by the Director-General in
+2021. It contains: a statement that EDSA protects resident data in line
+with UAE law; a table of 40 firewall rules; the steps for resetting a
+user's password; the sentence "staff should avoid using public Wi-Fi
+where possible"; and a requirement that "all laptops use full-disk
+encryption with AES-256". Since 2021 the firewall has been replaced, but
+nobody has updated the document because "it needs the Director-General's
+signature".</p>
+<ol type="1">
+<li>Sort the five items into policy, standard, procedure and
+guideline.</li>
+<li>Explain why the document has drifted out of date, using the idea of
+approval level and change rate.</li>
+<li>Propose a new structure for EDSA's framework: which documents, at
+which level, approved by whom.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>"Administrators should consider enabling logging on test servers."
+Which level is this, and could an auditor raise a finding if it is not
+followed?</li>
+</ol>
+<p>Answer: It is a guideline ("should consider" leaves room for
+judgement). An auditor could not normally base a finding on it, because
+it is not a mandatory requirement. If logging on test servers really
+matters, it belongs in a standard.</p>
+<ol start="2" type="1">
+<li>Why is a minimum password length placed in a standard rather than
+the policy?</li>
+</ol>
+<p>Answer: It is specific and measurable and changes as technology and
+threats change. Keeping it in a standard lets the CISO or policy
+committee update it without re-approving the board-level policy.</p>
+<ol start="3" type="1">
+<li>What is the difference between the information security policy and a
+topic-specific policy?</li>
+</ol>
+<p>Answer: The information security policy is the single top-level
+policy that sets direction and commitments. A topic-specific policy
+applies that direction to one subject or audience, such as acceptable
+use or access control.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Guideline</strong> — A recommended, non-mandatory practice
+that helps people meet a policy or standard; people may use their
+judgement on whether and how to follow it.</li>
+<li><strong>Information security policy</strong> — The top-level policy,
+approved by top management, that states the organisation's direction and
+commitments for information security and sets the frame for all
+topic-specific policies.</li>
+<li><strong>Policy</strong> — A short, formal statement of management's
+intent and rules on a topic, approved at a senior level, that everyone
+in scope must follow.</li>
+<li><strong>Policy framework</strong> — The organisation's complete,
+linked set of governed documents (policies, standards, procedures and
+guidelines), with rules for who writes, approves and maintains each
+level.</li>
+<li><strong>Procedure</strong> — Step-by-step instructions for carrying
+out a task in line with the relevant policy and standards.</li>
+<li><strong>Standard (internal)</strong> — A mandatory, specific
+requirement that supports a policy, for example a minimum password
+length.</li>
+<li><strong>Topic-specific policy</strong> — A policy that applies the
+information security policy to one subject or audience, such as access
+control, acceptable use or backup.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Policy says why and what in principle; a standard says exactly what
+is required; a procedure says how, step by step; a guideline gives
+non-mandatory advice.</li>
+<li>Policies, standards and procedures are mandatory and can be audit
+criteria; guidelines are not.</li>
+<li>ISO/IEC 27001:2022 has a clause on policy (clause 5.2, "Policy") and
+an Annex A control on policies for information security (A.5.1);
+acceptable use has its own control (A.5.10). NIST CSF 2.0 puts policy in
+Govern (GV.PO).</li>
+<li>Separating levels by change rate and approval level keeps the
+framework current.</li>
+<li><strong>Practical takeaway:</strong> test every sentence with the
+four questions and put it at the lowest level that can safely approve
+it.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, International Organization for Standardization (ISO)
+and International Electrotechnical Commission (IEC): <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+<li><em>The NIST Cybersecurity Framework (CSF) 2.0</em>, NIST CSWP 29,
+26 February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S02-exercise.html">← Exercise 02 — RACI chart for a cloud encryption exception</a><a href="S03-L02.html">S03-L02 — The policy lifecycle →</a></nav></main></body></html>

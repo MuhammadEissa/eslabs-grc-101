@@ -1,0 +1,88 @@
+Exercise 04 worksheet — Fix the register (Al Noor Health) and sort the appetite statements (Gulf Meridian Bank)
+
+Complete Exercise 04 (see the exercise lesson in this session) using S04-weak-risk-statements.csv and S04-appetite-statements.csv, then copy this template into your answer and fill in every section. Use only the fictional organisations in the scenario; do not include real employer names or documents.
+
+Write each rewritten statement in the course template: "Because <cause>, <event> could happen, leading to <consequence for an objective>." For a bundle, write the most serious risk in full and list the others in one line each. For an issue, write the forward-looking risk it reveals.
+
+For "Classification", use exactly one of: Risk appetite / Risk tolerance / Risk capacity / None of these.
+
+1. Part A: rewritten risk statements
+W01
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W02
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W03
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W04
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W05
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W06
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W07
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W08
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W09
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+W10
+- Main weakness:
+- Rewritten risk statement:
+- Risk owner (role) and reason:
+
+2. Part B: appetite, tolerance or capacity?
+A01
+- Classification:
+- Reason:
+
+A02
+- Classification:
+- Reason:
+
+A03
+- Classification:
+- Reason:
+
+A04
+- Classification:
+- Reason:
+
+A05
+- Classification:
+- Reason:
+
+A06
+- Classification:
+- Reason:
+
+3. Discussion questions (two to five sentences each)
+Q1. W05: why should it not be entered in the register as written? Where else should it be recorded, and what risk does it reveal?
+Q2. A03 and A05: what is wrong if the board sets an appetite for disruption that the bank could not survive, and who in the Three Lines Model should have noticed?
+Q3. Choose one rewritten statement: at which ISO 31000:2018 process step was it produced, and what are the next two steps it will go through?

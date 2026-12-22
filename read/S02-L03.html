@@ -1,0 +1,475 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S02-L03 — RACI: who decides, who does, who is told | GRC 101</title><meta name="description" content="Session 02: Governance"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/02-governance/S02-L03-raci-who-decides-who-does-who-is-told.md">View on GitHub</a></div></div><main><p class="ses">Session 02: Governance</p><h1>S02-L03 — RACI: who decides, who does, who is told</h1><h2 id="overview">Overview</h2>
+<p>Most governance failures are not caused by a missing control but by a
+missing decision: everyone assumed someone else would approve, act or
+tell the regulator. A RACI chart is the simplest tool for preventing
+that. This lesson teaches you to build one for a security decision,
+check it for the common faults, and link it to the decision rights and
+committees from Lesson S02-L02.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S02-O3</strong> Build a RACI chart for a security
+decision</li>
+</ul>
+<h2 id="1-decision-rights-and-why-raci-helps">1. Decision rights and why
+RACI helps</h2>
+<p><strong>Decision rights</strong> are the defined authority of a
+person or body to make a particular decision, including its limits and
+when it must escalate. The delegation of authority from Lesson S02-L02
+sets decision rights at a high level ("the executive risk committee
+approves High risk acceptances"). Real decisions, though, involve many
+steps and many people: someone prepares the analysis, someone checks it,
+someone has to be asked, someone has to be told.</p>
+<p>A <strong>RACI chart</strong> is a matrix that assigns, for each
+activity or decision, which roles are Responsible, Accountable,
+Consulted and Informed. RACI is a widely used management practice rather
+than a requirement of any one standard, but frameworks expect what it
+delivers. NIST CSF 2.0 asks that "roles, responsibilities, and
+authorities related to cybersecurity risk management are established,
+communicated, understood, and enforced" (GV.RR-02), and one of NIST's
+implementation examples for that outcome is to "document who is
+responsible and accountable for cybersecurity risk management activities
+and how those teams and individuals are to be consulted and informed".
+That is a RACI.</p>
+<h2 id="2-the-four-letters">2. The four letters</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Letter</th>
+<th>Meaning</th>
+<th>Communication</th>
+<th>How many per activity</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>R</strong> Responsible</td>
+<td>Does the work</td>
+<td>Does it</td>
+<td>At least one; can be several</td>
+</tr>
+<tr class="even">
+<td><strong>A</strong> Accountable</td>
+<td>Answers for the outcome; approves or decides</td>
+<td>Signs off</td>
+<td><strong>Exactly one</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>C</strong> Consulted</td>
+<td>Gives views before the work is finished or the decision taken</td>
+<td>Two-way</td>
+<td>As few as needed</td>
+</tr>
+<tr class="even">
+<td><strong>I</strong> Informed</td>
+<td>Is told about progress or the outcome</td>
+<td>One-way</td>
+<td>As few as needed</td>
+</tr>
+</tbody>
+</table></div>
+<p>Formal definitions for this course:</p>
+<ul>
+<li><strong>Responsible (R)</strong> — In a RACI chart, a role that does
+the work to complete the activity; there can be more than one.</li>
+<li><strong>Accountable (A)</strong> — In a RACI chart, the one role
+that answers for an activity's outcome and has the authority to approve
+or decide it; each activity has exactly one.</li>
+<li><strong>Consulted (C)</strong> — In a RACI chart, a role whose views
+are sought before the activity is completed or the decision is taken:
+two-way communication.</li>
+<li><strong>Informed (I)</strong> — In a RACI chart, a role that is told
+about progress or the outcome after the fact: one-way
+communication.</li>
+</ul>
+<p>The "A" in RACI is a narrower idea than
+<strong>accountability</strong> in general (being answerable for an
+outcome, including for work delegated or outsourced to others). The
+board is always ultimately accountable for oversight, but it is not the
+"A" for every activity in a security process. The "A" is the role with
+the decision right for that specific activity.</p>
+<p>One role can hold both R and A on the same row, written "A/R", when
+the same person does the work and answers for it, for example a CISO who
+personally writes a short report. Use it sparingly for decisions: when
+the person who prepares a decision also approves it, there is no second
+pair of eyes.</p>
+<h2 id="3-building-a-raci-step-by-step">3. Building a RACI step by
+step</h2>
+<ol type="1">
+<li><strong>Name the decision and its trigger.</strong> For example:
+"Annual update of the information security policy".</li>
+<li><strong>Break it into activities</strong>, in order, each starting
+with a verb: draft, assess, consult, recommend, approve, record,
+communicate, monitor, assure. Six to fifteen rows is usually right.</li>
+<li><strong>List the roles as columns.</strong> Use roles or bodies, not
+people's names, so the chart survives staff changes. Include committees
+where they decide.</li>
+<li><strong>Assign the A first</strong>, using the delegation of
+authority. If nobody has the decision right, stop and escalate: you have
+found a governance gap, not a RACI problem.</li>
+<li><strong>Assign R, then C, then I.</strong> Ask "who must do it?",
+"whose input changes the result?", "who needs to know?".</li>
+<li><strong>Check rows and columns</strong> (section 5) and get the
+chart approved by whoever owns the process.</li>
+</ol>
+<h3 id="worked-example-edsas-annual-policy-update">Worked example:
+EDSA's annual policy update</h3>
+<p>The Emirates Digital Services Authority (EDSA), the fictional federal
+entity from Session 01, updates its information security policy each
+year. Its board has an audit committee; a management committee chaired
+by the Director-General handles risk, IT and security; and an
+information security manager sits in the strategy office.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th>Board</th>
+<th>Audit committee</th>
+<th>Director-General</th>
+<th>Management committee</th>
+<th>Information security manager</th>
+<th>Legal</th>
+<th>Department directors</th>
+<th>Internal audit</th>
+<th>All staff</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Draft the updated policy</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>A/R</td>
+<td>C</td>
+<td>C</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2. Check the draft against legal and regulatory requirements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>A</td>
+<td>R</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3. Review the draft and recommend it for approval</td>
+<td></td>
+<td></td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td></td>
+<td>C</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4. Approve the policy</td>
+<td>A</td>
+<td></td>
+<td>R</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>I</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>5. Publish and communicate the policy</td>
+<td></td>
+<td></td>
+<td>A</td>
+<td></td>
+<td>R</td>
+<td></td>
+<td>R</td>
+<td></td>
+<td>I</td>
+</tr>
+<tr class="even">
+<td>6. Confirm staff have read the policy</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>A</td>
+<td></td>
+<td>R</td>
+<td></td>
+<td>R</td>
+</tr>
+<tr class="odd">
+<td>7. Give independent assurance on policy compliance</td>
+<td></td>
+<td>I</td>
+<td></td>
+<td></td>
+<td>C</td>
+<td></td>
+<td>C</td>
+<td>A/R</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>How to read some of the choices:</p>
+<ul>
+<li><strong>Row 4</strong>: the board approves the top-level policy
+(governance), so the board is the A. The Director-General is R because
+the Director-General presents the policy and answers the board's
+questions.</li>
+<li><strong>Row 3</strong>: the management committee does the review (R)
+and the Director-General, as chair, answers for its recommendation
+(A).</li>
+<li><strong>Row 7</strong>: internal audit is A/R for its own assurance
+work and only "I" or nothing on management activities. Internal audit is
+not the A or R for drafting or approving the policy; otherwise it would
+later be auditing its own work, a self-review threat.</li>
+</ul>
+<h2 id="4-raci-and-the-three-lines-model">4. RACI and the Three Lines
+Model</h2>
+<p>A RACI chart should match the roles from Session 01:</p>
+<ul>
+<li>The <strong>first line</strong> (management) is usually R and A for
+operating controls and owning risk decisions within its authority.</li>
+<li><strong>Second-line roles</strong>, such as the CISO's team at Gulf
+Meridian Bank, are typically R for drafting policy and standards, and C
+on business risk decisions, where they give expertise and challenge.
+They should not be the A for accepting a business risk they do not
+own.</li>
+<li><strong>Internal audit</strong> is A/R only for its own assurance
+and advice work; elsewhere it is I, or C for advice without taking the
+decision.</li>
+<li>The <strong>board and its committees</strong> are the A only for
+decisions reserved to them, such as policy approval, risk appetite and
+risks outside appetite. Otherwise they are I.</li>
+</ul>
+<p>RACI also supports <strong>segregation of duties</strong>, splitting
+a task between different people so that no one person can both carry out
+and approve, or both do and check, the same activity. If the same role
+is R for a risk assessment and A for accepting the resulting risk, ask
+whether a second role should challenge or approve it.</p>
+<h2 id="5-checking-a-raci-common-faults">5. Checking a RACI: common
+faults</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Fault it catches</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Every row has exactly one A</td>
+<td>Two As ("joint accountability") or no A</td>
+<td>Pick the role with the decision right; record the other as C</td>
+</tr>
+<tr class="even">
+<td>Every row has at least one R</td>
+<td>A decision nobody prepares</td>
+<td>Assign the doer</td>
+</tr>
+<tr class="odd">
+<td>The A has the decision right</td>
+<td>The CISO "accepts" a High business risk the delegation reserves for
+a committee</td>
+<td>Move the A to the body in the delegation of authority</td>
+</tr>
+<tr class="even">
+<td>Not too many Cs</td>
+<td>Everyone consulted, nothing decided</td>
+<td>Keep C for roles whose input changes the result; downgrade others to
+I</td>
+</tr>
+<tr class="odd">
+<td>Columns are balanced</td>
+<td>One role is R on every row (bottleneck) or a role has no letters
+(remove it)</td>
+<td>Redistribute work, or remove the column</td>
+</tr>
+<tr class="even">
+<td>Escalation is visible</td>
+<td>The chart ignores what happens when the risk exceeds a
+threshold</td>
+<td>Add a conditional row: "If rated Critical, escalate to the board
+risk committee"</td>
+</tr>
+<tr class="odd">
+<td>Independent roles stay independent</td>
+<td>Internal audit is R or A on a management activity</td>
+<td>Change to C or I, and note it as advisory if needed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Escalation</strong> means passing a decision or issue to a
+higher level of authority because it exceeds the current level's
+decision rights or tolerance. A good RACI makes escalation a row, not an
+afterthought.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>During a ransomware incident last year, Al Noor Health took eight
+hours to decide whether to disconnect its patient records system from
+the network. Afterwards, it drafted this RACI for the decision "Isolate
+a critical clinical system during a cyber incident":</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th>CEO</th>
+<th>Chief medical officer</th>
+<th>CIO</th>
+<th>CISO</th>
+<th>Incident response lead</th>
+<th>Board</th>
+<th>Communications</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Assess the incident and recommend isolation</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>C</td>
+</tr>
+<tr class="even">
+<td>Decide to isolate the system</td>
+<td>A</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td></td>
+<td>A</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Isolate the system</td>
+<td></td>
+<td></td>
+<td>A</td>
+<td></td>
+<td>R</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Tell clinical staff and switch to downtime procedures</td>
+<td></td>
+<td>R</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Report the incident to the board</td>
+<td></td>
+<td></td>
+<td></td>
+<td>R</td>
+<td></td>
+<td>I</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ol type="1">
+<li>List at least four faults in this chart, using the checks in section
+5.</li>
+<li>Who should be the single A for "Decide to isolate the system", and
+why? Who should be consulted?</li>
+<li>Why does involving the board in the decision during the incident
+create a problem, and what role should the board have instead?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Why must each activity have exactly one A?</li>
+</ol>
+<p>Answer: So that one role clearly answers for the outcome and has the
+authority to decide. Two As lead to delay or to each assuming the other
+decided; no A means nobody decides.</p>
+<ol start="2" type="1">
+<li>Gulf Meridian Bank's draft RACI for "approve the cloud security
+standard" shows the CISO as R, the CRO as C, the information security
+steering committee as C, the board as A and all IT staff as C. Name two
+faults.</li>
+</ol>
+<p>Answer: The board is the A for a standard, which the delegation of
+authority gives to the CISO (after steering committee review), so the
+board should at most be I. Consulting all IT staff is too broad: consult
+representatives and inform the rest.</p>
+<ol start="3" type="1">
+<li>What is the difference between C and I?</li>
+</ol>
+<p>Answer: C is two-way: the role's views are sought before the work is
+finished or the decision is taken. I is one-way: the role is told about
+progress or the outcome.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Accountable (A)</strong> — In a RACI chart, the one role
+that answers for an activity's outcome and has the authority to approve
+or decide it; each activity has exactly one.</li>
+<li><strong>Consulted (C)</strong> — In a RACI chart, a role whose views
+are sought before the activity is completed or the decision is taken:
+two-way communication.</li>
+<li><strong>Decision rights</strong> — The defined authority of a person
+or body to make a particular decision, including its limits and when it
+must escalate.</li>
+<li><strong>Escalation</strong> — Passing a decision or issue to a
+higher level of authority because it exceeds the current level's
+decision rights or tolerance.</li>
+<li><strong>Informed (I)</strong> — In a RACI chart, a role that is told
+about progress or the outcome after the fact: one-way
+communication.</li>
+<li><strong>RACI chart</strong> — A matrix that assigns, for each
+activity or decision, which roles are Responsible, Accountable,
+Consulted and Informed.</li>
+<li><strong>Responsible (R)</strong> — In a RACI chart, a role that does
+the work to complete the activity; there can be more than one.</li>
+<li><strong>Segregation of duties</strong> — Splitting a task between
+different people so that no one person can both carry out and approve,
+or both do and check, the same activity.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A RACI chart turns decision rights into a clear list of who does,
+who decides, who is asked and who is told for each step of a
+decision.</li>
+<li>R does the work (one or more); A answers and decides (exactly one);
+C is two-way; I is one-way.</li>
+<li>Assign the A from the delegation of authority; if no one has the
+decision right, escalate the gap.</li>
+<li>Keep the chart consistent with the Three Lines Model: the first line
+owns risk decisions within its authority, second-line roles advise and
+challenge, internal audit stays independent, and the board is A only for
+decisions reserved to it.</li>
+<li><strong>Practical takeaway:</strong> after drawing any RACI, run the
+seven checks in section 5. Most charts fail at least one, usually two As
+on the key decision or an A without the authority.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li><em>The NIST Cybersecurity Framework (CSF) 2.0</em>, NIST CSWP 29,
+26 February 2024, National Institute of Standards and Technology: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li><em>NIST Cybersecurity Framework 2.0: Implementation Examples</em>,
+February 2024, National Institute of Standards and Technology: <a
+href="https://www.nist.gov/system/files/documents/2024/02/21/CSF%202.0%20Implementation%20Examples.pdf">https://www.nist.gov/system/files/documents/2024/02/21/CSF%202.0%20Implementation%20Examples.pdf</a></li>
+<li><em>Assurance and Advice in Support of Effective Governance: Three
+Lines Model</em>, Statement of Position, 8 July 2026, The Institute of
+Internal Auditors: <a
+href="https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf">https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S02-L02.html">← S02-L02 — Boards and committees for security oversight</a><a href="S02-L04.html">S02-L04 — Aligning security strategy with business objectives →</a></nav></main></body></html>

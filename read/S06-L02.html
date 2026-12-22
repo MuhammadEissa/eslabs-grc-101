@@ -1,0 +1,334 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S06-L02 — ISO/IEC 27001:2022 Annex A and ISO/IEC 27002 | GRC 101</title><meta name="description" content="Session 06: Control Frameworks"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/06-control-frameworks/S06-L02-iso-iec-27001-2022-annex-a-and-iso-iec-27002.md">View on GitHub</a></div></div><main><p class="ses">Session 06: Control Frameworks</p><h1>S06-L02 — ISO/IEC 27001:2022 Annex A and ISO/IEC 27002</h1><h2 id="overview">Overview</h2>
+<p>ISO/IEC 27001 is the information security standard most often named
+in GCC tenders, regulator questionnaires and board reports. Its Annex A
+is the control list that everyone refers to as "the 93 controls". This
+lesson explains how Annex A is structured, how it relates to ISO/IEC
+27002, and where it fits in the ISO/IEC 27001 risk treatment process,
+which ends in the Statement of Applicability you will draft in the
+lab.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S06-O2</strong> Describe the structure of ISO/IEC
+27001:2022 Annex A</li>
+<li><strong>GRC101-S06-O1</strong> Classify controls by type and
+category</li>
+<li><strong>GRC101-S06-O6</strong> Draft Statement of Applicability
+entries with justification</li>
+</ul>
+<h2 id="1-two-standards-two-jobs">1. Two standards, two jobs</h2>
+<p>Session 01 introduced the <strong>information security management
+system (ISMS)</strong>: the policies, processes, people, roles and
+controls an organisation uses to manage information security risk, as
+specified by ISO/IEC 27001. Two standards work together:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>ISO/IEC 27001:2022</th>
+<th>ISO/IEC 27002:2022</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What it is</td>
+<td>Requirements for an ISMS</td>
+<td>Guidance on a reference set of controls</td>
+</tr>
+<tr class="even">
+<td>Language</td>
+<td>"Shall" (mandatory for conformity)</td>
+<td>"Should" (recommended practice)</td>
+</tr>
+<tr class="odd">
+<td>Can you be certified against it?</td>
+<td>Yes, by a certification body</td>
+<td>No; it is guidance</td>
+</tr>
+<tr class="even">
+<td>Controls</td>
+<td>Annex A: a list of 93 controls, each with a short statement</td>
+<td>The same 93 controls, each with a purpose, implementation guidance
+and attributes</td>
+</tr>
+</tbody>
+</table></div>
+<p>ISO/IEC 27001:2022 has two parts that behave very differently:</p>
+<ul>
+<li><strong>Clauses 4 to 10</strong> set the management system
+requirements: context, leadership, planning (including risk assessment
+and risk treatment), support, operation, performance evaluation and
+improvement. They cannot be dropped. The standard says: "Excluding any
+of the requirements specified in Clauses 4 to 10 is not acceptable when
+an organization claims conformity to this document."</li>
+<li><strong>Annex A</strong>, titled "Information security controls
+reference", is a reference list of controls. The organisation decides
+which Annex A controls it needs through risk treatment. A control can be
+excluded with a justification.</li>
+</ul>
+<p>This difference is the most common source of confusion for beginners.
+"We are ISO 27001 compliant, so we have all 93 controls" is wrong in two
+ways. Certification is about the whole ISMS (clauses 4–10), and the
+organisation may justifiably exclude controls it does not need.</p>
+<p>The current edition is <strong>ISO/IEC 27001:2022</strong>, with
+Amendment 1:2024 (climate action changes). The 2013 edition is
+withdrawn. ISO/IEC 27002:2022 replaced the 2013 edition of ISO/IEC 27002
+at the same time.</p>
+<h2 id="2-the-structure-of-annex-a-four-themes-93-controls">2. The
+structure of Annex A: four themes, 93 controls</h2>
+<p><strong>Annex A (ISO/IEC 27001)</strong> is the normative annex of
+ISO/IEC 27001:2022 that lists 93 information security controls, grouped
+into four themes, which organisations compare their own controls
+against. A <strong>theme (ISO/IEC 27002)</strong> is one of the four
+groups into which ISO/IEC 27002:2022 and ISO/IEC 27001:2022 Annex A
+arrange their controls: organizational, people, physical and
+technological.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Theme</th>
+<th>Numbering</th>
+<th>Number of controls</th>
+<th>What it covers</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Organizational controls</td>
+<td>5.1–5.37</td>
+<td>37</td>
+<td>Governance, policies, roles, assets, access rules, suppliers,
+incidents, continuity, legal and compliance</td>
+<td>5.1 Policies for information security; 5.15 Access control; 5.20
+Addressing information security within supplier agreements; 5.24
+Information security incident management planning and preparation</td>
+</tr>
+<tr class="even">
+<td>People controls</td>
+<td>6.1–6.8</td>
+<td>8</td>
+<td>Before, during and after employment</td>
+<td>6.1 Screening; 6.3 Information security awareness, education and
+training; 6.5 Responsibilities after termination or change of
+employment</td>
+</tr>
+<tr class="odd">
+<td>Physical controls</td>
+<td>7.1–7.14</td>
+<td>14</td>
+<td>Sites, rooms, equipment and media</td>
+<td>7.1 Physical security perimeters; 7.2 Physical entry; 7.4 Physical
+security monitoring</td>
+</tr>
+<tr class="even">
+<td>Technological controls</td>
+<td>8.1–8.34</td>
+<td>34</td>
+<td>Endpoints, identity and authentication, malware, vulnerabilities,
+logging, networks, cryptography, development</td>
+<td>8.2 Privileged access rights; 8.5 Secure authentication; 8.8
+Management of technical vulnerabilities; 8.13 Information backup; 8.16
+Monitoring activities</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>93</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>How to read and write the references:</p>
+<ul>
+<li>The numbers are the same in ISO/IEC 27001 Annex A and ISO/IEC 27002
+clauses 5–8. Annex A control 8.13 is ISO/IEC 27002 control 8.13.</li>
+<li>In documents, write "A.8.13" or "Annex A 8.13 Information backup".
+Always include the title the first time: numbers alone are easy to
+mistype and hard to review.</li>
+<li>Older documents use the withdrawn 2013 numbering (for example
+references beginning A.9 or A.12). These do not match the 2022 numbers.
+When you inherit an old SoA or control mapping, re-map it; do not just
+relabel it.</li>
+</ul>
+<h3 id="themes-are-not-departments">Themes are not departments</h3>
+<p>The theme tells you what a control is about, not who owns it. Control
+5.20 (supplier agreements) sits in the organizational theme, but at Gulf
+Meridian Bank it is operated by Procurement with input from Legal and
+the CISO's team. Control 8.13 (backup) is technological, but the
+decision about how often to back up each system comes from the business
+owner's recovery requirements. Assign owners by role, as in Session 01,
+not by theme.</p>
+<h2 id="3-inside-a-control-what-isoiec-27002-adds">3. Inside a control:
+what ISO/IEC 27002 adds</h2>
+<p>Annex A gives each control a number, a title and a short control
+statement. ISO/IEC 27002:2022 expands each one into a fuller entry: the
+control itself, its <strong>purpose</strong> (why it exists),
+<strong>guidance</strong> on implementing it, and
+<strong>attributes</strong>.</p>
+<p>Lesson S06-L01 introduced attributes. The 2022 edition describes its
+controls "using a simple taxonomy and associated attributes". One
+attribute is control type, with the values preventive, detective and
+corrective. Others include views such as operational capabilities and
+security domains. Attributes are optional. They exist so that you can
+filter the 93 controls in different ways, for example "show me all
+detective controls", and they are useful when building a control
+library.</p>
+<p>Two habits help when you work with ISO/IEC 27002:</p>
+<ul>
+<li><strong>Read the purpose before the guidance.</strong> The purpose
+tells you what risk the control is meant to address. If your
+organisation meets that purpose another way, that may be
+acceptable.</li>
+<li><strong>The guidance is not a checklist.</strong> It uses "should"
+and is written for organisations of all types and sizes. The
+introduction is clear that not all of the controls and guidance can
+apply to every organisation.</li>
+</ul>
+<h2 id="4-where-annex-a-sits-in-the-isms-risk-process">4. Where Annex A
+sits in the ISMS risk process</h2>
+<p>Annex A is not a starting point that you copy. It is a cross-check
+inside the risk treatment process. In outline, ISO/IEC 27001:2022
+expects the organisation to:</p>
+<ol type="1">
+<li><strong>Assess risk</strong> (clause 6.1.2): identify information
+security risks, analyse them and evaluate them against risk
+criteria.</li>
+<li><strong>Choose treatment options</strong> (clause 6.1.3) for each
+risk, such as modify, avoid, share or retain, as covered in Sessions 04
+and 05.</li>
+<li><strong>Determine the controls</strong> needed to implement the
+chosen treatment. They can come from any source: ISO/IEC 27002, the CIS
+Controls, a regulator's standard, or the organisation's own design.
+ISO/IEC 27002 says the organisation "can design controls as required or
+identify them from any source".</li>
+<li><strong>Compare the controls with Annex A</strong> to check that no
+necessary control has been overlooked.</li>
+<li><strong>Produce a Statement of Applicability</strong> that records
+the necessary controls and why they are included, whether they are
+implemented, and why any Annex A controls are excluded.</li>
+<li><strong>Write a risk treatment plan</strong> and obtain the risk
+owners' approval of the plan and their acceptance of the residual
+risks.</li>
+</ol>
+<p>A <strong>Statement of Applicability (SoA)</strong> is the ISO/IEC
+27001 document that lists, for every Annex A control, whether it is
+applicable, the justification for including or excluding it, and whether
+it is implemented, together with any other controls the organisation has
+found necessary. Clause 6.1.3 d) sets out what it must contain. You will
+draft entries in the lab, and Lesson S06-L05 shows how to write
+them.</p>
+<p>Why does an auditor care so much about the SoA? Because it is the
+bridge between the risk assessment and the controls. A certification
+auditor typically picks an applicable control in the SoA, asks which
+risks it treats, and then asks for evidence that it operates. An
+excluded control is checked the other way: is the justification
+true?</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>The Emirates Digital Services Authority (EDSA), a fictional UAE
+government entity, runs citizen-facing digital services. Its new ISMS
+manager prepares a first draft of the SoA and shows it to the steering
+committee:</p>
+<ul>
+<li>All 37 organizational controls: "Applicable, implemented."</li>
+<li>All 8 people controls: "Not applicable. HR is provided by the shared
+government HR service, so people controls are not our
+responsibility."</li>
+<li>Physical controls: "Not applicable. All systems are hosted by a
+government cloud provider."</li>
+<li>Technological controls 8.25–8.31 (development): "Applicable" with no
+justification, because "they are in Annex A".</li>
+</ul>
+<p>Questions:</p>
+<ol type="1">
+<li>What is wrong with excluding all people controls because HR is a
+shared service? Which controls would you expect EDSA still to need, and
+who should operate them?</li>
+<li>Is it reasonable to exclude every physical control because the
+systems are in a provider's cloud? Think about EDSA's own offices,
+laptops and paper records.</li>
+<li>What is missing from the entries for 8.25–8.31, and why will an
+auditor challenge "Applicable, implemented" for all 37 organizational
+controls in a first-year ISMS?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>How many controls does ISO/IEC 27001:2022 Annex A list, and in how
+many themes?</li>
+</ol>
+<p>Answer: 93 controls in four themes: organizational (37), people (8),
+physical (14) and technological (34).</p>
+<ol start="2" type="1">
+<li>Can an organisation certified to ISO/IEC 27001:2022 decide not to
+apply clause 9.2 (internal audit)? Can it decide not to apply Annex A
+control 8.28 (secure coding)?</li>
+</ol>
+<p>Answer: It cannot exclude clause 9.2: requirements in clauses 4 to 10
+cannot be excluded when claiming conformity. It can exclude Annex A 8.28
+if its risk treatment shows the control is not necessary (for example,
+no software is developed in scope), with the justification recorded in
+the SoA.</p>
+<ol start="3" type="1">
+<li>A colleague's spreadsheet maps a control to "A.9.2.3". What should
+you do?</li>
+</ol>
+<p>Answer: Treat it as a reference to the withdrawn 2013 edition. Re-map
+the control to the ISO/IEC 27001:2022 Annex A control that fits (for
+example 8.2 Privileged access rights), and check the title, because the
+2013 and 2022 numbers do not correspond.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Annex A (ISO/IEC 27001)</strong> — The normative annex of
+ISO/IEC 27001:2022 that lists 93 information security controls, grouped
+into four themes, which organisations compare their own controls
+against.</li>
+<li><strong>Control attribute</strong> — A label that ISO/IEC 27002:2022
+attaches to each control, such as its control type, so that controls can
+be sorted and viewed in different ways.</li>
+<li><strong>Information security management system (ISMS)</strong> — The
+policies, processes, people, roles and controls an organisation uses to
+manage information security risk, as specified by ISO/IEC 27001.</li>
+<li><strong>ISO/IEC 27002</strong> — The ISO/IEC standard that gives
+guidance on a reference set of information security controls; its 2022
+edition contains the same 93 controls listed in ISO/IEC 27001:2022 Annex
+A.</li>
+<li><strong>Statement of Applicability (SoA)</strong> — The ISO/IEC
+27001 document that lists, for every Annex A control, whether it is
+applicable, the justification for including or excluding it, and whether
+it is implemented, together with any other controls the organisation has
+found necessary.</li>
+<li><strong>Theme (ISO/IEC 27002)</strong> — One of the four groups into
+which ISO/IEC 27002:2022 and ISO/IEC 27001:2022 Annex A arrange their
+controls: organizational, people, physical and technological.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>ISO/IEC 27001:2022 sets ISMS requirements (clauses 4–10, which
+cannot be excluded). Annex A is a reference list of 93 controls; ISO/IEC
+27002:2022 gives guidance on the same controls.</li>
+<li>Annex A has four themes: organizational 5.1–5.37 (37), people
+6.1–6.8 (8), physical 7.1–7.14 (14) and technological 8.1–8.34
+(34).</li>
+<li>Controls are chosen through risk treatment, from any source, then
+compared with Annex A. The result is recorded in the Statement of
+Applicability.</li>
+<li>Themes describe what a control is about, not who owns it; older
+A.9-style numbers come from the withdrawn 2013 edition.</li>
+<li><strong>Practical takeaway:</strong> never start an ISMS by copying
+all 93 controls. Start from the risks, choose controls, then use Annex A
+as a checklist of what you might have missed.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27001:2022 <em>Information security, cybersecurity and
+privacy protection — Information security management systems —
+Requirements</em>, with Amd 1:2024, ISO/IEC: <a
+href="https://www.iso.org/standard/27001">https://www.iso.org/standard/27001</a></li>
+<li>ISO/IEC 27002:2022 <em>Information security, cybersecurity and
+privacy protection — Information security controls</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/75652.html">https://www.iso.org/standard/75652.html</a></li>
+<li>ISO Online Browsing Platform (preview of ISO/IEC 27002:2022,
+foreword, introduction and terms), ISO: <a
+href="https://www.iso.org/obp/ui/en/#iso:std:iso-iec:27002:ed-3:v2:en">https://www.iso.org/obp/ui/en/#iso:std:iso-iec:27002:ed-3:v2:en</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S06-L01.html">← S06-L01 — What controls do: types and categories</a><a href="S06-L03.html">S06-L03 — NIST CSF 2.0: functions, Profiles and Tiers →</a></nav></main></body></html>

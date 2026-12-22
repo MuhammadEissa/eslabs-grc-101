@@ -1,0 +1,473 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S05-L01 — Two ways to assess risk: ISO/IEC 27005 and NIST SP 800-30 | GRC 101</title><meta name="description" content="Session 05: Risk Assessment &amp; Treatment"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/05-risk-assessment-treatment/S05-L01-two-ways-to-assess-risk-iso-iec-27005-and-nist-sp-800-30.md">View on GitHub</a></div></div><main><p class="ses">Session 05: Risk Assessment &amp; Treatment</p><h1>S05-L01 — Two ways to assess risk: ISO/IEC 27005 and NIST SP 800-30</h1><h2 id="overview">Overview</h2>
+<p>Session 04 gave you the shape of the risk management process. When
+you join a GRC team, the assessment itself will almost always follow one
+of two published methods: ISO/IEC 27005 or NIST SP 800-30. They ask the
+same questions in a different order and with different words. This
+lesson walks through both so that you can recognise each one, explain
+how they differ, and work comfortably in an organisation that uses
+either, or a mix of the two.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S05-O1</strong> Compare ISO/IEC 27005 and NIST SP
+800-30 assessment approaches</li>
+</ul>
+<h2 id="1-where-this-lesson-picks-up">1. Where this lesson picks up</h2>
+<p>In Session 04 you learned that <strong>risk assessment</strong> is
+the overall process of risk identification, risk analysis and risk
+evaluation, and that it sits inside the ISO 31000 process between
+setting the context and choosing a treatment. You also learned to write
+a risk statement: "Because <cause>, <event> could happen, leading to
+<consequence for an objective>."</p>
+<p>ISO 31000 is generic. It does not tell you how to find information
+security risks or how to rate them. For that, GRC teams use one of two
+more detailed methods:</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>ISO/IEC 27005:2022</th>
+<th>NIST SP 800-30 Rev. 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Full title</td>
+<td><em>Information security, cybersecurity and privacy protection —
+Guidance on managing information security risks</em></td>
+<td><em>Guide for Conducting Risk Assessments</em></td>
+</tr>
+<tr class="even">
+<td>Publisher</td>
+<td>ISO and IEC (international)</td>
+<td>National Institute of Standards and Technology (United States)</td>
+</tr>
+<tr class="odd">
+<td>Current edition</td>
+<td>Fourth edition, October 2022</td>
+<td>Revision 1, September 2012</td>
+</tr>
+<tr class="even">
+<td>Cost</td>
+<td>Paid standard</td>
+<td>Free to download</td>
+</tr>
+<tr class="odd">
+<td>Covers</td>
+<td>The whole information security risk management process, with most
+detail on assessment and treatment</td>
+<td>The assessment step in detail; other NIST publications cover the
+rest</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both are guidance. Neither can be certified. An organisation is
+certified against ISO/IEC 27001, whose risk requirements ISO/IEC 27005
+helps it meet.</p>
+<h2 id="2-isoiec-270052022">2. ISO/IEC 27005:2022</h2>
+<p><strong>ISO/IEC 27005</strong> is the international guidance on
+managing information security risks (current edition ISO/IEC
+27005:2022), which applies the ISO 31000 process to information security
+and supports the risk requirements of ISO/IEC 27001. The 2022 edition
+replaced the 2018 edition. Its foreword lists the main changes,
+including that "all guidance text has been aligned with ISO/IEC
+27001:2022, and ISO 31000:2018", that "risk scenario concepts have been
+introduced", and that the event-based approach is now "contrasted with
+the asset-based approach to risk identification".</p>
+<p>The process follows ISO 31000, so the steps will feel familiar:</p>
+<pre class="text"><code>CONTEXT ESTABLISHMENT (clause 6)
+   risk criteria, including risk acceptance criteria (6.4)
+        |
+RISK ASSESSMENT (clause 7)
+   identify risks and their owners (7.2)
+   analyse: consequences, likelihood, level of risk (7.3)
+   evaluate: compare with criteria and prioritise (7.4)
+        |
+   Decision point 1: is the assessment good enough to act on?
+        |                     no -&gt; another iteration
+RISK TREATMENT (clause 8)
+   select options, determine controls, plan (8.2-8.6)
+        |
+   Decision point 2: is the remaining risk acceptable?
+                              no -&gt; further treatment</code></pre>
+<p><em>Course diagram based on the clause titles of ISO/IEC 27005:2022;
+it is not ISO's Figure 1.</em></p>
+<p>Four features are worth knowing.</p>
+<ul>
+<li><strong>Risk criteria come first.</strong> Clause 6.4 covers
+establishing and maintaining the risk criteria, including <strong>risk
+acceptance criteria</strong>, the part of the risk criteria that says
+which levels of risk can be accepted, and by whom, without further
+treatment. They are set before any risk is rated. This is the Session 04
+rule "criteria before assessment", written into the method.</li>
+<li><strong>Risk owners are identified during assessment.</strong>
+Clause 7.2.2 is titled "Identifying risk owners". In ISO/IEC 27005 an
+owner is part of the identification step, not something added at the
+end.</li>
+<li><strong>Two decision points make it iterative.</strong> If the
+assessment does not give enough information to decide, you go round
+again, perhaps with a narrower scope or an expert. If treatment does not
+bring the risk to an acceptable level, you treat further. Clause 5.1
+describes treatment as "assessing the effectiveness of that treatment",
+"deciding whether the remaining risk is acceptable" and "taking further
+treatment if not acceptable".</li>
+<li><strong>Two cycles.</strong> Clause 5.2 describes a strategic cycle,
+a longer review of the whole context, run when the organisation's
+situation changes significantly, and an operational cycle, shorter and
+more frequent reviews of specific risk scenarios. A bank might rerun its
+strategic assessment when it enters a new market, and review its
+operational scenarios every quarter.</li>
+</ul>
+<p>The standard also describes each activity in the same pattern:
+<strong>input, action, trigger, output and guidance</strong>. The
+"trigger" line is useful in practice: it tells you what event should
+start the activity, for example a change in the organisation or in its
+external context.</p>
+<h2 id="3-two-starting-points-for-identifying-risk">3. Two starting
+points for identifying risk</h2>
+<p>ISO/IEC 27005:2022 describes two ways of identifying risks. They are
+complementary, not competing.</p>
+<p>An <strong>asset-based approach</strong> is a way of identifying
+risks that starts from an inventory of assets and looks for the threats
+and vulnerabilities that apply to each one. It is the traditional
+method, and it is thorough: list the core banking system, the card
+system, the customer database, the branch network, and so on; for each,
+ask which threats could exploit which vulnerabilities. Its weaknesses
+are that it can produce hundreds of technical risks that the board
+cannot relate to, and that it can miss risks that do not belong to one
+asset, such as a supplier failure or a change in regulation.</p>
+<p>An <strong>event-based approach</strong> is a way of identifying
+risks that starts from risk sources and the events or scenarios they
+could cause, usually at a high level, without first listing every asset.
+A workshop asks: "Who or what could harm us (organised criminals, an
+insider, a flood, a failed supplier), and what would they make happen?"
+It produces fewer, business-level scenarios that leaders recognise, such
+as "criminals take over customers' mobile banking accounts and steal
+funds". Its weakness is that it can miss detailed technical
+weaknesses.</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Asset-based</th>
+<th>Event-based</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Starts from</td>
+<td>An inventory of assets</td>
+<td>Risk sources and what they could make happen</td>
+</tr>
+<tr class="even">
+<td>Typical output</td>
+<td>Many detailed asset, threat and vulnerability combinations</td>
+<td>Fewer business-level risk scenarios</td>
+</tr>
+<tr class="odd">
+<td>Strength</td>
+<td>Thorough at the technical level</td>
+<td>Easy for leaders to understand; catches risks that cross assets</td>
+</tr>
+<tr class="even">
+<td>Weakness</td>
+<td>Volume; hard to report; may miss cross-cutting risks</td>
+<td>May miss specific technical weaknesses</td>
+</tr>
+<tr class="odd">
+<td>Good for</td>
+<td>Detailed assessment of one system or service</td>
+<td>Organisation-wide or strategic assessment</td>
+</tr>
+</tbody>
+</table></div>
+<p>Many organisations use the event-based approach for the board-level
+register and the asset-based approach underneath it for important
+systems. Both produce <strong>risk scenarios</strong>, a sequence or
+combination of events leading from an initial cause to an unwanted
+consequence, which you then write as risk statements.</p>
+<h2 id="4-nist-sp-800-30-rev-1">4. NIST SP 800-30 Rev. 1</h2>
+<p><strong>NIST SP 800-30</strong> is the US National Institute of
+Standards and Technology's guide for conducting risk assessments
+(current edition Revision 1, 2012), with a four-step assessment process
+and example rating scales. It sits inside a wider NIST model of risk
+management with four components: <strong>frame</strong> (set the
+assumptions, constraints, priorities and risk tolerance),
+<strong>assess</strong>, <strong>respond</strong> and
+<strong>monitor</strong>. SP 800-30 covers the "assess" component in
+depth.</p>
+<h3 id="the-four-steps">The four steps</h3>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Tasks (summarised)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Prepare for the assessment</td>
+<td>Identify the purpose, scope, assumptions and constraints,
+information sources, and the risk model and analytic approach</td>
+</tr>
+<tr class="even">
+<td>2. Conduct the assessment</td>
+<td>Identify threat sources; identify threat events; identify
+vulnerabilities and predisposing conditions; determine likelihood;
+determine impact; determine risk</td>
+</tr>
+<tr class="odd">
+<td>3. Communicate and share the results</td>
+<td>Give the results to decision-makers and share risk information with
+those who need it</td>
+</tr>
+<tr class="even">
+<td>4. Maintain the assessment</td>
+<td>Monitor the risk factors and update the assessment when they
+change</td>
+</tr>
+</tbody>
+</table></div>
+<p>Step 4 matters more than it looks. NIST says that "the validity and
+usefulness of any risk assessment is bounded in time": an assessment
+ages as systems, threats and the business change.</p>
+<h3 id="the-risk-model">The risk model</h3>
+<p>SP 800-30 asks you to make the <strong>risk model</strong> explicit:
+the set of risk factors an assessment uses, such as threat,
+vulnerability, likelihood and impact, and the rules for combining them.
+Its typical factors are threat, vulnerability, impact, likelihood and
+predisposing condition. Three of its terms are new to this course:</p>
+<ul>
+<li>A <strong>threat source</strong> is the cause of a threat event: an
+adversary with intent and a method, or a situation such as an error, a
+failure or a natural event that could exploit a vulnerability. NIST
+groups threat sources as hostile cyber or physical attacks, human
+errors, structural failures of the organisation's own resources, and
+disasters or failures beyond its control.</li>
+<li>A <strong>threat event</strong> is an event or situation that has
+the potential to cause undesirable consequences or impact. "A criminal
+group sends phishing emails to treasury staff" is a threat event; the
+criminal group is the threat source.</li>
+<li>A <strong>predisposing condition</strong> is a condition in the
+organisation, a process or a system, such as a dependency on one site,
+that makes threat events more or less likely to cause harm. A bank whose
+payments all run through one data centre has a predisposing condition
+for outages.</li>
+</ul>
+<h3 id="three-tiers-and-three-starting-points">Three tiers and three
+starting points</h3>
+<p>SP 800-30 applies at three tiers: Tier 1 the organisation, Tier 2 the
+mission or business process, and Tier 3 the information system. A risk
+that looks small at Tier 3 (one server) can be large at Tier 2 (the
+payments process that depends on it).</p>
+<p>It also names three analysis approaches, which are starting points
+like ISO's: <strong>threat-oriented</strong> (start from threat sources
+and events), <strong>asset/impact-oriented</strong> (start from critical
+assets and the impacts of concern) and
+<strong>vulnerability-oriented</strong> (start from weaknesses and
+predisposing conditions). NIST warns that "differences in the starting
+point of the risk assessment can potentially bias the results" and
+suggests checking with a second orientation.</p>
+<h3 id="rating">Rating</h3>
+<p>SP 800-30 rates likelihood and impact on five levels, Very Low to
+Very High, and combines them into a level of risk. It offers example
+tables in its appendices, which organisations are expected to tailor.
+Lesson S05-L02 uses these ideas to build a rating matrix.</p>
+<h2 id="5-comparing-the-two">5. Comparing the two</h2>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>ISO/IEC 27005:2022</th>
+<th>NIST SP 800-30 Rev. 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What is it built on?</td>
+<td>ISO 31000</td>
+<td>NIST's frame, assess, respond, monitor model (SP 800-39)</td>
+</tr>
+<tr class="even">
+<td>Scope</td>
+<td>Context, assessment, treatment, monitoring</td>
+<td>Mainly the assessment step</td>
+</tr>
+<tr class="odd">
+<td>Where do I start identifying?</td>
+<td>Event-based or asset-based</td>
+<td>Threat-oriented, asset/impact-oriented or
+vulnerability-oriented</td>
+</tr>
+<tr class="even">
+<td>Word for the effect</td>
+<td>Consequence</td>
+<td>Impact</td>
+</tr>
+<tr class="odd">
+<td>Word for dealing with risk</td>
+<td>Risk treatment</td>
+<td>Risk response</td>
+</tr>
+<tr class="even">
+<td>Rating scales</td>
+<td>The organisation defines its own criteria</td>
+<td>Example five-level scales to tailor</td>
+</tr>
+<tr class="odd">
+<td>Wider framework it supports</td>
+<td>Supports ISO/IEC 27001</td>
+<td>Supports NIST's Risk Management Framework for information
+systems</td>
+</tr>
+<tr class="even">
+<td>Decision about acceptability</td>
+<td>Built in: risk evaluation and acceptance criteria</td>
+<td>Left to the "respond" component and the organisation's risk
+tolerance</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Risk response</strong> is NIST's term for risk treatment: the
+action chosen to deal with a risk once it has been assessed.</p>
+<p>The similarities matter more than the differences. Both:</p>
+<ul>
+<li>set the purpose, scope and criteria before rating anything;</li>
+<li>describe risk as a combination of likelihood and consequence
+(impact);</li>
+<li>treat threats and vulnerabilities as causes, not as risks;</li>
+<li>ask you to record the reasons for each rating, so that someone else
+could repeat the assessment;</li>
+<li>treat assessment as continuing, not a one-off project.</li>
+</ul>
+<p>In practice, many GCC organisations that hold or seek ISO/IEC 27001
+certification follow ISO/IEC 27005's structure and borrow SP 800-30's
+detailed tasks and threat catalogues where they help. What you must not
+do is mix their scales or vocabulary inside one register without
+defining them: a "Moderate" from one method and a "Medium" from another
+are not the same thing unless your criteria say so.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>The Emirates Digital Services Authority (EDSA) is a fictional federal
+government entity that runs online services for residents. It is about
+to launch a national digital appointment platform used by many other
+government entities. The risk team has two weeks before the steering
+committee.</p>
+<ul>
+<li>The Chief Information Security Officer (CISO) wants an asset-based
+assessment of the platform's 140 servers, applications and databases,
+"so that nothing is missed".</li>
+<li>The programme director wants "five or six big risks the steering
+committee can actually discuss".</li>
+<li>An analyst who used to work for a US company suggests following NIST
+SP 800-30 because "it is free and has ready-made scales", although
+EDSA's ISMS is certified to ISO/IEC 27001:2022 and its risk criteria
+follow ISO/IEC 27005.</li>
+</ul>
+<ol type="1">
+<li>Which identification approach does each of the CISO and the
+programme director favour? How could EDSA combine them within two
+weeks?</li>
+<li>Is it acceptable for EDSA to use parts of NIST SP 800-30 even though
+its ISMS follows ISO/IEC 27005? What must the team be careful
+about?</li>
+<li>At which tier (in NIST's terms) would the steering committee's "big
+risks" sit, and why does that matter for the 140-asset list?</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Name the four steps of the NIST SP 800-30 Rev. 1 risk assessment
+process.</li>
+</ol>
+<p>Answer: Prepare for the assessment; conduct the assessment;
+communicate and share the results; maintain the assessment.</p>
+<ol start="2" type="1">
+<li>A colleague says "ISO/IEC 27005 replaced ISO 31000 for information
+security." Is that right?</li>
+</ol>
+<p>Answer: No. ISO/IEC 27005:2022 builds on ISO 31000 and applies its
+process to information security; ISO 31000 remains the generic
+guideline. ISO/IEC 27005 also supports the risk requirements of ISO/IEC
+27001.</p>
+<ol start="3" type="1">
+<li>What is the main weakness of an asset-based approach on its own, and
+how does an event-based approach help?</li>
+</ol>
+<p>Answer: It can produce a very large number of technical risks that
+leaders cannot relate to, and it can miss risks that cross assets, such
+as supplier failure. An event-based approach starts from risk sources
+and business-level scenarios, so it gives a shorter list that leaders
+understand and catches cross-cutting risks.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>Asset-based approach</strong> — A way of identifying risks
+that starts from an inventory of assets and looks for the threats and
+vulnerabilities that apply to each one.</li>
+<li><strong>Event-based approach</strong> — A way of identifying risks
+that starts from risk sources and the events or scenarios they could
+cause, usually at a high level, without first listing every asset.</li>
+<li><strong>ISO/IEC 27005</strong> — The international guidance on
+managing information security risks (current edition ISO/IEC
+27005:2022), which applies the ISO 31000 process to information security
+and supports the risk requirements of ISO/IEC 27001.</li>
+<li><strong>NIST SP 800-30</strong> — The US National Institute of
+Standards and Technology's guide for conducting risk assessments
+(current edition Revision 1, 2012), with a four-step assessment process
+and example rating scales.</li>
+<li><strong>Predisposing condition</strong> — A condition in the
+organisation, a process or a system, such as a dependency on one site,
+that makes threat events more or less likely to cause harm.</li>
+<li><strong>Risk acceptance criteria</strong> — The part of the risk
+criteria that says which levels of risk can be accepted, and by whom,
+without further treatment.</li>
+<li><strong>Risk assessment</strong> — The overall process of risk
+identification, risk analysis and risk evaluation.</li>
+<li><strong>Risk model</strong> — The set of risk factors an assessment
+uses, such as threat, vulnerability, likelihood and impact, and the
+rules for combining them.</li>
+<li><strong>Risk response</strong> — NIST's term for risk treatment: the
+action chosen to deal with a risk once it has been assessed.</li>
+<li><strong>Risk scenario</strong> — A sequence or combination of events
+leading from an initial cause to an unwanted consequence.</li>
+<li><strong>Threat event</strong> — An event or situation that has the
+potential to cause undesirable consequences or impact.</li>
+<li><strong>Threat source</strong> — The cause of a threat event: an
+adversary with intent and a method, or a situation such as an error, a
+failure or a natural event that could exploit a vulnerability.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>ISO/IEC 27005:2022 applies the ISO 31000 process to information
+security and supports ISO/IEC 27001; it has two decision points, a
+strategic and an operational cycle, and identifies risk owners during
+assessment.</li>
+<li>Risks can be identified event-based (from risk sources and
+scenarios) or asset-based (from an asset inventory); most organisations
+need both.</li>
+<li>NIST SP 800-30 Rev. 1 details the assessment step in four steps
+(prepare, conduct, communicate, maintain), with an explicit risk model,
+three tiers and three analysis approaches.</li>
+<li>The two methods agree on the essentials; they differ in scope,
+starting points and vocabulary (consequence and treatment versus impact
+and response).</li>
+<li><strong>Practical takeaway:</strong> before you rate anything, find
+out which method and which criteria your organisation uses, and do not
+mix scales from different methods in one register.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>ISO/IEC 27005:2022 <em>Information security, cybersecurity and
+privacy protection — Guidance on managing information security
+risks</em>, ISO/IEC: <a
+href="https://www.iso.org/standard/80585.html">https://www.iso.org/standard/80585.html</a></li>
+<li>ISO 31000:2018 <em>Risk management — Guidelines</em>, International
+Organization for Standardization (ISO): <a
+href="https://www.iso.org/standard/65694.html">https://www.iso.org/standard/65694.html</a></li>
+<li>NIST SP 800-30 Rev. 1 <em>Guide for Conducting Risk
+Assessments</em>, September 2012, National Institute of Standards and
+Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/30/r1/final">https://csrc.nist.gov/pubs/sp/800/30/r1/final</a></li>
+<li>NIST SP 800-39 <em>Managing Information Security Risk: Organization,
+Mission, and Information System View</em>, March 2011, National
+Institute of Standards and Technology: <a
+href="https://csrc.nist.gov/pubs/sp/800/39/final">https://csrc.nist.gov/pubs/sp/800/39/final</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S04-exercise.html">← Exercise 04 — Risk statements and appetite statements</a><a href="S05-L02.html">S05-L02 — Rating risk with a likelihood × impact matrix →</a></nav></main></body></html>

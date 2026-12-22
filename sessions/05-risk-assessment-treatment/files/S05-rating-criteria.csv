@@ -1,0 +1,24 @@
+section,code,label,definition
+Likelihood,1,Rare,Could happen only in exceptional circumstances; less than once in 10 years
+Likelihood,2,Unlikely,Could happen but not expected; once in 5 to 10 years
+Likelihood,3,Possible,Might well happen; once in 1 to 5 years
+Likelihood,4,Likely,Expected to happen; about once a year
+Likelihood,5,Almost certain,Expected to happen several times a year
+Impact,1,Minimal,"Financial: below AED 1 million | Customers: no noticeable effect | Regulatory and legal: no reportable matter | Operations: disruption under 1 hour, no customer effect"
+Impact,2,Minor,"Financial: AED 1-5 million | Customers: a few affected, put right quickly | Regulatory and legal: minor reportable matter, no regulatory action | Operations: a key service down for 1-4 hours"
+Impact,3,Moderate,"Financial: AED 5-25 million | Customers: hundreds affected, or local media coverage | Regulatory and legal: regulator asks for explanations or opens an inquiry | Operations: a key service down for 4-12 hours"
+Impact,4,Major,"Financial: AED 25-100 million | Customers: thousands affected, or national media coverage | Regulatory and legal: regulatory sanction or fine | Operations: a key service down for 12-48 hours"
+Impact,5,Severe,Financial: above AED 100 million | Customers: large-scale harm and sustained national coverage | Regulatory and legal: severe sanction or action affecting the licence | Operations: a key service down for more than 48 hours
+Impact rule,-,Highest area,Rate every impact area that applies and use the highest
+Level,1-4,Low,Score = likelihood x impact
+Level,5-9,Medium,Score = likelihood x impact
+Level,10-16,High,Score = likelihood x impact
+Level,20-25,Critical,Score = likelihood x impact
+Level rule,-,Severe override,An impact of 5 is never rated below High
+Appetite,Low,Within appetite,Risk owner may accept; review every year
+Appetite,Medium,Within appetite,Risk owner may accept with a recorded reason; review every six months
+Appetite,High,Outside appetite,"Treatment plan within 30 days; retention only by the Executive Committee for up to 12 months, reported to the board risk committee; review every quarter"
+Appetite,Critical,Outside appetite,Immediate treatment; report to the board risk committee at once; retention only by the board risk committee; review every month
+Appetite note,-,Customer data,The board has a low appetite for risks that could lead to customers' personal data being disclosed without authorisation
+Time frame,-,Likelihood period,Rate likelihood over the next 12 months
+Source,-,Course criteria,Illustrative criteria for the fictional Gulf Meridian Bank; not taken from any standard or regulator

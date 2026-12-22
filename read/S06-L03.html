@@ -1,0 +1,413 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S06-L03 — NIST CSF 2.0: functions, Profiles and Tiers | GRC 101</title><meta name="description" content="Session 06: Control Frameworks"><link rel="icon" href="../assets/icon.png"><link rel="stylesheet" href="../assets/read.css"></head><body><div class="bar"><div><a href="../index.html">GRC 101</a><a href="https://github.com/MuhammadEissa/eslabs-grc-101/blob/main/sessions/06-control-frameworks/S06-L03-nist-csf-2-0-functions-profiles-and-tiers.md">View on GitHub</a></div></div><main><p class="ses">Session 06: Control Frameworks</p><h1>S06-L03 — NIST CSF 2.0: functions, Profiles and Tiers</h1><h2 id="overview">Overview</h2>
+<p>The NIST Cybersecurity Framework (CSF) is the framework boards and
+regulators most often use as a common language for cybersecurity.
+Version 2.0 added a sixth function, Govern, which puts the board's and
+executives' responsibilities at the centre. This lesson explains how the
+CSF Core is built, what each function covers, and how Profiles and Tiers
+are used. These are the tools that turn the CSF from a list into a
+plan.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>GRC101-S06-O3</strong> Describe the NIST CSF 2.0 functions
+including Govern</li>
+<li><strong>GRC101-S06-O5</strong> Map controls across frameworks</li>
+</ul>
+<h2 id="1-what-the-csf-is-and-what-it-is-not">1. What the CSF is, and
+what it is not</h2>
+<p>The <strong>NIST Cybersecurity Framework (CSF) 2.0</strong> is a
+voluntary framework from the US National Institute of Standards and
+Technology (NIST), published on 26 February 2024 as CSWP 29. It
+describes cybersecurity outcomes, organised into six functions, that
+help any organisation understand, assess, prioritise and communicate its
+cybersecurity risks.</p>
+<p>Four features make it different from ISO/IEC 27001:</p>
+<ul>
+<li><strong>It describes outcomes, not controls.</strong> NIST is
+explicit: the outcomes "are not a checklist of actions to perform". A
+subcategory says <em>what</em> should be true ("Users, services, and
+hardware are authenticated"), not <em>how</em> to achieve it.</li>
+<li><strong>There is no certification.</strong> No one is "CSF
+certified". Organisations use the CSF to describe and improve their
+posture, and regulators sometimes use it to structure their
+expectations.</li>
+<li><strong>It is for any organisation.</strong> It is "designed to be
+used by organizations of all sizes and sectors", and it is not specific
+to any country. It "may be adopted voluntarily and through governmental
+policies and mandates".</li>
+<li><strong>It points to other standards.</strong> The CSF links to
+standards such as ISO/IEC 27001, NIST SP 800-53 and the CIS Controls
+through Informative References (section 5).</li>
+</ul>
+<h2 id="2-the-core-functions-categories-and-subcategories">2. The Core:
+functions, categories and subcategories</h2>
+<p>The <strong>CSF Core</strong> is the hierarchy of cybersecurity
+outcomes in NIST CSF 2.0: six functions, divided into categories and
+then subcategories. In CSF 2.0 that means:</p>
+<ul>
+<li>a <strong>CSF Function</strong>: one of the six highest-level
+groupings of cybersecurity outcomes in NIST CSF 2.0 (Govern, Identify,
+Protect, Detect, Respond and Recover);</li>
+<li>a <strong>CSF Category</strong>: a group of related cybersecurity
+outcomes that together make up a function, such as Policy (GV.PO) or
+Data Security (PR.DS); there are 22;</li>
+<li>a <strong>CSF Subcategory</strong>: a specific outcome of technical
+or management activity within a category, identified by a code such as
+PR.AA-05; there are 106.</li>
+</ul>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Function</th>
+<th>What it is about (NIST's wording, shortened)</th>
+<th>Categories</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Govern (GV)</strong></td>
+<td>Strategy, expectations and policy are "established, communicated,
+and monitored"</td>
+<td>Organizational Context (GV.OC), Risk Management Strategy (GV.RM),
+Roles, Responsibilities, and Authorities (GV.RR), Policy (GV.PO),
+Oversight (GV.OV), Cybersecurity Supply Chain Risk Management
+(GV.SC)</td>
+</tr>
+<tr class="even">
+<td><strong>Identify (ID)</strong></td>
+<td>"The organization's current cybersecurity risks are understood"</td>
+<td>Asset Management (ID.AM), Risk Assessment (ID.RA), Improvement
+(ID.IM)</td>
+</tr>
+<tr class="odd">
+<td><strong>Protect (PR)</strong></td>
+<td>"Safeguards to manage the organization's cybersecurity risks are
+used"</td>
+<td>Identity Management, Authentication, and Access Control (PR.AA),
+Awareness and Training (PR.AT), Data Security (PR.DS), Platform Security
+(PR.PS), Technology Infrastructure Resilience (PR.IR)</td>
+</tr>
+<tr class="even">
+<td><strong>Detect (DE)</strong></td>
+<td>"Possible cybersecurity attacks and compromises are found and
+analyzed"</td>
+<td>Continuous Monitoring (DE.CM), Adverse Event Analysis (DE.AE)</td>
+</tr>
+<tr class="odd">
+<td><strong>Respond (RS)</strong></td>
+<td>"Actions regarding a detected cybersecurity incident are taken"</td>
+<td>Incident Management (RS.MA), Incident Analysis (RS.AN), Incident
+Response Reporting and Communication (RS.CO), Incident Mitigation
+(RS.MI)</td>
+</tr>
+<tr class="even">
+<td><strong>Recover (RC)</strong></td>
+<td>"Assets and operations affected by a cybersecurity incident are
+restored"</td>
+<td>Incident Recovery Plan Execution (RC.RP), Incident Recovery
+Communication (RC.CO)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reading-a-subcategory-id">Reading a subcategory ID</h3>
+<p><code>PR.AA-05</code> reads as: function <strong>PR</strong>
+(Protect), category <strong>AA</strong> (Identity Management,
+Authentication, and Access Control), outcome <strong>05</strong>:
+"Access permissions, entitlements, and authorizations are defined in a
+policy, managed, enforced, and reviewed, and incorporate the principles
+of least privilege and separation of duties."</p>
+<p>Two practical warnings:</p>
+<ul>
+<li><strong>Gaps in the numbering are normal.</strong> For example, the
+published Core goes from ID.AM-05 to ID.AM-07, and Data Security jumps
+from PR.DS-02 to PR.DS-10. Never "fill in" a missing number; always copy
+IDs from the official Core.</li>
+<li><strong>CSF 1.1 IDs are different.</strong> Version 1.1 had five
+functions and categories such as PR.AC. If a document cites PR.AC-1, it
+is using the old version, and it needs re-mapping, just like
+2013-numbered ISO controls.</li>
+</ul>
+<h3 id="the-functions-work-together">The functions work together</h3>
+<p>NIST draws the functions as a wheel with Govern in the middle,
+because Govern "informs how an organization will implement the other
+five Functions". The functions are not steps in a sequence: "The
+Functions should be addressed concurrently." Govern, Identify, Protect
+and Detect run continuously; Respond and Recover must be ready at all
+times.</p>
+<p>The functions also echo the control types from Lesson S06-L01.
+Protect outcomes are mostly achieved by preventive controls, Detect by
+detective controls, and Respond and Recover by corrective and recovery
+controls. The echo is loose, though. A detective access review supports
+PR.AA-05, because the subcategory says permissions are "reviewed".</p>
+<h2 id="3-govern-what-changed-in-20">3. Govern: what changed in 2.0</h2>
+<p>Session 02 introduced Govern as the function under which an
+organisation's cybersecurity risk management strategy, expectations and
+policy are established, communicated and monitored. Version 2.0 gathered
+governance outcomes that were scattered in version 1.1, and added new
+ones, into one function. For a GRC professional, Govern is where most of
+your own work maps:</p>
+<ul>
+<li><strong>Organizational Context (GV.OC):</strong> mission,
+stakeholders, and "legal, regulatory, and contractual requirements"
+(GV.OC-03). This is the compliance obligations register from Session
+01.</li>
+<li><strong>Risk Management Strategy (GV.RM):</strong> objectives, risk
+appetite and tolerance statements (GV.RM-02), and a standard method for
+rating risks (GV.RM-06). Sessions 04 and 05 cover these.</li>
+<li><strong>Roles, Responsibilities, and Authorities (GV.RR):</strong>
+leadership accountability, defined roles and resources, and
+cybersecurity in human resources practices (GV.RR-04). These are the
+RACI and charter work from Session 02.</li>
+<li><strong>Policy (GV.PO):</strong> policy established, communicated,
+enforced, reviewed and updated. Session 03 covered this.</li>
+<li><strong>Oversight (GV.OV):</strong> results used to review and
+adjust the strategy. Session 10 covers board reporting.</li>
+<li><strong>Cybersecurity Supply Chain Risk Management (GV.SC):</strong>
+supplier programme, contract requirements (GV.SC-05), due diligence and
+monitoring. Session 08 covers third parties.</li>
+</ul>
+<h2 id="4-profiles-and-tiers-turning-the-core-into-a-plan">4. Profiles
+and Tiers: turning the Core into a plan</h2>
+<p>The Core is a menu. Profiles and Tiers are how an organisation
+decides what to order and how carefully to cook it.</p>
+<h3 id="profiles">Profiles</h3>
+<p>A <strong>CSF Organizational Profile</strong> describes an
+organisation's current and/or target cybersecurity posture in terms of
+the CSF Core outcomes. It has two parts, which Session 02
+introduced:</p>
+<ul>
+<li>the <strong>Current Profile (NIST CSF 2.0)</strong>: the
+cybersecurity outcomes an organisation is currently achieving, or
+attempting to achieve, and how far each is achieved;</li>
+<li>the <strong>Target Profile (NIST CSF 2.0)</strong>: the
+cybersecurity outcomes an organisation has selected and prioritised to
+achieve its risk management objectives, compared with the Current
+Profile to find gaps.</li>
+</ul>
+<p>NIST describes five steps: scope the Profile, gather information,
+create the Profile, analyse gaps and create an action plan, then
+implement the plan and update the Profile. Even the action plan connects
+to GRC artefacts: NIST's examples include a risk register.</p>
+<p>A <strong>CSF Community Profile</strong> is a baseline of CSF
+outcomes published for a sector, technology, threat type or other shared
+use case, which an organisation can use as the starting point for its
+own Target Profile.</p>
+<h3 id="tiers">Tiers</h3>
+<p>A <strong>CSF Tier</strong> is one of four levels that describe how
+rigorous an organisation's cybersecurity risk governance and management
+practices are: Partial (Tier 1), Risk Informed (Tier 2), Repeatable
+(Tier 3) and Adaptive (Tier 4).</p>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>In short (from NIST's notional illustration)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 Partial</td>
+<td>Strategy applied ad hoc; limited awareness of cybersecurity risk;
+unaware of supplier risks</td>
+</tr>
+<tr class="even">
+<td>2 Risk Informed</td>
+<td>Practices approved by management but not organisation-wide policy;
+awareness exists, approach not organisation-wide</td>
+</tr>
+<tr class="odd">
+<td>3 Repeatable</td>
+<td>Practices formally approved as policy and regularly updated;
+organisation-wide approach; consistent monitoring</td>
+</tr>
+<tr class="even">
+<td>4 Adaptive</td>
+<td>Organisation-wide approach that adapts from lessons learned and
+indicators; risk management part of the culture</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="profiles-versus-tiers-do-not-mix-them-up">Profiles versus Tiers:
+do not mix them up</h3>
+<div class="t"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Profiles</th>
+<th>Tiers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Question answered</td>
+<td><em>Which</em> outcomes do we achieve now, and which do we
+want?</td>
+<td><em>How rigorous</em> is our governance and management of
+cybersecurity risk?</td>
+</tr>
+<tr class="even">
+<td>Granularity</td>
+<td>Per subcategory (or category)</td>
+<td>Whole organisation, or a scoped part of it</td>
+</tr>
+<tr class="odd">
+<td>Output</td>
+<td>A gap list and an action plan</td>
+<td>A characterisation that sets the tone; can inform both Profiles</td>
+</tr>
+<tr class="even">
+<td>Common misuse</td>
+<td>Treating the Target Profile as "all 106 outcomes"</td>
+<td>Treating Tier 4 as a certificate or a target for everyone</td>
+</tr>
+</tbody>
+</table></div>
+<p>NIST says organisations "can choose to use the Tiers to inform its
+Current and Target Profiles", and that Tiers "should complement an
+organization's cybersecurity risk management methodology rather than
+replace it". Moving to a higher Tier is encouraged when risks or
+mandates are greater, or when a cost-benefit analysis supports it. Tier
+4 is not automatically the right target.</p>
+<h2 id="5-the-online-resources-where-mapping-starts">5. The online
+resources: where mapping starts</h2>
+<p>CSF 2.0 is supported by online resources that NIST updates more often
+than the framework itself:</p>
+<ul>
+<li><strong>Informative Reference (NIST CSF)</strong>: a mapping that
+shows a relationship between a CSF Core outcome and an existing
+standard, guideline, regulation or other content, such as a CIS
+Safeguard or an ISO/IEC 27001 Annex A control. Informative References
+can be produced by NIST or by other organisations, and NIST hosts them
+through its Online Informative References (OLIR) programme. The current
+list includes references for ISO/IEC 27001:2022 and CIS Controls
+v8.1.</li>
+<li><strong>Implementation Examples:</strong> short, action-oriented
+examples of how an outcome might be achieved; they are notional, not a
+required baseline.</li>
+<li><strong>Quick-Start Guides:</strong> short guides for specific
+audiences and topics.</li>
+<li>The <strong>CSF 2.0 Reference Tool</strong> lets you browse the Core
+with these resources and export them.</li>
+</ul>
+<p>Lesson S06-L05 uses Informative References as the starting point for
+mapping, and explains why you still need judgement.</p>
+<h2 id="gcc-case">GCC case</h2>
+<p>Gulf Meridian Bank's CISO presents to the board risk committee. Her
+slides say:</p>
+<ul>
+<li>"We are a Tier 3 bank and will be Tier 4 by next year."</li>
+<li>"Our Target Profile is all 106 CSF subcategories at full
+achievement."</li>
+<li>"Govern is the risk team's job, so the security programme covers
+Identify to Recover."</li>
+</ul>
+<p>A committee member, who chairs another bank's audit committee, asks
+three questions:</p>
+<ol type="1">
+<li>What does a Tier describe, and why might Tier 4 not be the right
+target for every part of the bank?</li>
+<li>What is wrong with a Target Profile of "all 106 subcategories at
+full achievement"? How should the bank build its Target Profile
+instead?</li>
+<li>Why is it a mistake to treat Govern as someone else's job? Give two
+Govern outcomes the CISO's team is likely to own or support.</li>
+</ol>
+<h2 id="knowledge-check">Knowledge check</h2>
+<ol type="1">
+<li>Name the six CSF 2.0 functions and the one added in version
+2.0.</li>
+</ol>
+<p>Answer: Govern, Identify, Protect, Detect, Respond and Recover.
+Govern was added in CSF 2.0.</p>
+<ol start="2" type="1">
+<li>In which function and category is GV.SC-05, and what does it
+concern?</li>
+</ol>
+<p>Answer: The Govern function, Cybersecurity Supply Chain Risk
+Management category (GV.SC). GV.SC-05 is about establishing,
+prioritising and integrating requirements to address cybersecurity risks
+in supply chains into contracts and other agreements with suppliers.</p>
+<ol start="3" type="1">
+<li>A consultant tells your bank, "Your Current Profile is Tier 2." What
+is confused in this sentence?</li>
+</ol>
+<p>Answer: Profiles and Tiers are different things. A Current Profile
+lists which CSF outcomes the bank achieves and how far. A Tier describes
+how rigorous its overall risk governance and management practices are.
+Tiers can inform Profiles, but a Profile is not "a Tier".</p>
+<h2 id="key-terms">Key terms</h2>
+<ul>
+<li><strong>CSF Category</strong> — A group of related cybersecurity
+outcomes that together make up a NIST CSF 2.0 function, such as Policy
+(GV.PO) or Data Security (PR.DS); CSF 2.0 has 22.</li>
+<li><strong>CSF Community Profile</strong> — A baseline of CSF outcomes
+published for a sector, technology, threat type or other shared use
+case, which an organisation can use as the starting point for its own
+Target Profile.</li>
+<li><strong>CSF Core</strong> — The hierarchy of cybersecurity outcomes
+in NIST CSF 2.0: six functions, divided into categories and then
+subcategories.</li>
+<li><strong>CSF Function</strong> — One of the six highest-level
+groupings of cybersecurity outcomes in NIST CSF 2.0: Govern, Identify,
+Protect, Detect, Respond and Recover.</li>
+<li><strong>CSF Organizational Profile</strong> — A description of an
+organisation's current and/or target cybersecurity posture in terms of
+the CSF Core outcomes.</li>
+<li><strong>CSF Subcategory</strong> — A specific outcome of technical
+or management activity within a NIST CSF 2.0 category, identified by a
+code such as PR.AA-05; CSF 2.0 has 106.</li>
+<li><strong>CSF Tier</strong> — One of four levels that describe how
+rigorous an organisation's cybersecurity risk governance and management
+practices are: Partial (Tier 1), Risk Informed (Tier 2), Repeatable
+(Tier 3) and Adaptive (Tier 4).</li>
+<li><strong>Current Profile (NIST CSF 2.0)</strong> — The cybersecurity
+outcomes an organisation is currently achieving, or attempting to
+achieve, and how far each is achieved.</li>
+<li><strong>Govern function (NIST CSF 2.0)</strong> — The CSF 2.0
+function under which the organisation's cybersecurity risk management
+strategy, expectations and policy are established, communicated and
+monitored.</li>
+<li><strong>Informative Reference (NIST CSF)</strong> — A mapping that
+shows a relationship between a CSF Core outcome and an existing
+standard, guideline, regulation or other content, such as a CIS
+Safeguard or an ISO/IEC 27001 Annex A control.</li>
+<li><strong>NIST Cybersecurity Framework (CSF) 2.0</strong> — A
+voluntary framework from the US National Institute of Standards and
+Technology, published in February 2024, that describes cybersecurity
+outcomes in six functions to help organisations understand, assess,
+prioritise and communicate cybersecurity risk.</li>
+<li><strong>Target Profile (NIST CSF 2.0)</strong> — The cybersecurity
+outcomes an organisation has selected and prioritised to achieve its
+risk management objectives; compared with the Current Profile to find
+gaps.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>NIST CSF 2.0 (CSWP 29, February 2024) describes outcomes, not
+controls: 6 functions, 22 categories and 106 subcategories. There is no
+certification.</li>
+<li>Govern (GV) is new in 2.0 and sits at the centre: context, risk
+strategy, roles, policy, oversight and supply chain. Most GRC work maps
+here.</li>
+<li>Profiles say <em>which</em> outcomes you achieve now and want to
+achieve; Tiers say <em>how rigorous</em> your risk governance and
+management are. Do not mix them.</li>
+<li>Informative References map CSF outcomes to other standards,
+including ISO/IEC 27001:2022 and CIS Controls v8.1.</li>
+<li><strong>Practical takeaway:</strong> always cite subcategory IDs
+copied from the official CSF 2.0 Core, with their text. Many errors come
+from CSF 1.1 IDs or invented numbers.</li>
+</ul>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST CSWP 29, <em>The NIST Cybersecurity Framework (CSF) 2.0</em>,
+26 February 2024, NIST: <a
+href="https://doi.org/10.6028/NIST.CSWP.29">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+<li>NIST, CSF 2.0 Informative References: <a
+href="https://www.nist.gov/cyberframework/csf-20-informative-references">https://www.nist.gov/cyberframework/csf-20-informative-references</a></li>
+<li>NIST, CSF 2.0 Reference Tool: <a
+href="https://csrc.nist.gov/projects/cybersecurity-framework/filters">https://csrc.nist.gov/projects/cybersecurity-framework/filters</a></li>
+<li>NIST, National Online Informative References (OLIR) Program,
+Informative Reference Catalog: <a
+href="https://csrc.nist.gov/projects/olir/informative-reference-catalog">https://csrc.nist.gov/projects/olir/informative-reference-catalog</a></li>
+</ul>
+<nav class="pn" aria-label="Lessons"><a href="S06-L02.html">← S06-L02 — ISO/IEC 27001:2022 Annex A and ISO/IEC 27002</a><a href="S06-L04.html">S06-L04 — CIS Controls v8.1 and Implementation Groups →</a></nav></main></body></html>
