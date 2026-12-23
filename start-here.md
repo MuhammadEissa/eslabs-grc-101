@@ -22,7 +22,7 @@ The course has 12 modules, shown in this order:
     - **The practical** where you submit your work: **Exercise NN deliverable**, **Lab NN deliverable** or **Capstone deliverable**.
 - **Final exam** — the rules for the final exam and its two parts.
 
-Work through the modules in this order, at your own pace.
+All the modules are open from the day you are enrolled. Work through the sessions in order, at your own pace: each one uses the work of the sessions before it.
 
 | Session | Title | Practice |
 | --- | --- | --- |
@@ -68,12 +68,12 @@ Videos are being added lesson by lesson. Until a lesson's video is ready, the le
 ### Exercises, labs and practicals
 
 - Each session has a practice activity: an **exercise** (about an hour of work on your own) or, in Sessions 03, 05, 06 and 09, a **lab**, where you build a real GRC artefact such as a policy, a risk register, a control mapping or a set of audit findings. Do it when you have finished the session's lessons.
-- The CSV and TXT files you need are attached to the exercise or lab lesson. Open CSV files in a spreadsheet and TXT files in any text editor.
+- The CSV and TXT files you need are attached to the exercise or lab lesson. Open CSV files in a spreadsheet and TXT files in any text editor. The lessons, the files and the student handbook are also on GitHub: [github.com/MuhammadEissa/eslabs-grc-101](https://github.com/MuhammadEissa/eslabs-grc-101).
 - Submit your work in the session's practical. Practical submissions are text: paste your answers into the practical, following its template. Your instructor marks it out of 100 against the rubric shown on the practical page and gives you written feedback. The pass mark is 70.
 
 ### The capstone
 
-In Session 10 you build a GRC programme pack for a fictional GCC organisation, using a skill from every session: governance, policy, risk, controls, compliance, third parties, audit, indicators, maturity and a one-page board report. You do it on your own, at your own pace. Allow about 8 hours. There is no fixed deadline. It is marked out of 100 against its rubric, and the pass mark is 70.
+In Session 10 you build a GRC programme pack for a fictional GCC organisation, using a skill from every session: governance, policy, risk, controls, compliance, third parties, audit, indicators, maturity and a one-page board report. You do it on your own, at your own pace. Allow about 8 hours. There is no fixed deadline; two weeks is a sensible target. It is marked out of 100 against its rubric, and the pass mark is 70.
 
 ### The final exam
 
