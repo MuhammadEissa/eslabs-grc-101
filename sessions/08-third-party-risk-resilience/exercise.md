@@ -8,7 +8,7 @@ By the end of this exercise you will be able to:
 - **GRC101-S08-O4** Conduct a simple BIA and set RTO and RPO.
 - **GRC101-S08-O5** Identify concentration and fourth-party risk.
 
-Time: about 50 minutes in class (40 minutes of work and 10 minutes of discussion), or about 1 hour on your own.
+Time: about 1 hour.
 
 ## Scenario
 

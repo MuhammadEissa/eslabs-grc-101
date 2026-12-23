@@ -8,7 +8,7 @@ By the end of this lab you will be able to:
 - **GRC101-S06-O6** Correct and write Statement of Applicability entries with specific, factual and traceable justifications.
 - **GRC101-S06-O1** Classify each control by type and category before you map it.
 
-Time: about 1.5 hours. In class you have 70 minutes (Part A 40, Part B 20, Part C 5, peer review 5); finish any remaining rows after class.
+Time: about 1.5 hours. Allow about 40 minutes for Part A, 20 for Part B, 5 for Part C and 5 for the second look, and the rest to finish any remaining rows.
 
 ## Scenario
 
@@ -65,7 +65,7 @@ You are a GRC analyst in the second line. Your first task is to map eight contro
 
 ## Instructions
 
-### Part A: map the controls (about 40 minutes in class)
+### Part A: map the controls (about 40 minutes)
 
 1. Download `S06-control-mapping-template.csv` and `S06-framework-extract.txt` from this lesson's resources. The extract lists the Annex A control titles, CSF 2.0 subcategories and CIS v8.1 Safeguards you may choose from, including some that do not fit. Use only IDs from the extract or from the official sources in the references.
 2. For each of the eight controls, record its primary **type** and **category** (Lesson S06-L01).
@@ -88,9 +88,9 @@ Write a short note to the Head of GRC (60–120 words) that names:
 - the mapping you rated **partial** that worries you most, and what extra control or evidence would make coverage full;
 - one thing the bank must do before telling the regulator that its controls "meet" any framework.
 
-### Peer review (in class, about 5 minutes)
+### Second look (about 5 minutes)
 
-Swap your Part B entries with a neighbour. Each of you marks one justification that is vague, untrue or untraceable, and suggests a rewrite.
+Take a break, then read your Part B entries as if someone else wrote them. Mark one justification that is vague, untrue or untraceable, and rewrite it.
 
 ## Deliverable checklist
 

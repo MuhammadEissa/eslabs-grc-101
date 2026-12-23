@@ -8,7 +8,7 @@ By the end of this exercise you will be able to:
 - **GRC101-S02-O2** Place board and management committees correctly in a security decision, using a delegation of authority.
 - **GRC101-S02-O1** Justify which steps of the decision are governance and which are management.
 
-Time: about 55 minutes in class (45 minutes of work and 10 minutes of discussion), or about 1 hour on your own.
+Time: about 1 hour.
 
 ## Scenario
 
@@ -48,7 +48,7 @@ The CRO asks you, a GRC analyst in the CISO's team, to prepare the RACI chart fo
 7. Answer the five discussion questions below.
 8. Copy the template from this session's practical ("Exercise 02 deliverable"), fill it in and submit it.
 
-If you work in a pair or a small group, agree a group chart but write your own check results and discussion answers.
+Write your own chart, check results and discussion answers.
 
 ### Worksheet
 
