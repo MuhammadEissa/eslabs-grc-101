@@ -9,7 +9,7 @@ By the end of this lab you will be able to:
 - **GRC101-S09-O5** Write three audit findings with condition, criteria, cause, effect and recommendation, plus a significance rating and a proposed management action.
 - **GRC101-S09-O3** Keep design testing and operating-effectiveness testing separate in your plan.
 
-Time: about 1.5 hours. In class you have 70 minutes (Part A 15, Part B 15, Part C 35, peer review 5); finish your findings after class.
+Time: about 1.5 hours. Allow about 15 minutes for Part A, 15 for Part B, 35 for Part C and 5 for the second look, and the rest to finish your findings.
 
 ## Scenario
 
@@ -39,7 +39,7 @@ The evidence pack (`S09-evidence-pack.txt`) has three sections:
 
 ## Instructions
 
-### Part A: plan the tests (about 15 minutes in class)
+### Part A: plan the tests (about 15 minutes)
 
 1. Download `S09-evidence-pack.txt`, `S09-control-test-worksheet.csv` and `S09-finding-template.txt` from this lesson's resources.
 2. Read **Sections 1 and 2 only**. Do not read Section 3 yet: an auditor plans the test before seeing the results.
@@ -62,9 +62,9 @@ The evidence pack (`S09-evidence-pack.txt`) has three sections:
 3. Use only facts from the evidence pack. State numbers, dates, the period and the sample. Cite criteria by document, version and section. Link the effect to the risk register IDs in Section 1. Make each recommendation address the root cause.
 4. Keep each finding to about 150–250 words.
 
-### Peer review (in class, about 5 minutes)
+### Second look (about 5 minutes)
 
-Swap one finding with a neighbour. Each of you marks the weakest element (often the cause or the recommendation) and suggests a rewrite in one sentence.
+Take a break, then read one finding as if someone else wrote it. Mark the weakest element (often the cause or the recommendation) and rewrite it in one sentence.
 
 ## Deliverable checklist
 

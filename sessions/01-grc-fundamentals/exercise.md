@@ -7,7 +7,7 @@ By the end of this exercise you will be able to:
 - **GRC101-S01-O4** Classify everyday GRC tasks by the line that owns them.
 - **GRC101-S01-O2** Explain your classification using the roles of the IIA Three Lines Model (2026): board, management (first line), second-line roles, internal audit function and other providers of assurance or advice.
 
-Time: about 50 minutes in class (40 minutes of work and 10 minutes of discussion), or about 1 hour on your own.
+Time: about 1 hour.
 
 ## Scenario
 
@@ -31,7 +31,7 @@ You are the GRC analyst preparing the answer.
 7. Answer the four discussion questions below.
 8. Copy the worksheet from this session's practical ("Exercise 01 deliverable"), fill it in and submit it.
 
-If you work in a pair or a small group, agree a group answer for each card but write your own justifications.
+Write your own justification for each card.
 
 ### Worksheet
 

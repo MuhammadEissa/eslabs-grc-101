@@ -13,7 +13,7 @@ It also reuses the practical skills from earlier sessions: a policy and an excep
 
 The capstone is required for the course certificate. It is marked out of 100, and the pass mark is 70.
 
-Time: about 80 minutes of guided work in Session 10, then about 8 hours on your own. Submit by the date your instructor gives you.
+Time: about 8 hours, on your own and at your own pace. There is no fixed deadline.
 
 ## Scenario
 
@@ -91,14 +91,12 @@ Using `S10-board-report-template.txt`, write ANDC's Q3 2026 report to the ARC, i
 1. Using `S10-traceability-template.csv`, show three traceability chains through your pack, from an obligation or objective to the board report. At least one chain must pass through your audit finding.
 2. Write an integration note (150–250 words) for the Head of GRC: the three priorities for ANDC's GRC programme in 2027, why, and one entry each for ANDC's GRC calendar with an owner and evidence output.
 
-### In class (about 80 minutes)
-
-Your instructor runs a guided start to the capstone:
+### How to start (about 80 minutes of the total)
 
 1. **Briefing (10 minutes).** Walk through the fact pack and the deliverable checklist.
-2. **Build the spine (30 minutes, in teams of three).** Agree five risk statements, the critical suppliers and three traceability chains. Each learner then writes their own pack; the spine is only a starting point.
-3. **Indicators and board report draft (25 minutes, individually).** Draft four of your eight indicators and the overall position and decisions requested blocks of the board report.
-4. **Peer review (15 minutes, in pairs).** Swap board report drafts. Apply the "first five lines" test from Lesson S10-L03 and the LIMIT tests from Lesson S10-L02 to two of your partner's indicators.
+2. **Build the spine (30 minutes).** Draft five risk statements, the critical suppliers and three traceability chains. The spine is only a starting point: you refine it as you write the pack.
+3. **Indicators and board report draft (25 minutes).** Draft four of your eight indicators and the overall position and decisions requested blocks of the board report.
+4. **Second look (15 minutes).** Take a break, then read your board report draft as if you sat on the board. Apply the "first five lines" test from Lesson S10-L03 and the LIMIT tests from Lesson S10-L02 to two of your indicators.
 
 ## Deliverable checklist
 

@@ -9,7 +9,7 @@ By the end of this lab you will be able to:
 - **GRC101-S05-O4** Choose and justify a treatment option for each risk, and plan the treatment of every risk outside appetite.
 - **GRC101-S05-O5** Define key risk indicators, with thresholds, for the top risks.
 
-Time: about 1.5 hours. In class you have 70 minutes (Part A 10, Part B 20, Part C 20, Part D 10, Part E 5, peer check 5); finish any remaining entries after class.
+Time: about 1.5 hours. Allow about 10 minutes for Part A, 20 for Part B, 20 for Part C, 10 for Part D, 5 for Part E and 5 for the second look, and the rest to finish any remaining entries.
 
 ## Scenario
 
@@ -62,9 +62,9 @@ For the **three highest-rated residual risks that you are not avoiding**, define
 
 Write a short cover note of no more than 150 words for the CRO: the top three risks by residual level, any risk where the current register is wrong (look carefully at SC05), the decisions the committee must take (acceptances it must approve, risks to avoid), and one KRI the committee should watch.
 
-### Peer check (in class, about 5 minutes)
+### Second look (about 5 minutes)
 
-Swap registers with a neighbour. Pick two risks and check: is the statement well formed, is the owner right, does the residual rating count only operating controls, and does the justification say why not the alternatives? Note one improvement for each other.
+Take a break, then read your register as if someone else wrote it. Pick two risks and check: is the statement well formed, is the owner right, does the residual rating count only operating controls, and does the justification say why not the alternatives? Make one improvement to each.
 
 ## Deliverable checklist
 

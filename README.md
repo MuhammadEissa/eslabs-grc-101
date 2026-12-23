@@ -4,6 +4,8 @@ Learn the core jobs of a GRC function by doing them: write policy, treat risk, m
 
 **[Open the course page](https://muhammadeissa.github.io/eslabs-grc-101/)** · **[Student handbook (PDF)](handbook/GRC101-Student-Handbook.pdf)** · **[Course on ESLabs Academy](https://eslabs.academy/courses/grc-101)**
 
+> **Format:** This course is on demand and self-paced: text lessons and practice, with videos being added. There are no live classes and no fixed dates.
+
 ## Sessions
 
 | | Session | Practice |

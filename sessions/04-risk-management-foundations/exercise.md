@@ -8,7 +8,7 @@ By the end of this exercise you will be able to:
 - **GRC101-S04-O2** Name a suitable risk owner for each risk, using the definition of risk owner.
 - **GRC101-S04-O3** Distinguish risk appetite, tolerance and capacity in real appetite documents.
 
-Time: about 50 minutes in class (40 minutes of work and 10 minutes of discussion), or about 1 hour on your own.
+Time: about 1 hour.
 
 ## Scenario
 

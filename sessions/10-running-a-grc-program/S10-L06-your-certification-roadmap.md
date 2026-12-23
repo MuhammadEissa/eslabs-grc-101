@@ -115,7 +115,7 @@ An example for a SOC analyst with two years' experience who wants to move into I
 
 ## GCC case
 
-Three learners from the same cohort ask for advice:
+Three learners on the same course ask for advice:
 
 - **Fatima** is an internal auditor at Gulf Meridian Bank with four years' financial audit experience and no IT audit experience. She wants to move into IT audit.
 - **Omar** is a system administrator at EDSA with three years' experience. His department is starting an ISO/IEC 27001 programme and he has been asked to help.

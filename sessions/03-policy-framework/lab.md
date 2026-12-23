@@ -8,7 +8,7 @@ By the end of this lab you will be able to:
 - **GRC101-S03-O3** Apply the exception process to a real request, deciding on risk acceptance and expiry.
 - **GRC101-S03-O5** Use the ten-point review checklist to find and fix common policy-writing mistakes in your own draft.
 
-Time: about 1.5 hours. In class you have 70 minutes (Part A 50, Part B 10, Part C 5, peer review 5); finish any remaining sections after class.
+Time: about 1.5 hours. Allow about 50 minutes for Part A, 10 for Part B, 5 for Part C and 5 for the second look, and the rest to finish any remaining sections.
 
 ## Scenario
 
@@ -42,7 +42,7 @@ Al Noor Health runs an ISMS aligned with ISO/IEC 27001:2022 and must meet the De
 
 ## Instructions
 
-### Part A: write the AUP (about 50 minutes in class)
+### Part A: write the AUP (about 50 minutes)
 
 1. Download `S03-aup-template.txt` from this lesson's resources. It contains the 13 sections from Lesson S03-L04 (0–12), each with guidance prompts.
 2. Complete every section for Al Noor Health. Replace each prompt with your own text; delete the prompts when you finish.
@@ -63,9 +63,9 @@ Decide whether to recommend approval, rejection, or approval with conditions. Co
 
 Run the ten-point review checklist from Lesson S03-L05 on your AUP. For each check, write "Met" or "Fixed", and for each "Fixed" write one line on what you changed.
 
-### Peer review (in class, about 5 minutes)
+### Second look (about 5 minutes)
 
-Swap your section 5 with a neighbour. Each of you marks one rule that is vague, untestable or at the wrong level, and suggests a rewrite.
+Take a break, then read your section 5 as if someone else wrote it. Mark one rule that is vague, untestable or at the wrong level, and rewrite it.
 
 ## Deliverable checklist
 

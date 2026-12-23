@@ -8,7 +8,7 @@ By the end of this exercise you will be able to:
 - **GRC101-S07-O5** Distinguish a legal obligation from a voluntary framework, and record how each instrument binds the organisation.
 - **GRC101-S07-O3** Identify which GCC sector rules apply to a health sector organisation, and why.
 
-Time: about 45 minutes in class (35 minutes of work and 10 minutes of discussion), or about 1 hour on your own.
+Time: about 1 hour.
 
 ## Scenario
 
