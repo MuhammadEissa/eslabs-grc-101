@@ -43,7 +43,7 @@ Each lesson is 25–40 minutes of reading and follows the same pattern: an overv
 
 Each lesson ends with two or three **knowledge check** questions with the answers underneath. They are not graded. Try each one before reading the answer.
 
-Videos are being added lesson by lesson. Until a lesson's video is ready, the lesson shows that video is coming soon; the text lesson covers everything the video will.
+Each of the 52 teaching lessons (S01-L01 to S10-L06) has a video. The first six videos (Session 01 and the first lesson of Session 02) have no captions or transcript yet, so read the text for those lessons. The other 46 are AI-narrated, with captions and a transcript. The exercises, labs, capstone and exam have no video. You can study from the text, the videos or both.
 
 ## Fictional organisations and the law
 

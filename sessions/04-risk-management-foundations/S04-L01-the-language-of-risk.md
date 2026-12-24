@@ -49,14 +49,14 @@ This chain is the backbone of a well-formed risk statement, which Lesson S04-L05
 
 All three are legitimate. What is not legitimate is a scale nobody has defined. If "likely" means "this year" to one assessor and "this decade" to another, the ratings cannot be compared.
 
-The **level of risk** is the significance of a risk, expressed as the combination of its consequences and their likelihood. A rare event with a catastrophic consequence and a frequent event with a minor consequence can end up at similar levels, which is why both dimensions are rated separately before they are combined. Session 05 teaches how to build and use a likelihood × impact matrix; for now, remember that a risk rating is always two judgements, not one.
+The **level of risk** is the significance of a risk, expressed as the combination of its consequences and their likelihood. A rare event with a catastrophic consequence and a frequent event with a minor consequence can end up at similar levels, which is why both dimensions are rated separately before they are combined. Session 05 teaches how to build and use a likelihood × impact matrix; for now, remember that a risk rating is always two judgements, not one. Each organisation defines its own scale, so the same word can cover different periods: Gulf Meridian Bank's scale in Session 05 uses "once in 1 to 5 years" for Possible.
 
 | Word | Question it answers | Example |
 |---|---|---|
 | Risk source | What could cause it? | Phishing emails aimed at clinic staff |
 | Event | What could happen? | A clinician's account is taken over |
 | Consequence (impact) | What would that do to our objectives? | Patient records altered; treatment delayed |
-| Likelihood | How likely is the event with that consequence? | Possible: once in two to five years |
+| Likelihood | How likely is the event with that consequence? | Possible: once in two to five years on this clinic's scale |
 | Level of risk | How significant is it overall? | High |
 
 ## 4. Inherent, residual and target risk

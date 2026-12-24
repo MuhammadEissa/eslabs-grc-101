@@ -24,15 +24,16 @@ Gulf Meridian Bank is the fictional UAE bank you met in Session 01. Its structur
 
 **The decision.** The Head of Digital Banking sponsors a project to move the bank's customer analytics platform to a cloud provider's analytics service. The bank's cryptography standard requires customer data in the cloud to be encrypted with keys that the bank manages in its own key management system. The provider's analytics service will support bank-managed keys only in a later release. Until then it can use only keys managed by the provider.
 
-The Head of Digital Banking is the risk owner. She asks for a **six-month exception** to the cryptography standard so that the project can go live on time. She proposes compensating controls: extra monitoring of the provider's key access logs by the SOC, and a contract clause requiring the provider to support bank-managed keys within six months. After compensating controls, the information security risk team expects to rate the residual risk **High, within the board's risk appetite**.
+The Head of Digital Banking is the risk owner. She asks for a **three-month exception** to the cryptography standard so that the project can go live on time. She proposes compensating controls: extra monitoring of the provider's key access logs by the SOC, and a contract clause requiring the provider to support bank-managed keys within three months. After compensating controls, the information security risk team expects to rate the residual risk **High, within the board's risk appetite**.
 
 **The bank's delegation of authority** (extract, fictional):
 
 | Decision | Approved by |
 |---|---|
-| Exception to a security standard, residual risk Low or Medium, up to 12 months | The business head who owns the risk, after CISO review |
-| Exception to a security standard, residual risk High, up to 6 months | Executive risk committee |
-| Any exception or risk acceptance outside the board's risk appetite, or longer than the limits above | Board risk committee |
+| Exception to a security standard, residual risk Low, up to 12 months | The business head who owns the risk, after CISO review |
+| Exception to a security standard, residual risk Medium, up to 6 months | The business head who owns the risk, after CISO review |
+| Exception to a security standard, residual risk High, up to 3 months | Executive risk committee |
+| Any exception longer than the limits above, and any exception or risk acceptance outside the board's risk appetite | Board risk committee |
 | Material risk exceptions | Reported to the board risk committee quarterly by the CRO |
 
 The CRO asks you, a GRC analyst in the CISO's team, to prepare the RACI chart for this decision so that it can be attached to the bank's security governance charter as the model for future cloud exceptions.
@@ -62,7 +63,7 @@ Roles: BRC = Board risk committee; AC = Audit committee; ERC = Executive risk co
 | A04 | Check the regulatory and contractual obligations affected | | | | | | | | | | |
 | A05 | Confirm that the compensating controls can be operated | | | | | | | | | | |
 | A06 | Recommend approval or rejection to the decision body | | | | | | | | | | |
-| A07 | Approve or reject the six-month exception | | | | | | | | | | |
+| A07 | Approve or reject the three-month exception | | | | | | | | | | |
 | A08 | Record the exception in the exception register and the risk register | | | | | | | | | | |
 | A09 | Implement and operate the compensating controls | | | | | | | | | | |
 | A10 | Monitor the exception's conditions and expiry date; report status monthly | | | | | | | | | | |

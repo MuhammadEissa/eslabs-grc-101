@@ -69,8 +69,9 @@ A simplified example from Gulf Meridian Bank:
 |---|---|
 | Information security policy and risk appetite | Board, on the risk committee's recommendation |
 | Security standards (for example the cloud security standard) | CISO, after the information security steering committee has reviewed them |
-| Acceptance of a Medium residual risk, up to 12 months | The business head who owns the risk |
-| Acceptance of a High residual risk, up to 6 months | Executive risk committee |
+| Policy exception with a Low residual risk, up to 12 months | The business head who owns the risk |
+| Policy exception with a Medium residual risk, up to 6 months | The business head who owns the risk |
+| Policy exception with a High residual risk, up to 3 months | Executive risk committee |
 | Any risk outside the board's risk appetite | Board risk committee only |
 
 The thresholds above are the course's fictional example. Each organisation sets its own.

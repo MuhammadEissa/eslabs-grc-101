@@ -31,13 +31,13 @@ NIST IR 8286r1 contrasts audit-based checks, which look backward, with KRIs that
 
 | Risk at Gulf Meridian Bank | Lagging indicator | Leading indicator |
 |---|---|---|
-| Ransomware on core systems | Number of ransomware incidents this year | Share of critical vulnerabilities on internet-facing systems unpatched after 14 days |
-| Account takeover in mobile banking | Fraud losses from account takeover this quarter | Account takeover cases per 10,000 active users, by week |
-| Privileged access misuse | Incidents involving administrator accounts | Leavers' accounts still active more than one working day after departure |
+| Lost laptop exposes customer data | Lost laptops that led to a data disclosure this year | Share of laptops without full-disk encryption |
+| Online banking stops because a certificate expires | Outages caused by expired certificates this year | Certificates that expire within 30 days and have no renewal booked |
+| Payments to fake suppliers | Losses from fake invoices this quarter | Changes to supplier bank details made without phoning the supplier to confirm, by week |
 
 Lagging indicators still have a place: they show whether the leading ones are working. But a set of KRIs made only of lagging indicators tells the board about losses after they have happened.
 
-Notice the first leading indicator. In Session 04's exercise, Gulf Meridian Bank's metrics pack said that if more than 5% of critical vulnerabilities on internet-facing systems remain unpatched after 14 days, the CISO escalates to the risk committee. That is a KRI with a threshold taken straight from a tolerance.
+Notice that each leading indicator measures a weakness that somebody can still fix: an unencrypted laptop, a renewal nobody has booked, a check that was skipped. To turn one into a KRI, you add thresholds, an owner and an action, as the next section shows.
 
 ## 3. Designing a KRI in six steps
 
@@ -71,7 +71,7 @@ Take the contact-centre risk rated in Lesson S05-L02: agents can open any custom
 | No threshold | A trend chart with no limits | Set green, amber and red from the tolerance |
 | No action | Red for six months, nothing happens | Write down who does what at amber and at red |
 | Too many | 80 KRIs reported to the board | Keep a few per top risk; report only the top risks' KRIs upwards |
-| Easy to game | "Percentage of patches applied" when easy patches are applied first | Measure what matters: critical vulnerabilities on exposed systems, by age |
+| Easy to game | "Percentage of patches applied" when easy patches are applied first | Measure what matters: how long the most serious weaknesses stay open |
 | Unreliable data | Numbers typed in from memory each month | Use system-generated data; check it periodically |
 
 ## 4. The risk register, field by field
