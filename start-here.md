@@ -99,6 +99,6 @@ The practicals also give you feedback and practice before the capstone, which dr
 
 ## Getting help
 
-- **On a lesson or an exercise.** Ask in the discussion area of a lesson, or use the contact details you received when your enrolment was approved. Say which session, lesson and question you are asking about.
+- **On a lesson or an exercise.** Ask under **Lesson questions** on a lesson, or use **Message your instructor** at the top of the classroom page. Say which session, lesson and question you are asking about.
 - **On your practicals.** Read the written feedback against the rubric lines. If something is unclear, ask your instructor.
 - **On certifications.** Lesson S10-L06 covers CISA, CRISC, CGRC and the ISO/IEC 27001 Lead Implementer and Lead Auditor. Always confirm current rules on the issuer's website.
