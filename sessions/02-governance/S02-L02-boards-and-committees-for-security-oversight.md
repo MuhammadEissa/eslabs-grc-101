@@ -49,7 +49,7 @@ A **management committee** is a committee of executives and managers, not board 
 | Management committee | Typical chair | Typical security role |
 |---|---|---|
 | **Executive committee** | Chief executive | Approves management-level security decisions above individual executives' authority; agrees the security budget proposal before it goes to the board |
-| **Executive (or management) risk committee** | Chief executive or CRO | Reviews risks across the organisation; approves risk acceptances above business heads' authority; prepares reports for the board risk committee |
+| **Executive (or management) risk committee** | Chief executive or CRO | Reviews risks across the organisation; approves risk acceptances above business heads' authority, within the board's risk appetite; prepares reports for the board risk committee |
 | **Information security steering committee** | CRO, CIO, COO or a senior business executive | Coordinates security priorities across business and IT; resolves conflicts; tracks the security programme; recommends decisions upwards |
 | **IT or technology steering committee** | CIO or COO | Prioritises IT projects; makes sure security requirements are built into them |
 
@@ -75,6 +75,8 @@ A simplified example from Gulf Meridian Bank:
 | Any risk outside the board's risk appetite | Board risk committee only |
 
 The thresholds above are the course's fictional example. Each organisation sets its own.
+
+**Video correction:** The video for this lesson says that the executive risk committee accepts a High residual risk. That is true only for a policy exception within the board's risk appetite, for up to 3 months. Any risk outside the appetite goes to the board risk committee only. Where the video and this table differ, follow the table.
 
 A delegation of authority does two jobs. It lets management act quickly within limits, and it guarantees that the decisions that matter most reach the board. Session 03 builds on this with the policy exception process, and Sessions 04 and 05 with risk acceptance.
 

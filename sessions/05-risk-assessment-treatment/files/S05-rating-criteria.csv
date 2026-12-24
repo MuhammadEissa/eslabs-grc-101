@@ -17,7 +17,7 @@ Level,20-25,Critical,Score = likelihood x impact
 Level rule,-,Severe override,An impact of 5 is never rated below High
 Appetite,Low,Within appetite,Risk owner may accept; review every year
 Appetite,Medium,Within appetite,Risk owner may accept with a recorded reason; review every six months
-Appetite,High,Outside appetite,"Treatment plan within 30 days; retention only by the Executive Committee for up to 12 months, reported to the board risk committee; review every quarter"
+Appetite,High,Outside appetite,"Treatment plan within 30 days; retention only by the board risk committee for up to 12 months; review every quarter"
 Appetite,Critical,Outside appetite,Immediate treatment; report to the board risk committee at once; retention only by the board risk committee; review every month
 Appetite note,-,Customer data,The board has a low appetite for risks that could lead to customers' personal data being disclosed without authorisation
 Time frame,-,Likelihood period,Rate likelihood over the next 12 months
