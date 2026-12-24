@@ -36,6 +36,8 @@ The Head of Digital Banking is the risk owner. She asks for a **three-month exce
 | Any exception longer than the limits above, and any exception or risk acceptance outside the board's risk appetite | Board risk committee |
 | Material risk exceptions | Reported to the board risk committee quarterly by the CRO |
 
+**Note:** In this exercise, treat this High risk as within the board's risk appetite. In Session 05, Gulf Meridian Bank uses stricter rules: every High risk is outside appetite, so only the board risk committee can accept it. You do not need that rule here.
+
 The CRO asks you, a GRC analyst in the CISO's team, to prepare the RACI chart for this decision so that it can be attached to the bank's security governance charter as the model for future cloud exceptions.
 
 ## Instructions

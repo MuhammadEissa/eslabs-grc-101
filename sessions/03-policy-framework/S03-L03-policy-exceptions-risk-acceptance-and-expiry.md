@@ -66,7 +66,7 @@ It is useful to separate exceptions from four situations that look similar:
 | Low | Policy owner's delegate (for example, security architect) | Risk owner (head of department) | 12 months |
 | Medium | Policy owner (for example, CISO) | Risk owner at senior management level | 6 months |
 | High | Executive risk committee | Chief executive or executive risk committee | 3 months, reported to the board risk committee |
-| Critical or outside appetite | Not normally approved | Board only, by explicit decision | Exceptional |
+| Critical or outside appetite | Not normally approved | Board risk committee only, by explicit decision | Exceptional |
 
 The figures above are course examples. Each organisation sets its own, but the principle (higher risk, more senior acceptance, shorter term) is universal.
 

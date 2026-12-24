@@ -99,7 +99,7 @@ Here is one risk from Gulf Meridian Bank's contact centre.
 
 > Residual likelihood 3: DLP tested and blocking electronic routes; screen photography still possible; access logs not reviewed, so misuse would go undetected. Impact 4: one agent can view thousands of records; regulatory sanction likely.
 
-**Step 6: evaluate.** Analysis says "High". Evaluation compares this with the criteria: at Gulf Meridian Bank, High is outside appetite for customer data risks, so a treatment plan is needed (Lesson S05-L04). One obvious candidate is to start reviewing the logs, which would turn an existing but idle control into a working one.
+**Step 6: evaluate.** Analysis says "High". Evaluation compares this with the criteria: at Gulf Meridian Bank, every High risk is outside appetite, so a treatment plan is needed (Lesson S05-L04). One obvious candidate is to start reviewing the logs, which would turn an existing but idle control into a working one.
 
 ## 5. Common rating mistakes
 
