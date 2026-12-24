@@ -50,7 +50,7 @@ Sharing is the most misunderstood option. Three traps:
 - **Not every consequence can be shared.** NIST IR 8286r1: "there are often consequences that cannot be transferred, like the loss of customer trust". Insurance can pay for response costs; it cannot restore a reputation.
 - **The law may limit it.** ISO/IEC 27005:2022 notes that legal or regulatory requirements "can limit, prohibit or mandate risk sharing", and that how much risk is really shared "can depend on the reliability and clarity of the sharing arrangements". Read the exclusions in the insurance policy and the liability caps in the contract.
 
-Also note that **paying a supplier to run a control is not sharing**. If the bank hires a provider to filter attack traffic, that is modification: the control is outsourced, but the risk, and the accountability for it, stays with the bank.
+Also note that **paying a supplier to run a control is not sharing**. If the bank pays a firm to scan incoming email for phishing messages, that is modification: the control is outsourced, but the risk, and the accountability for it, stays with the bank.
 
 ### Retain (accept)
 
@@ -58,7 +58,7 @@ Also note that **paying a supplier to run a control is not sharing**. If the ban
 
 - It fits when the residual risk is within appetite, or when the cost of further treatment is out of proportion to the benefit.
 - ISO/IEC 27005:2022 notes that "Accepted risks are subject to monitoring and review". Retention is a decision with an expiry date, not a way of closing a risk.
-- Trap: retention outside appetite needs escalation to someone with the authority to accept it (Session 04). A project manager who "accepts the rest" has exceeded their authority.
+- Trap: retention outside appetite needs escalation to someone with the authority to accept it (Session 04). A signature from someone without that authority is not a valid acceptance.
 
 Retention is not the same as ignoring a risk. An unrecorded risk that nobody has decided about has not been retained; it has been missed.
 
@@ -139,9 +139,9 @@ The CISO is uneasy. The contract caps the provider's liability at three months o
 
 ## Knowledge check
 
-1. Gulf Meridian Bank hires a specialist provider to filter attack traffic before it reaches online banking. Which treatment option is this, and why?
+1. Gulf Meridian Bank pays a specialist firm to scan incoming email and block phishing messages before staff see them. Which treatment option is this, and why?
 
-Answer: Modify (mitigate). The provider runs a control that reduces the likelihood and consequence of an outage, but the risk and the accountability for online banking stay with the bank, so it is not sharing.
+Answer: Modify (mitigate). The provider runs a control that reduces the likelihood that staff are deceived, but the risk and the accountability for it stay with the bank, so it is not sharing.
 
 2. When is avoiding a risk the right choice?
 

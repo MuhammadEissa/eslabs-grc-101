@@ -35,7 +35,7 @@ They influence each other but do not move together. A small clinic can be compli
 
 Remember two points from Session 06. NIST says Tiers "should complement an organization's cybersecurity risk management methodology rather than replace it". And Tier 4 is not automatically the right target: moving to a higher Tier is encouraged when risks or mandates are greater, or when a cost-benefit analysis supports it.
 
-**COBIT 2019 capability and maturity.** COBIT 2019, from Session 02, rates each process on **capability levels from 0 to 5**, based on the CMMI performance management scheme. ISACA describes the capability level as "a measure of how well a process is implemented and performing". COBIT 2019 also uses **maturity levels** for focus areas, which reflect how well a group of processes reaches a given capability level. COBIT is detailed and process-by-process; it suits organisations that already manage IT with COBIT. ISACA has announced COBIT 7, and Session 02's note on what changes applies here too.
+**COBIT 2019 capability and maturity.** COBIT 2019, from Session 02, rates each process on **capability levels from 0 to 5**, based on the CMMI performance management scheme. ISACA describes the capability level as "a measure of how well a process is implemented and performing". COBIT 2019 also uses **maturity levels** for focus areas, which reflect how well a group of processes reaches a given capability level. COBIT is detailed and process-by-process; it suits organisations that already manage IT with COBIT. ISACA has since released COBIT 7, so state the version you use; Session 02's note on COBIT 7 applies here too.
 
 ## 3. A course maturity scale for a GRC programme
 

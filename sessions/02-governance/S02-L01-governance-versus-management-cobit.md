@@ -95,17 +95,18 @@ The same person can do both. A non-executive director governs; a chief executive
 
 ## 6. COBIT 7: what changes
 
-ISACA has announced **COBIT 7**, the next version of the framework. On 29 October 2026, ISACA's COBIT 7 page said "Coming November 2026". What ISACA's own page confirms so far:
+ISACA has released **COBIT 7**, the version after COBIT 2019. On 24 December 2026, ISACA's COBIT page offered it with free Basic access and paid Premium access. What ISACA's page says:
 
-- ISACA describes a **digital platform** for the framework;
-- it adds **three-tiered assessments** and an **improved design guide** for tailoring the governance system;
-- it addresses **emerging risks, including artificial intelligence**.
+- the governance system has **five domains and forty objectives**;
+- the framework is now on a **digital platform**, with a design guide and an implementation guide;
+- assessments come in **three tiers**: board-level, high-level and detailed;
+- it is meant to help with **emerging risks, including artificial intelligence**.
 
 What this means for you:
 
-- **The principle in this lesson does not change.** Separating governance (direct and oversee) from management (plan, deliver, operate, check) is older than COBIT 2019 and is also reflected in the IIA Three Lines Model and NIST CSF 2.0. Expect COBIT 7 to keep it; check the COBIT 7 text when it is published.
-- **Specific labels may change.** Objective names, numbers and domain details may differ in COBIT 7. When you cite COBIT at work, always state the version.
-- **Certification is moving.** Training providers report that COBIT 2019 certification is being retired as COBIT 7 arrives; check dates on isaca.org before booking any COBIT exam.
+- **The principle in this lesson does not change.** Separating governance (direct and oversee) from management (plan, deliver, operate, check) is older than COBIT 2019 and is also reflected in the IIA Three Lines Model and NIST CSF 2.0. Read the COBIT 7 text itself before you quote it.
+- **Specific labels may differ.** The page does not name the domains or objectives, so do not assume that a COBIT 2019 name or number is the same in COBIT 7. This course teaches the COBIT 2019 labels. When you cite COBIT at work, always state the version.
+- **Certification is changing.** ISACA now lists a COBIT 7 Foundation certificate and says that a COBIT 7 Design, Implementation and Assessment certificate will be available in 2027. On the same date its site still listed COBIT 2019 certificates. Check isaca.org before booking any COBIT exam.
 
 ## GCC case
 
@@ -133,7 +134,7 @@ Answer: APO13 is a management objective: management runs the security programme.
 
 3. Why should a learner always state the COBIT version when citing an objective ID such as APO12?
 
-Answer: Objective names and numbers can change between versions. COBIT 7 is due to succeed COBIT 2019, so an ID without a version may point to a different objective.
+Answer: Objective names and numbers can change between versions. COBIT 7 now follows COBIT 2019, so an ID without a version may point to a different objective.
 
 ## Key terms
 
@@ -150,13 +151,12 @@ Answer: Objective names and numbers can change between versions. COBIT 7 is due 
 - Governance decides what the organisation should achieve and within what risk, and oversees it; management decides how and does the work.
 - COBIT 2019 has 40 governance and management objectives in five domains: governance in EDM (Evaluate, Direct and Monitor), management in APO, BAI, DSS and MEA.
 - Governance objectives are named "Ensured …" (for example EDM03 Ensured risk optimization); management objectives are named "Managed …" (for example APO13 Managed security).
-- COBIT 7 has been announced (ISACA's page said "Coming November 2026" on 29 October 2026); the governance-versus-management principle is expected to carry over, but always cite the version.
+- COBIT 7 has been released (checked on isaca.org on 24 December 2026). This course teaches COBIT 2019, so always cite the version.
 - **Practical takeaway:** before an item goes to the board, ask "Is this about what, how much risk, or oversight, or is it about how?" Only the first belongs on the board agenda.
 
 ## References
 
-- COBIT (framework hub), ISACA: https://www.isaca.org/resources/cobit
+- COBIT (framework hub, including COBIT 7), ISACA, checked 24 December 2026: https://www.isaca.org/resources/cobit
 - "A New COBIT Is in Town" (COBIT 2019 overview), ISACA Industry News, 2018: https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks
 - "Using COBIT 2019 to Plan and Execute an Organization Transformation Strategy", ISACA Industry News, 2020: https://www.isaca.org/resources/news-and-trends/industry-news/2020/using-cobit-2019-to-plan-and-execute-an-organization-transformation-strategy
 - "Evaluating Business Service Continuity and Availability Using COBIT 2019", ISACA Industry News, 2020: https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019
-- COBIT 7 (announcement page), ISACA, checked 29 October 2026: https://www.isaca.org/campaigns/cobit-7-teaser

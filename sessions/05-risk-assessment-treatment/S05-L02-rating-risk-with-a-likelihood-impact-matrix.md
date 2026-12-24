@@ -49,7 +49,7 @@ The scales below are this course's illustrative risk criteria for Gulf Meridian 
 Two points about these scales:
 
 - **Impact has several areas.** A risk that costs little money but exposes thousands of customers' data is still a 4. Rate each area that applies and use the highest. This stops financial impact from hiding everything else.
-- **The top of the scale links to capacity.** In Session 04's exercise, the bank's finance paper said it could run without its payment systems for at most 48 hours. "More than 48 hours" is therefore Severe: it is the edge of what the bank could bear.
+- **The limits have reasons.** "More than 48 hours" is Severe because the bank could not cope without its payment systems for longer than that: it could no longer settle customer payments, and it would expect its regulator to step in. A limit nobody can explain is hard to defend.
 
 ## 3. The matrix and its rules
 
@@ -124,7 +124,7 @@ Al Noor Health, the fictional hospital group in Abu Dhabi, uses a 5 × 5 matrix 
 - Analyst A rates likelihood 2 (Unlikely: "the server has never failed") and impact 5 (Severe: "patients could be harmed"). Residual: 2 × 5.
 - Analyst B rates likelihood 4 (Likely: "hardware fails, and the backups are untested") and impact 2 (Minor: "the wards can use paper for a while"). Residual: 4 × 2.
 
-1. Both scores come to about 10. Does that mean the analysts agree? Explain.
+1. The two scores, 10 and 8, are close. Does that mean the analysts agree? Explain.
 2. Which elements of each rating would you challenge, and what evidence would you ask for?
 3. What should Al Noor Health change in its process so that this disagreement is caught and resolved before the register is reported?
 
